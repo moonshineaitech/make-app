@@ -1,5 +1,15 @@
 # Validation and open gates
 
+## 0.21 local Windows qualification
+
+The final local Windows x64 converter passed 122 regression tests, with one POSIX-only test skipped, and all 20 plugin/integration tests. Every approved design passed missing-export recovery controls, disabled unavailable Open actions, historical-check guidance, readable native menus, narrow layouts and automated accessibility checks. The utility views passed 54 checks. The local built browser demo continued to label simulated startup checks explicitly.
+
+An existing native game was packaged through the creator, moved and renamed while the converter stayed open, and detected as unavailable by opening Recent apps. Find moved app preserved the saved location after cancellation, rejected a different existing export, and reconnected the correct file without duplicating its history row. The current app's Open action followed that new location. The moved game passed Check launch, cancellation cleanup, opening from the creator and opening from Recent apps, with complete native shutdown reports and unchanged original game files. This verifies startup and shutdown, not complete gameplay.
+
+Canvas-only HTML, dependency-bearing Node and directly selected Python fixtures passed the final binary's startup check after their sources were deleted and exports moved. An intentional exit-code-7 fixture correctly failed. System runtimes were unavailable, runtime downloads were blocked, exported-file hashes stayed unchanged and temporary receiving copies were removed. Regression fixtures also covered saved-identity migration, file-metadata changes, rejection of redirected macOS bundle settings, and clearing history without restoring entries. The macOS bundle test exercises the file layout on Windows; it is not native macOS acceptance.
+
+The sanitized [qualification record](../qa/local-validation-0.21.json) identifies the runtime source commit and executable hash. The previous 0.20 and earlier evidence remains preserved separately. No Actions run, website publication or new binary release was started. Current native qualification is Windows x64 and the preview remains unsigned.
+
 ## 0.20 local Windows qualification
 
 The final local Windows x64 converter passed 118 regression tests, with one POSIX-only test skipped, and all 20 plugin/integration tests. All twenty designs passed the shared launch-check dialog, narrow layouts and automated accessibility checks. The utility views passed 54 checks. The built browser demo includes the shared export and readiness files and explicitly labels its simulated check as preview-only.

@@ -71,8 +71,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22826,
-      "sha256": "314e4f274202a52587eb6aa16d982e3feb4a9777830ca9d9e69fd197a99e7265"
+      "bytes": 22925,
+      "sha256": "1a75c61e0e6824007eefec93c8f2b5860260c413d5197ee525bf83efa201c933"
     },
     {
       "path": "SECURITY.md",
@@ -136,8 +136,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 10373,
-      "sha256": "8754fb4220fa88c6574ca9d9c643ee7276112f7bb40d68453ef3eb6500906188"
+      "bytes": 12501,
+      "sha256": "ea65be276c53aca32e9b9cbe6c4a0ebe80ace6d34cdd882b56180a9720406e64"
     },
     {
       "path": "docs/assets/make-app-light.png",
@@ -483,6 +483,11 @@
       "path": "qa/local-validation-0.20.json",
       "bytes": 2187,
       "sha256": "bb32c73510895206b91d0844518053e1a241a681087eca4ce6a87c9cfe01c07f"
+    },
+    {
+      "path": "qa/local-validation-0.21.json",
+      "bytes": 2329,
+      "sha256": "576eb22ce528a1ad5339c2dc602b631c0c260ac0780cae2efaa9a9b2364338e0"
     },
     {
       "path": "qa/local-validation-0.8.json",

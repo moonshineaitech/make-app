@@ -1,0 +1,85 @@
+{
+  "version": "0.21.0",
+  "sourceCommit": "5f6742d1f025fcb4f9011805de1548ed63969ba0",
+  "windowsSha256": "f40cce0d8bf61f5dd53c443f7861c99148813cde2a1469aa5173e52f6b5ba551",
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "unitTests": {
+    "total": 123,
+    "passed": 122,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "interface": {
+    "designs": 20,
+    "utilityViewChecks": 54,
+    "startupCheckDialog": true,
+    "movedAppRecovery": true,
+    "automatedAccessibilityViolations": 0
+  },
+  "realNativeGame": {
+    "createdThroughDesktopUI": true,
+    "checkedFromRecentApps": true,
+    "cancellationCleanedUp": true,
+    "openedFromCreatorAndRecentApps": true,
+    "originalUnchanged": true,
+    "movedAppRecovery": true,
+    "cancelledSelectionPreservedLocation": true,
+    "wrongExportRejected": true,
+    "scope": "Process startup and shutdown; not full gameplay"
+  },
+  "fixtures": [
+    {
+      "type": "canvas",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "sourceDeleted": true,
+      "movedAndRenamed": true,
+      "exportUnchanged": true,
+      "temporaryCopyRemoved": true
+    },
+    {
+      "type": "node",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "sourceDeleted": true,
+      "movedAndRenamed": true,
+      "exportUnchanged": true,
+      "temporaryCopyRemoved": true
+    },
+    {
+      "type": "failure",
+      "expectedStatus": "failed",
+      "actualStatus": "failed",
+      "sourceDeleted": true,
+      "movedAndRenamed": true,
+      "exportUnchanged": true,
+      "temporaryCopyRemoved": true
+    },
+    {
+      "type": "python",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "sourceDeleted": true,
+      "movedAndRenamed": true,
+      "exportUnchanged": true,
+      "temporaryCopyRemoved": true
+    }
+  ],
+  "olderExportsRefused": true,
+  "localBuiltDemo": {
+    "passed": true,
+    "preview": true,
+    "exportOptions": true,
+    "launchCheck": true,
+    "status": "Preview only — no local app was checked"
+  },
+  "githubActionsRun": false,
+  "websitePublished": false,
+  "newBinaryReleasePublished": false,
+  "scope": "This version was tested locally on Windows x64. Earlier macOS/Linux and real-project evidence retains its original version scope."
+}
