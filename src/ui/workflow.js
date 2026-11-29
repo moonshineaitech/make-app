@@ -29,7 +29,7 @@
  $('use-this-computer').onclick=()=>controller.selectTarget(state.platform.platform,state.platform.arch);
  $('matching-downloads').onclick=()=>window.makeApp.guide?.('downloads');
  $('export-desktop').onclick=()=>controller.useFormat('desktop');$('export-web').onclick=()=>controller.useFormat('web');
- $('download-latest-output').onclick=()=>window.makeAppCreator.downloadOutput().catch(()=>{});$('check-latest-output').onclick=()=>window.makeAppLaunchCheck.open({name:state.completed?.name});$('close-export-settings').onclick=close;$('export-back').onclick=()=>{close();$('make').focus();};$('show-latest-output').onclick=()=>$('reveal').click();
+ $('download-latest-output').onclick=()=>{close();window.makeAppCreator.downloadOutput().catch(()=>{});};$('check-latest-output').onclick=()=>window.makeAppLaunchCheck.open({name:state.completed?.name});$('close-export-settings').onclick=close;$('export-back').onclick=()=>{close();$('make').focus();};$('show-latest-output').onclick=()=>$('reveal').click();
  $('export-options-button').onclick=open;$('projects-tool').onclick=()=>window.makeAppViews.open('projects');
  $('export-settings-title').tabIndex=-1;window.addEventListener('make-app:state',event=>{state=event.detail;draw();});
  document.addEventListener('keydown',event=>{if(event.altKey&&event.key.toLowerCase()==='e'){event.preventDefault();open();}});

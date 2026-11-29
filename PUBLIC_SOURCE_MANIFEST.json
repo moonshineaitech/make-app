@@ -2696,8 +2696,8 @@
     },
     {
       "path": "src/ui/workflow.js",
-      "bytes": 7301,
-      "sha256": "6c656fa36ee52d4d219647e8c68b81ce76a46ce52aef82291fcb141d4bb3168e"
+      "bytes": 7312,
+      "sha256": "3400345db4a13f9237d9d5495d3243e18a7e46ee26b1f4a01e08e2d2e8442025"
     },
     {
       "path": "src/ui/workspace-polish.css",
