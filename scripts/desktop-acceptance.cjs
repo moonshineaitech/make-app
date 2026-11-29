@@ -13,7 +13,7 @@ async function main(){
  const made=JSON.parse(await fs.readFile(creator,'utf8'));if(!made.passed||!made.createdThroughDesktopUI||!made.automaticDesktopOutput||made.savePrompts!==0||!made.openFromCreator||!made.openedAppStopped||!made.lastProjectRestored)throw new Error('The desktop create-and-open flow did not pass.');
  console.log('Checking generated app on '+info.platform+'/'+info.arch);await invoke(output,[],{APPDOCK_DATA:path.join(root,'generated'),APPDOCK_TOOLCACHE:process.env.APPDOCK_TOOLCACHE||path.join(root,'tools'),APPDOCK_DIRECT_TEST:direct,APPDOCK_DIRECT_EXPECT_TEXT:'APPDOCK_SUM=0'});
  const opened=JSON.parse(await fs.readFile(direct,'utf8'));if(!opened.passed||!opened.stopped||opened.executionApprovalClicks!==0)throw new Error('Generated app acceptance did not pass.');
- console.log('Checking a fresh runtime download and first launch on '+info.platform+'/'+info.arch);
+ console.log('Checking a fresh receiving profile with its bundled runtime on '+info.platform+'/'+info.arch);
  await require('./cold-start-acceptance.cjs').verify({executable:output,root,report:path.join(base,'qa',`cold-start-${info.platform}-${info.arch}.json`)});
  console.log('Checking harness CLI with automatic output on '+info.platform+'/'+info.arch);
  const cliSource=path.join(root,'cli-project');await fs.cp(path.join(base,'examples/languages/javascript'),cliSource,{recursive:true});

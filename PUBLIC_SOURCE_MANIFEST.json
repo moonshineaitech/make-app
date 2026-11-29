@@ -671,13 +671,13 @@
     },
     {
       "path": "scripts/cold-start-acceptance.cjs",
-      "bytes": 4068,
-      "sha256": "bb73de9d8c65d6baa34d9aa8fe0d5dd44c6814c0bb59324b46f6658972bd1d95"
+      "bytes": 4524,
+      "sha256": "c02d2bbfc5eef903f9ca4469a9c7667d73374b758e7c6f9cd7927dbec400059a"
     },
     {
       "path": "scripts/desktop-acceptance.cjs",
-      "bytes": 7529,
-      "sha256": "790ec4f06a3988dc9f3a5982db70abdfd7a502636d5adc6aa412e35558bca72d"
+      "bytes": 7538,
+      "sha256": "bf609e98429ce8601afe6a5d3303e3b4dcdc236d401c76f4e17b8f6d1f3659bf"
     },
     {
       "path": "scripts/export-public-source.cjs",
