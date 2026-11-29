@@ -86,8 +86,8 @@
     },
     {
       "path": "docs/APP_DATA.md",
-      "bytes": 3433,
-      "sha256": "5e777d9476dfd6cfd489c93e5ac33d19f48773e4b7e0b6cf17432c9bed45e0cf"
+      "bytes": 3887,
+      "sha256": "cd76e4020980b07cf30d4c59d187015ced6b30b565f8cba2086ee5f873b8059a"
     },
     {
       "path": "docs/CODEX.md",
@@ -486,8 +486,8 @@
     },
     {
       "path": "integrations/codex/test/protocol.cjs",
-      "bytes": 3192,
-      "sha256": "f5d54879f576d8a258ccc9fac886d12adf69e916131b7d879c6d95c6f362f9f9"
+      "bytes": 3709,
+      "sha256": "c05979a46cc4f5af93ae0d2b6b43adb1b718b5687d824ee9caae12b1c8a931fa"
     },
     {
       "path": "integrations/marketplace/.agents/plugins/marketplace.json",
@@ -596,8 +596,8 @@
     },
     {
       "path": "scripts/assemble-plugin.cjs",
-      "bytes": 4669,
-      "sha256": "b353af2f4ffcaca85c87d84528c79dea172aaacd2f1827ba17f72c1d9628fb3e"
+      "bytes": 4684,
+      "sha256": "77451ead48d2f94fe959492890684e75c90956f32e0a8064c01fd65a931a013a"
     },
     {
       "path": "scripts/build-launcher.cjs",
@@ -936,8 +936,8 @@
     },
     {
       "path": "src/main.cjs",
-      "bytes": 67155,
-      "sha256": "46cc3b25273e1857c1dbc0c552b3b75bc0914c293bcb393c986dd6cac5d4d3d3"
+      "bytes": 67289,
+      "sha256": "410c027d9f55b2960bd24d9c4b8ba21971bddd61235b5d5b53debe1432ae76ee"
     },
     {
       "path": "src/managed.cjs",
@@ -1066,8 +1066,8 @@
     },
     {
       "path": "src/standalone-package.cjs",
-      "bytes": 14402,
-      "sha256": "c668c5976813366beeaaac4550307a8db6a293db8823892cc818e6239b009846"
+      "bytes": 14680,
+      "sha256": "3367c4e6efe0f67c45db94e5a56f8c14a04374047862109889e9eb494fbb7f0e"
     },
     {
       "path": "src/startup-check.cjs",
@@ -2813,6 +2813,11 @@
       "path": "test/terminal.test.cjs",
       "bytes": 4406,
       "sha256": "51c24091b7b2fb018e637da49b43979e5f27a4e721f8934e30e9cd24fdf53bb1"
+    },
+    {
+      "path": "test/windows-cache.test.cjs",
+      "bytes": 1612,
+      "sha256": "72cadf000668aa57f9979ea4542ca868cbeba0c8ebcf85c92b4aa0d91fda8422"
     }
   ]
 }
