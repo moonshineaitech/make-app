@@ -886,8 +886,8 @@
     },
     {
       "path": "src/download-export.cjs",
-      "bytes": 5332,
-      "sha256": "ccf3308bda29d5348a1d9c26792434d6379c679532f30fac882289d267e169c1"
+      "bytes": 5847,
+      "sha256": "1c831e70f611fcf2f3e40684f8c864b317b4e6b2e0a2071fce67f0e9b895b5f3"
     },
     {
       "path": "src/download-policy.cjs",
@@ -2751,8 +2751,8 @@
     },
     {
       "path": "test/download-export.test.cjs",
-      "bytes": 3622,
-      "sha256": "e2d9ac87bb8065a9d8efc86a8cfb4f1d18d70a4c18255f06fe0399ccb2531588"
+      "bytes": 4523,
+      "sha256": "44c4c63cd20b95696150fbbce0febfe4ee41098eb765cf5b673e33d4ace6a8e2"
     },
     {
       "path": "test/download-policy.test.cjs",
