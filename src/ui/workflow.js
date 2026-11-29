@@ -1,9 +1,10 @@
 (() => {
  const $=id=>document.getElementById(id),dialog=$('export-settings'),controller=window.makeAppCreator;let state=controller.state();
+ let tools={};const showTools=()=>{$('godot-tools-status').textContent=[tools.godotEditor?'Editor: '+tools.godotEditor:'Editor: automatic detection',tools.godotTemplate?'Template: '+tools.godotTemplate:'Template: installed presets or automatic detection'].join(' · ');};window.makeApp.exportTools?.().then(value=>{tools=value;showTools();}).catch(error=>{$('godot-tools-status').textContent=error.message;});for(const [id,key]of [['choose-godot-editor','godotEditor'],['choose-godot-template','godotTemplate']])$(id).onclick=async()=>{if(window.makeApp.preview){$('godot-tools-status').textContent='Choose SDK files in the desktop app.';return;}try{const result=await window.makeApp.chooseExportTool(key);if(!result.cancelled){tools=result.tools;showTools();}}catch(error){$('godot-tools-status').textContent=error.message;}};
  const close=()=>dialog.close();
  function open(){for(const id of ['app-views','theme-picker','project-information'])if($(id).open)$(id).close();draw();if(!dialog.open)dialog.showModal();$('export-settings-title').focus({preventScroll:true});}
  function draw(){
-  const host=state.platform,target=state.target,web=state.format==='web';
+  const host=state.platform,target=state.target,web=state.format==='web';for(const id of ['choose-godot-editor','choose-godot-template'])$(id).disabled=!!state.busy;
   $('desktop-targets').hidden=web;$('export-desktop').setAttribute('aria-pressed',String(!web));$('export-web').setAttribute('aria-pressed',String(web));
   $('export-save-section').hidden=web||!!window.makeApp.preview;$('export-ask-save').checked=$('ask-save').checked;$('export-ask-save').disabled=!!state.busy;
   $('export-options-button').dataset.ready=String(web||!target||target.buildable);

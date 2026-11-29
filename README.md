@@ -33,6 +33,12 @@ Desktop outputs now include a compressed project snapshot, installed dependencie
 
 **Rebuilding the same local project keeps its app identity.** Browser storage and supported application data folders can survive a rebuild. Local server apps keep a stable browser origin even when their internal server port changes. [Data and update behavior](docs/APP_DATA.md) explains the storage contract and legacy-export adoption.
 
+**Views → Recent apps → App data** opens private managed storage or creates/restores a data backup. Close the app first. Restoration retains the previous profile. Framework saves outside the managed profile need their own backup.
+
+**Export → Godot source projects** lets you choose a Godot editor and release template once when automatic detection cannot find them. Paths are stored locally without writing project configuration. Exported engine notices are included.
+
+Generated browser apps can save user-initiated file exports through a native Save dialog. Background and foreign-origin download requests stay blocked. Agent histories and editor caches are omitted from shared project snapshots.
+
 Windows x64 native games and eligible desktop executables use a small native runner rather than embedding the full creator. Web apps and console tools retain the desktop runtime they need.
 
 First launch shows verification and extraction progress with file and byte counts. Later launches reuse the prepared copy. Cancelling or encountering a disk error removes the incomplete extraction after its pending writes close.
