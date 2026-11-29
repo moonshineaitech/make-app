@@ -1,5 +1,11 @@
 # Validation and open gates
 
+## 0.23 native desktop release
+
+The published 0.23 prerelease passed native build and the complete create, private download, repeat-download reuse, persisted receipt, open, fresh receiving-profile, source-removal/relocation, CLI download-file and simultaneous-app launch acceptance on Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. Source/interface verification passed for the same commit. Mac app ZIPs were tested as complete archives on both Mac architectures.
+
+[Release evidence](../qa/release-validation-0.23.json) records the exact qualified source and public asset checksums. Generated user apps remain local and private. Publisher signing, Apple notarization, broader clean-device coverage and manual accessibility acceptance remain open. Native Android APK and iOS IPA exports are not included.
+
 ## 0.23 local Windows qualification
 
 The packaged Windows converter passed the complete create, private Download app, repeat-download reuse, persisted receipt, recent-app open, cold receiving-profile, source removal/relocation, CLI creation and simultaneous-app launch flow. All 139 applicable regression tests and 20 integration tests passed; one POSIX-only test was skipped. All twenty design usability checks passed. A real private project export was copied byte for byte into its owner’s Downloads folder and reuse was verified. No private app was published. [Sanitized local evidence](../qa/local-validation-0.23.json) records the limits; native release qualification follows separately.

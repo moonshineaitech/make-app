@@ -8,7 +8,7 @@ Generated apps are private local files. Nothing is automatically published.
 - Codex/CLI/MCP creation returns a `downloadFile` path. Skills link that user’s generated app, which they can upload manually to their own store.
 - This publishes Make App itself; users’ generated apps remain local. Existing design collections and Open app workflow are preserved.
 
-Native release qualification is recorded separately. Builds remain unsigned previews and are not Apple notarized.
+Native Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64 qualification passed for the published 0.23 assets. [Direct downloads](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0) and [exact release evidence](../qa/release-validation-0.23.json) are available. Builds remain unsigned previews and are not Apple notarized.
 
 ---
 
