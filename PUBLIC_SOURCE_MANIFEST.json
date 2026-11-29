@@ -1116,8 +1116,8 @@
     },
     {
       "path": "src/startup-probe.cjs",
-      "bytes": 3735,
-      "sha256": "7f18a91cc75d77e365409244250e3907a7be0644a4154b0544735798fdad6c09"
+      "bytes": 3851,
+      "sha256": "f5ee2262755e0402b4891a4447fcedb5072d9bfb6ca94d54c6293363b6916997"
     },
     {
       "path": "src/terminal-native.cjs",
@@ -2843,6 +2843,11 @@
       "path": "test/startup-check.test.cjs",
       "bytes": 4491,
       "sha256": "6b3999cdc83ce760db4a2d8ced2fe15019bc6c311ef23560e149850602532848"
+    },
+    {
+      "path": "test/startup-probe.test.cjs",
+      "bytes": 2094,
+      "sha256": "875590e9744c31290ac99236b861d723d179c1d50945f22bcb0c47ab858e6c48"
     },
     {
       "path": "test/supervisor.test.cjs",

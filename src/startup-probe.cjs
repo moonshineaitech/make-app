@@ -3,7 +3,7 @@ const fs=require('node:fs/promises'),path=require('node:path');
 async function context(spec,userData){
  const root=process.env.MAKE_APP_CHECK_ROOT,token=process.env.MAKE_APP_CHECK_TOKEN;if(!root&&!token)return null;
  if(spec?.startupCheckVersion!==1||!root||!path.isAbsolute(root)||!/^startup-check-[\w-]+$/.test(path.basename(root))||!/^[a-f0-9]{64}$/.test(token||''))throw Error('Invalid startup check request.');
- const real=await fs.realpath(root),s=await fs.lstat(root),p=path.join(root,'request.json'),requestStat=await fs.lstat(p);if(s.isSymbolicLink()||!s.isDirectory()||!requestStat.isFile()||requestStat.isSymbolicLink()||requestStat.size>1024||path.resolve(userData)!==path.join(real,'profile'))throw Error('The startup check profile is redirected.');
+ const real=await fs.realpath(root),s=await fs.lstat(root),p=path.join(root,'request.json'),requestStat=await fs.lstat(p),profileStat=await fs.lstat(userData),profile=await fs.realpath(userData);if(s.isSymbolicLink()||!s.isDirectory()||!requestStat.isFile()||requestStat.isSymbolicLink()||requestStat.size>1024||!profileStat.isDirectory()||profileStat.isSymbolicLink()||profile!==path.join(real,'profile'))throw Error('The startup check profile is redirected.');
  const request=JSON.parse(await fs.readFile(p,'utf8'));if(request.schemaVersion!==1||request.token!==token)throw Error('The startup check request does not match.');return{root:real,token};
 }
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
