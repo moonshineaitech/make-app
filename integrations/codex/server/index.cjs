@@ -18,9 +18,9 @@ server.registerTool('inspect_project', {
 }, guarded(service.inspect));
 server.registerTool('make_executable', {
   title: 'Make an app for this project',
-  description: 'Create a native app for this host or export an existing static build with format web. Only path is required. Output defaults to a fresh name in the sibling Make App Outputs folder. Does not run project code. Desktop apps need the original source; web exports need HTTPS hosting.',
+  description: 'Create a native app for this host or export an existing static build with format web. Only path is required. Output defaults to a fresh name in the sibling Make App Outputs folder. Packaging may run dependency/build scripts in a temporary snapshot. The finished app is not automatically opened. Standalone desktop apps include their project and supported runtime; the original source folder and Make App are not required on the receiving computer. Returns a private local downloadFile for manual sharing. Web exports need HTTPS hosting.',
   inputSchema: z.object({ path: z.string().min(1), output: z.string().min(1).optional(), target: z.string().optional(), format: z.enum(['desktop', 'web']).optional() }),
-  annotations: localWrite
+  annotations: { ...localWrite, openWorldHint: true }
 }, guarded(service.make));
 server.registerTool('list_projects', {
   title: 'Find saved local projects', description: 'Discover saved local Codex projects. Other harnesses can pass their workspace path directly.',
@@ -34,6 +34,6 @@ server.registerPrompt('make-app', {
   title: 'Make an app for this project', description: 'Inspect the workspace and create a native app or an installable static web export.',
   argsSchema: z.object({ path: z.string(), format: z.enum(['desktop', 'web']).optional() })
 }, ({ path, format = 'desktop' }) => ({ messages: [{ role: 'user', content: { type: 'text', text:
-  `Use Make App to inspect the local project at ${JSON.stringify(path)} and create ${format === 'web' ? 'an installable static web export' : 'a native desktop app'}. Use the default output unless I specified one. If several executable targets exist and my request does not select one, ask which to use. Return the saved path and prerequisites. Creating an app does not authorize publishing or running project code.`
+  `Use Make App to inspect the local project at ${JSON.stringify(path)} and create ${format === 'web' ? 'an installable static web export' : 'a native desktop app'}. Use the default output unless I specified one. If several executable targets exist and my request does not select one, ask which to use. Packaging may run dependency/build scripts in a temporary snapshot. Return downloadFile (or executable if unavailable) as a clickable local file link, plus prerequisites. Do not open the finished application or publish/upload anything unless the user asks.`
 } }] }));
 server.connect(new StdioServerTransport()).catch(error => { console.error(error.message); process.exitCode = 1; });

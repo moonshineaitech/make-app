@@ -2,9 +2,21 @@
 
 The independent local plugin turns a selected project into a desktop app or exports an existing static web build. It does not require an OpenAI API key or a Make App account. It is not an approved OpenAI Plugin Directory listing.
 
+## Download the complete bundle
+
+| Computer | 0.23 coding-tool bundle |
+| --- | --- |
+| Windows x64 | [Download ZIP](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Windows-x64.zip) |
+| Mac Apple Silicon | [Download ARM64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-macOS-arm64.tar.gz) |
+| Intel Mac | [Download x64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-macOS-x64.tar.gz) |
+| Linux x64 | [Download x64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-x64.tar.gz) |
+| Linux ARM64 | [Download ARM64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-arm64.tar.gz) |
+
+The archives contain Node, Make App and the local integration. Choose the computer where your project will be built. [First-use guide](GETTING_STARTED.md).
+
 ## Install
 
-1. Open [Releases](https://github.com/moonshineaitech/make-app/releases) and download the complete **Codex Plugin** archive for your OS and architecture. Draft assets become public only when the maintainer publishes the release.
+1. Choose the complete **Codex Plugin** archive above for your OS and architecture. Use the published release assets, not GitHub’s source ZIP.
 2. Extract the entire archive to a folder you will keep.
 3. Run its installer:
 

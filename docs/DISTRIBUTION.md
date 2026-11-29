@@ -2,6 +2,12 @@
 
 Make App is free, MIT-licensed desktop software. A website introduces the product; a file host or storefront delivers the downloads. The desktop converter runs locally and does not require a hosted Make App service.
 
+## Your generated app: download, then upload manually
+
+Create your app and click **Download app**. That gives its owner a private EXE, complete Mac app ZIP or Linux executable. Upload that file yourself to Gumroad or your own host, with the supported OS/CPU, version, opening instructions and external requirements. Each buyer/recipient keeps their own app data. Make App does not publish generated apps, connect a seller account, set a price or manage customer payments.
+
+Distribution of Make App itself is separate: its public release assets contain the converter and original public fixtures, never private user projects. Keep private data backups off public download pages.
+
 ## Recommended launch
 
 Use a branded static website as the main link, with GitHub Releases for source-linked binaries and itch.io as an optional free or pay-what-you-want mirror. This keeps downloads useful without introducing accounts or licenses into the app. A Whop or Gumroad listing can offer paid downloads, support or a separate service later. Establish the scope and price of any paid offer before publishing it.

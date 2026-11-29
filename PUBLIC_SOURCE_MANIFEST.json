@@ -11,8 +11,18 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug.yml",
-      "bytes": 999,
-      "sha256": "79cdb530abd4fde60bb4f26e3aef900ef336d91af0c9571df21293e892c33c15"
+      "bytes": 2400,
+      "sha256": "0773e8417694b4fcb6ba27f610bef5a6bcb7e508ff68993d17b527ad4285c2f3"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 682,
+      "sha256": "8cdc28af80188107d1a94d2ae7153bd58c595432b8d86fe00217b8fb12fb7b5b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "bytes": 916,
+      "sha256": "afe04df3b92a72564a24d07f06a0cb96c3966f3f4ef83354cda83b05861074d2"
     },
     {
       "path": ".github/dependabot.yml",
@@ -21,8 +31,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 236,
-      "sha256": "d20e141397a0b9f347db15a2607bf3b13f180726b9bcad1d4fd39e05abe69045"
+      "bytes": 723,
+      "sha256": "ceff8446658367685d1b128f66786df50359f89b6ca8088cf0eab0eb5614e97f"
     },
     {
       "path": ".github/workflows/build.yml",
@@ -51,8 +61,8 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 1050,
-      "sha256": "4998a5802b4e791802e5018c7a0be3649507fa0b888fc8045d1dee6196ddba4a"
+      "bytes": 3202,
+      "sha256": "8a60c85aff64dded5ec8e02e66beb504737b05b99262c3a598e73793b092a63b"
     },
     {
       "path": "LICENSE",
@@ -66,13 +76,13 @@
     },
     {
       "path": "PRIVACY.md",
-      "bytes": 3736,
-      "sha256": "b7c784bfb9190500733bb904d11e9d7883187a36568384001f4dc0cfe0982549"
+      "bytes": 4077,
+      "sha256": "fc18de6ff1cd47a26fd1a9212d5eb897a473c794d189974b0750a0d0232590b0"
     },
     {
       "path": "README.md",
-      "bytes": 26166,
-      "sha256": "a7782f554d9b85858d7f90291c10cd810fcd9549cdcc6c2fa3f927c392cf403d"
+      "bytes": 11158,
+      "sha256": "bbf4b660523f82357da719c30ff41cdecebda9ecddbd8b4d56d02465ba597763"
     },
     {
       "path": "SECURITY.md",
@@ -91,13 +101,13 @@
     },
     {
       "path": "docs/CODEX.md",
-      "bytes": 4294,
-      "sha256": "c775b8046a324085b047840748e91942d41b660aed9f0eac69bb9a67ff48f1fa"
+      "bytes": 5210,
+      "sha256": "269ffc502f8c7eef9c5287117c641513f0df32c3fd48b8f205461b3d7a4aafe0"
     },
     {
       "path": "docs/CROSS_PLATFORM.md",
-      "bytes": 4316,
-      "sha256": "e836eb574674cfb8a2672052ecded93d8338d9655a1c9272e43a44dce5bd799e"
+      "bytes": 4423,
+      "sha256": "650c8c8ac1ac7078c025156d99638905411fa94f10cd941a36b323e0dcac7105"
     },
     {
       "path": "docs/DESIGN_REFINEMENTS.md",
@@ -105,19 +115,29 @@
       "sha256": "5649574c19beb26f5fee6d29d4e0cc1c5144145b22d65427c82fcfd24ad648f3"
     },
     {
+      "path": "docs/DEVELOPMENT.md",
+      "bytes": 6379,
+      "sha256": "39eee450608ff8edea8ff98743f7e3bd89f079511d4a16d43830634c02fdf299"
+    },
+    {
       "path": "docs/DISTRIBUTION.md",
-      "bytes": 5304,
-      "sha256": "45ed5dc17c991d2fe362fd1160e22cb13fcc259082dc53250cb2fff5badfa757"
+      "bytes": 5983,
+      "sha256": "17325415105f0e2c709f2d9cd003281abfebbf02f3a7a74a5b2362d7a67c11c2"
+    },
+    {
+      "path": "docs/GETTING_STARTED.md",
+      "bytes": 10039,
+      "sha256": "fa3ca2ba8504efbf5b5fa8353b7c31d7d4d1b4b150536f908aec558790e0bd0e"
     },
     {
       "path": "docs/HARNESSES.md",
-      "bytes": 7845,
-      "sha256": "ee32487e0d97f71c4c6b2b75b32f63bf6b3a8f9ee660c89c32f787f81e3dbbcb"
+      "bytes": 8084,
+      "sha256": "c077bfb71b4231a1905a24c681a28b3493505ec517a1f7ecd839c40cc9944c6d"
     },
     {
       "path": "docs/HOW_IT_WORKS.md",
-      "bytes": 3080,
-      "sha256": "2511c1c89f6ae363e4174a55678d993282e970b400f30c7df23d76b78146a4ec"
+      "bytes": 3328,
+      "sha256": "01c85bda292ce6bd61a4700d56201025e1951de60b278f21c2fd7070a64fd3c3"
     },
     {
       "path": "docs/INTERFACE.md",
@@ -131,18 +151,28 @@
     },
     {
       "path": "docs/QUALITY_GATES.md",
-      "bytes": 3859,
-      "sha256": "8d8500f9ebe0c9951ec9aa1a3bfa27ecb0631f74e66c741f46458995e87304aa"
+      "bytes": 4002,
+      "sha256": "bb999709dfb014fed2f21b5663f37f69017cf91aceba070dcb74529108e116a6"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 2144,
+      "sha256": "1eebe83b918f859dbf0b1125c23ce3435584d271fb35460aa93f8ab67dedfdcb"
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 28543,
-      "sha256": "647def57c4b42e2eace1371cbf8d2ca59fee4876c09209cd79f1b7adc49b82be"
+      "bytes": 29388,
+      "sha256": "0cc7573c8ed453fc9c9d9e02649c85bb9f0322c29ecceb8e4f72864a96bf97b6"
     },
     {
       "path": "docs/RELEASING.md",
       "bytes": 2283,
       "sha256": "3908e24b7d90d8e75cbd37b26f2c431b370615e049fade68e9cd6845823b34ca"
+    },
+    {
+      "path": "docs/TECHNICAL_SPECIFICATIONS.md",
+      "bytes": 21116,
+      "sha256": "ac48164669637a2b3b8fd7fac824f3af03ca3b245eaadfccf71b8a7fc5d9f9da"
     },
     {
       "path": "docs/VALIDATION.md",
@@ -188,6 +218,11 @@
       "path": "docs/assets/make-app-workspace.jpg",
       "bytes": 149434,
       "sha256": "4324641116a0883fd1ffc5dbda087b9937baafecd1e450044b76cb99a0893c92"
+    },
+    {
+      "path": "docs/history/README-before-0.23-refresh.md",
+      "bytes": 26513,
+      "sha256": "9d10e294d423d85905ec68eb65d790dbf0aa587938581a58ab2c9de5417d36de"
     },
     {
       "path": "electron-builder.config.cjs",
@@ -416,8 +451,8 @@
     },
     {
       "path": "integrations/codex/README.md",
-      "bytes": 1265,
-      "sha256": "896f450f72cb0738cd967e70df59a3262712a132bd39a067bb0656a2d7fec80e"
+      "bytes": 1703,
+      "sha256": "00f15708142b5a81824ef5c790c440d99e71e37cd9e345673df0c412bfe486e4"
     },
     {
       "path": "integrations/codex/assets/icon.png",
@@ -456,13 +491,13 @@
     },
     {
       "path": "integrations/codex/scripts/make-app.cjs",
-      "bytes": 4540,
-      "sha256": "d3c91f036978342827f5f164a094096779381fc66bdbf293d3a15cdadb01e1ca"
+      "bytes": 4707,
+      "sha256": "35c7b1c218d9095bd0956b1b300ff24c23f15437ce7d0c7100f8f988ef3d6111"
     },
     {
       "path": "integrations/codex/server/index.cjs",
-      "bytes": 3279,
-      "sha256": "345a23b5be88104b0dd4514e37de1801fd515d40c350d448f90b67e74f450065"
+      "bytes": 3710,
+      "sha256": "c4b58007c6f40e44b52c3da52fbe3ebfef925e0f0c0b1b784ca52297152a3a75"
     },
     {
       "path": "integrations/codex/server/service.cjs",

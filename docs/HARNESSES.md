@@ -57,7 +57,7 @@ MCP is the preferred integration when supported. A harness without MCP can invok
 ./make-app open /path/to/project
 ```
 
-Omit the project to use the current working directory. Omit output to use a fresh filename under the sibling `Make App Outputs` folder. Explicit desktop outputs use `.exe` on Windows, `.app` on macOS and `.run` on Linux. Creating an app does not run its project code. Opening the generated app does.
+Omit the project to use the current working directory. Omit output to use a fresh filename under the sibling `Make App Outputs` folder. Explicit desktop outputs use `.exe` on Windows, `.app` on macOS and `.run` on Linux. Packaging may run dependency installation and build/export scripts in a temporary snapshot. It does not automatically open the finished application. The JSON result includes `downloadFile`: the EXE on Windows, complete app ZIP on Mac, or executable on Linux. This is a private local file; upload or share it manually.
 
 For other MCP clients, `make-app config generic` prints a configuration containing real executable paths, with no shell quoting or runtime placeholders. `make-app mcp` starts the server on stdio. Clients can use the four tools or the `make-app` prompt when they support MCP prompts. No network listener, telemetry service or shared daemon is started.
 

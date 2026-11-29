@@ -11,7 +11,7 @@ Make App separates the computer that builds/launches a desktop project from devi
 | Linux ARM64 | AppImage | Executable `.run` | Native matrix runner |
 | iOS / iPadOS / Android / ChromeOS / other browser devices | Desktop converter not available | Hosted static web exports | Chromium responsive and offline checks passed; physical devices not certified |
 
-Desktop output includes the project snapshot, dependencies and a managed runtime or compiled build. It does not require the original folder or Make App on the recipient computer. The recipient must use a compatible OS and architecture. macOS apps travel as complete .app bundles; Windows .exe and Linux .run outputs travel as individual files. External APIs, credentials, OS libraries, services and hardware remain application requirements.
+Desktop output includes the project snapshot, dependencies and a managed runtime or compiled build. It does not require the original folder or Make App on the recipient computer. The recipient must use a compatible OS and architecture. **Download app** prepares a ZIP of the complete macOS .app bundle; Windows .exe and Linux .run outputs travel as individual files. Generated apps remain private local files until their owner uploads or shares them. External APIs, credentials, OS libraries, services and hardware remain application requirements.
 
 ## Web exports
 

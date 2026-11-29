@@ -13,7 +13,9 @@ const help = `Make App — local apps from any coding tool
   make-app config HARNESS
 
 Project defaults to the current directory. Output defaults to a fresh name in
-the sibling Make App Outputs folder. Creation never runs project code.
+the sibling Make App Outputs folder. Packaging may run dependency/build scripts
+in a temporary snapshot. The finished application is not automatically opened.
+The JSON downloadFile points to your private sharing file; uploads are manual.
 Connect changes only the selected project's configuration; it preserves other
 servers and comments. Hosts may require trust approval or a new session.
 `;

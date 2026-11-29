@@ -1,29 +1,67 @@
-name: Launch or setup problem
-description: Report a reproducible Make App problem without sharing credentials or private source.
+name: Bug report
+description: Report a creation, download, launch or coding-tool problem.
+title: "[Bug]: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [Getting started and troubleshooting](https://github.com/moonshineaitech/make-app/blob/main/docs/GETTING_STARTED.md) first.
+        Do not upload private projects, app-data backups, API keys, tokens or personal filesystem paths.
   - type: input
     id: version
     attributes:
-      label: Make App version and operating system
-      placeholder: 0.7.0, Windows 11 x64
+      label: Make App version
+      placeholder: "0.23.0; converter or complete coding-tool bundle"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and processor
+      placeholder: "Windows 11 x64; macOS Apple Silicon; Ubuntu 24.04 ARM64"
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Where does the problem happen?
+      options:
+        - Project selection or detection
+        - Create app
+        - Download app
+        - Normal Open app or double-click
+        - Temporary Check launch
+        - App data backup or restore
+        - Godot editor or export templates
+        - Codex, MCP, CLI or harness connection
+        - Interface or accessibility
+        - Static web export
     validations:
       required: true
   - type: input
     id: project
     attributes:
-      label: Project type and runtimes
-      description: Framework/runtime names and versions only; do not paste private source paths.
+      label: Project type and relevant runtimes
+      description: Framework/runtime/engine names and versions only. A minimal public sample is helpful.
+      placeholder: "TypeScript / Vite; Python / pygame; Godot 4 source or completed export"
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
-      label: Reproduction and expected result
-      description: Include a minimal public sample if possible. State the point where setup or launch fails.
+      label: Steps to reproduce
+      description: State the buttons or commands used, whether the app was moved, and whether its original folder is still present.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+      description: Distinguish normal Open app from Check launch, which deliberately stops its temporary test instance.
     validations:
       required: true
   - type: textarea
     id: output
     attributes:
-      label: Redacted error output
-      description: Remove API keys, tokens, environment values, personal paths, database contents and private source before posting.
+      label: Redacted error details or screenshot
+      description: Remove credentials, environment values, personal paths, database contents and private source before posting. Never attach a private data backup.

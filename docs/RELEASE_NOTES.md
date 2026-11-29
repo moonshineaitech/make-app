@@ -10,6 +10,12 @@ Generated apps are private local files. Nothing is automatically published.
 
 Native Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64 qualification passed for the published 0.23 assets. [Direct downloads](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0) and [exact release evidence](../qa/release-validation-0.23.json) are available. Builds remain unsigned previews and are not Apple notarized.
 
+## Documentation refresh — November 29, 2026
+
+The README now leads with direct converter/plugin downloads, short create/download/share steps and an explicit compatibility table. New getting-started, technical specification, development and documentation-index guides cover runtime/data formats, limits, checksums, source structure and release evidence. The previous README is preserved as a labeled historical snapshot. GitHub issue forms now capture OS/CPU, the action used and redacted errors.
+
+Current source CLI/MCP descriptions now correctly explain standalone source independence, build/setup execution during packaging and the private `downloadFile` result. This documentation/help update does not replace the published 0.23 binary assets or change their hashes; their exact source remains the commit recorded in the release evidence.
+
 ---
 
 # Make App 0.22 — standalone files, stable saves

@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a concrete improvement to the local create, download or open workflow.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the user's task and where the current flow gets in the way. Keep private project details out of the report.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should change?
+      description: Give a concrete example of the desired behavior and a practical way to verify it.
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Relevant OS, processor and project type
+      placeholder: "Windows x64 / Godot 4; Mac ARM64 / Python; all desktop targets"
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround or related issue
