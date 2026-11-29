@@ -1,5 +1,9 @@
 # Validation and open gates
 
+## 0.23 local Windows qualification
+
+The packaged Windows converter passed the complete create, private Download app, repeat-download reuse, persisted receipt, recent-app open, cold receiving-profile, source removal/relocation, CLI creation and simultaneous-app launch flow. All 139 applicable regression tests and 20 integration tests passed; one POSIX-only test was skipped. All twenty design usability checks passed. A real private project export was copied byte for byte into its owner’s Downloads folder and reuse was verified. No private app was published. [Sanitized local evidence](../qa/local-validation-0.23.json) records the limits; native release qualification follows separately.
+
 ## 0.22 native desktop release
 
 The published 0.22 prerelease passed native build, generated-app creation/open/shutdown, fresh receiving-profile, source-removal/relocation and harness-CLI acceptance on Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. Source/interface verification passed for the same commit. The canonical macOS startup-check path and isolated Windows extraction-cache regressions were corrected during this qualification.

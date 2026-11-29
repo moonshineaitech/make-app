@@ -3,7 +3,7 @@ async function until(fn){const requested=Number(process.env.APPDOCK_DIRECT_TIMEO
 let openingView,downloadDialogs=0;
 if(process.env.APPDOCK_DIRECT_TEST&&process.env.APPDOCK_DIRECT_NOTES_TEST){const target=process.env.APPDOCK_DIRECT_DOWNLOAD_FILE;if(!path.isAbsolute(target)||path.dirname(target)!==path.dirname(process.env.APPDOCK_DIRECT_TEST))throw Error('Download acceptance must save beside its test report.');require('electron').dialog.showSaveDialogSync=()=>{downloadDialogs++;return target;};}
 exports.captureOpening=async({win,summary})=>{
- openingView=await win.webContents.executeJavaScript('new Promise(resolve=>requestAnimationFrame(()=>{const p=document.getElementById("progress"),b=document.getElementById("close").getBoundingClientRect();resolve({progressValue:p.hasAttribute("value")?p.value:null,detail:document.getElementById("detail").textContent,cancelVisible:b.top>=0&&b.bottom<=innerHeight});}))');
+ openingView=await win.webContents.executeJavaScript('new Promise(resolve=>{const capture=()=>{const p=document.getElementById("progress"),b=document.getElementById("close").getBoundingClientRect();resolve({progressValue:p.hasAttribute("value")?p.value:null,detail:document.getElementById("detail").textContent,cancelVisible:b.top>=0&&b.bottom<=innerHeight});};requestAnimationFrame(capture);setTimeout(capture,250);})');
  assert.ok(openingView.cancelVisible,'Cancel is outside the opening window');
  if(summary.extracted){assert.equal(openingView.progressValue,1);assert.match(openingView.detail,/100%/);assert.match(openingView.detail,/files/);}else if(summary.cached)assert.equal(openingView.progressValue,null);
 };

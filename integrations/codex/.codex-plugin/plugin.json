@@ -1,6 +1,6 @@
 {
   "name": "make-app",
-  "version": "0.18.2",
+  "version": "0.23.0",
   "description": "Create desktop apps and installable web exports from local projects.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
@@ -8,7 +8,7 @@
   "interface": {
     "displayName": "Make App",
     "shortDescription": "Create a desktop or installable web app",
-    "longDescription": "Create native desktop apps for Windows, macOS or Linux using an existing project folder, or export a static web build for phones and browsers. Desktop outputs require their original folder; web exports require HTTPS hosting. Independent local preview.",
+    "longDescription": "Create standalone desktop apps for Windows, macOS or Linux from a local project. Download the finished app file to share or manually upload it to your own store. Desktop exports include their project and supported runtime; web exports need HTTPS hosting. Independent local preview.",
     "developerName": "GoldRock AI",
     "category": "Developer Tools",
     "defaultPrompt": [

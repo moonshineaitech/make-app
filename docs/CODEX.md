@@ -33,6 +33,8 @@ The plugin includes a `run-project` skill. Ask naturally or explicitly invoke `$
 
 Desktop output must match the current host: `.exe` on Windows, `.app` on macOS, `.run` on Linux. Output is optional; explicit output paths must be absolute and new. Packaging may execute dependency/build scripts in a temporary source snapshot with your account permissions. It does not open the finished application. The result includes its project, dependencies and runtime or compiled artifact; the original project folder is not required. Secrets and external services are not automatically included.
 
+The result also includes `downloadFile`: the EXE on Windows, a complete app ZIP on Mac, or the executable on Linux. The skill links this user’s generated file so they can move it or upload it manually to Gumroad or their own website. Projects and generated apps remain local and private; creating an app does not publish it.
+
 For a project-only connection, use **Connect Coding Tool** and select Codex instead of the global plugin installer. This registers MCP for that trusted project without changing your global profile; the global plugin also supplies its skill. Choose one route to avoid duplicate tool entries. The server offers a `make-app` prompt in clients that expose MCP prompts. See [other harnesses and CLI use](HARNESSES.md).
 
 ## Update or remove

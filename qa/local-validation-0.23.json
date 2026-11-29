@@ -1,0 +1,62 @@
+{
+  "version": "0.23.0",
+  "platform": "win32",
+  "arch": "x64",
+  "scope": "Local working-tree packaged Windows qualification; native release qualification is separate",
+  "localConverter": {
+    "bytes": 137927346,
+    "sha256": "d2b63b1ab1b3944aeac19c184ded53029474f3a34b5d70b2d6a511591198ff3c"
+  },
+  "regression": {
+    "total": 140,
+    "passed": 139,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integration": {
+    "passed": 20,
+    "failed": 0
+  },
+  "usability": {
+    "themes": 20,
+    "violations": 0
+  },
+  "desktop": {
+    "passed": true,
+    "platform": "win32",
+    "arch": "x64",
+    "version": "0.23.0",
+    "desktopConversion": true,
+    "privateAppDownload": true,
+    "downloadReceiptSaved": true,
+    "cliDownloadFile": true,
+    "automaticDesktopOutput": true,
+    "savePrompts": 0,
+    "openFromCreator": true,
+    "lastProjectRestored": true,
+    "directLaunch": true,
+    "coldRuntimeSetup": true,
+    "stopped": true,
+    "sourceCopied": true,
+    "standalone": true,
+    "originalProjectFolderRequired": false,
+    "sourceRemovedBeforeLaunch": true,
+    "outputRelocated": true,
+    "harnessCliCreation": true,
+    "automaticOutput": true,
+    "cliAppLaunch": true,
+    "simultaneousAppLaunches": true
+  },
+  "actualProjectDownload": {
+    "private": true,
+    "published": false,
+    "byteForByteVerified": true,
+    "reuseVerified": true,
+    "sourceRequiredForDownload": false
+  },
+  "limitations": [
+    "Unsigned preview",
+    "Mac/Linux native release qualification recorded separately",
+    "Startup acceptance does not prove complete project functionality"
+  ]
+}

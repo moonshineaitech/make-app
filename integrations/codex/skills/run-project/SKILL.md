@@ -12,3 +12,7 @@ For a phone/browser app, use `make_executable` with `format: "web"`; the output 
 Use `open_project` when the user wants to choose output in the converter UI. Avoid a project library or manual configuration when detection succeeds. Creating an app and testing its launch are separate operations; execute it only within the task's authorized scope and report observed behavior.
 
 The complete plugin archive for the current OS includes the builder and Node. If the builder is missing, identify the missing bundle or `APPDOCK_BUILDER` override rather than claiming an app exists. Keep credentials out of arguments, exported files and chat. Missing secrets, services and platform SDKs remain project requirements. Do not infer signing, clean-machine or physical-device acceptance from a successful local window.
+
+## Deliver the app file
+
+After desktop creation, return a clickable absolute-file link to downloadFile when supplied, otherwise executable. This is the user’s generated application, not the Make App converter. Windows/Linux files can be shared directly; the desktop builder supplies a ZIP of a complete Mac app for this route. Explain that recipients use a matching OS/CPU without the original project folder or Make App installation. Keep generated apps local and private. The user can manually upload their file to Gumroad or their own site; do not publish it or create a storefront unless specifically asked.

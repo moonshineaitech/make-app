@@ -55,7 +55,7 @@ async function make({ path: source, output, target, format = 'desktop' }) {
   const resultFile = path.join(temporary, 'result.json');
   try {
     await new Promise((resolve, reject) => {
-      const invocation = platform.builderCommand(executable, ['--make-executable', root, '--output=' + output,
+      const invocation = platform.builderCommand(executable, ['--make-executable', root, '--downloadable', '--output=' + output,
         '--result-file=' + resultFile, ...(target ? ['--target=' + target] : [])]);
       const child = spawn(invocation.command, invocation.args, {
         env: { ...process.env, ...(process.platform === 'linux' ? { APPIMAGE_EXTRACT_AND_RUN: '1' } : {}) },

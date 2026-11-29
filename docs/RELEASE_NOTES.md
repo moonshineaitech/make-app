@@ -1,3 +1,17 @@
+# Make App 0.23 — your app, ready to download
+
+Generated apps are private local files. Nothing is automatically published.
+
+- **Download app** saves the current completed app in Downloads. It is available on the success screen, in Export, and in Recent apps.
+- Windows saves the generated EXE, Mac saves a ZIP containing the complete app bundle, and Linux saves the generated executable.
+- Downloads retain a local checksum receipt, reuse an unchanged copy and preserve conflicting existing files. Cancellation removes the temporary copy and preserves the original export.
+- Codex/CLI/MCP creation returns a `downloadFile` path. Skills link that user’s generated app, which they can upload manually to their own store.
+- This publishes Make App itself; users’ generated apps remain local. Existing design collections and Open app workflow are preserved.
+
+Native release qualification is recorded separately. Builds remain unsigned previews and are not Apple notarized.
+
+---
+
 # Make App 0.22 — standalone files, stable saves
 
 Choose a local project and create an app people can open directly. Recipients do not need Make App, the original project folder or a Make App account. Desktop output must match the recipient's operating system and processor.

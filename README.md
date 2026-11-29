@@ -25,6 +25,8 @@ Public 0.22 desktop previews. Download the file for your own OS and processor; n
 3. Click **Create app**. A fresh executable is saved on your Desktop automatically.
 4. Click **Open app**. Next time, double-click the Desktop file.
 
+**Your app file belongs to you.** After creating a desktop app, click **Download app** to save it in your Downloads folder. Windows produces an EXE; macOS produces a ZIP containing the complete app bundle; Linux produces an executable `.run` file. The action is also available in **Export** and **Views → Recent apps**. An unchanged download is reused; an existing different file is preserved. Generated apps stay local and private. Upload your finished file yourself to Gumroad, your own website or another store. Recipients do not need Make App or the original project folder. Build on the matching OS and processor; phones/tablets use a separate static web export.
+
 Make App remembers your last project and recently chosen folders. Setup is detected automatically; choose an entry point only when a project has several. Existing Desktop files are preserved. The persistent bottom toolbar provides **Designs**, **Projects**, **Export** and **Views** in every design, including the original ten.
 
 Open **Export** (or press **Alt+E**) to choose desktop or static web output, see Windows/macOS/Linux and CPU options, and choose a save location. Desktop creation runs on the matching OS and CPU; another target shows the matching download and explains which computer is needed. **Use this computer** restores the correct target. Unsupported standalone runtimes are explained before creation begins.
