@@ -71,8 +71,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24233,
-      "sha256": "79e746ce6da57f1ad946162e5eac123102516884634d00b2723935f45f9e6773"
+      "bytes": 25495,
+      "sha256": "953a206b54ace42781c128c54f7c05344355c52af4970972ed90a5e281e86b51"
     },
     {
       "path": "SECURITY.md",
@@ -136,8 +136,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 24043,
-      "sha256": "6d5606d515d76797f4eec5be1f139feb11665f1ab84d2c408c70d50eaa8b9520"
+      "bytes": 27322,
+      "sha256": "1f5d737b7619faac6cf18fd440f63ae9fdcc73794f2d049793609dbc7c4eec83"
     },
     {
       "path": "docs/RELEASING.md",
@@ -146,8 +146,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 14134,
-      "sha256": "7528e0a3a1f0b96d270abb8d8d6a2fccec85ab7fa78e0d26589708176ef43028"
+      "bytes": 14956,
+      "sha256": "d675a70af068a167cbe2d2d187d2e9177ab0400304abbc1e081f12e92b4d2d16"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -516,8 +516,8 @@
     },
     {
       "path": "marketing/cover.html",
-      "bytes": 4114,
-      "sha256": "ffd4376fb7302f88c6aab779e11f558fc0bf6b006a839080ca9ac9358a031b0e"
+      "bytes": 4178,
+      "sha256": "9e20edd29f4d3396d12f7973ae1818d550427d8759c8f924804e5e5685ae8a19"
     },
     {
       "path": "marketing/cover.png",
@@ -526,8 +526,8 @@
     },
     {
       "path": "marketing/thumbnail.png",
-      "bytes": 503472,
-      "sha256": "5ef56992d9330e0ee5bb07db85b3e953050f93725715e728ce474b9c173d3399"
+      "bytes": 523001,
+      "sha256": "3c95824a15a62d14ed2895479814a476b4c3c24a7e08a59d55ab243891d2faea"
     },
     {
       "path": "native/lean/Cargo.lock",
@@ -628,6 +628,11 @@
       "path": "qa/originals-smoke.json",
       "bytes": 68390,
       "sha256": "814ff728dd9c1107ea2a0f3fc14a1ee4fffadcf795589f1e338cb9eb7514fd05"
+    },
+    {
+      "path": "qa/release-validation-0.22.json",
+      "bytes": 9704,
+      "sha256": "bd85045d666bf365e8b8c5e43b8413d55ade8479f827e8b8e44b1376d65f3fa7"
     },
     {
       "path": "qa/views-smoke.json",

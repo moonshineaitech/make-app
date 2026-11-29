@@ -1,10 +1,45 @@
-# Make App 0.22.0 — stable app data, smaller native exports and Godot source
+# Make App 0.22 — standalone files, stable saves
 
-Rebuilds of the same local project and selected target retain a stored app identity. The creator can adopt the latest available matching earlier export. Browser sessions retain that identity, and local web apps keep a stable loopback origin. Supported programs receive MAKE_APP_DATA_DIR and APPDOCK_APP_DATA for persistent files. Data schema migration and arbitrary project-relative files remain application responsibilities.
+Choose a local project and create an app people can open directly. Recipients do not need Make App, the original project folder or a Make App account. Desktop output must match the recipient's operating system and processor.
 
-Eligible Windows x64 native applications use a small native runner with streamed payload verification/extraction and the existing Windows process supervisor. Exported native apps no longer need the complete creator runtime. Projects needing linked files or unsupported launch features retain the full runtime.
+## One-click downloads
 
-Godot 4 source export discovers a host preset and an available editor/templates, imports and exports in a temporary snapshot, and packages the result. Source files are preserved. Native macOS source export remains unqualified and requires its application-bundle adapter; existing matching desktop builds remain a separate route.
+| Computer | Download |
+| --- | --- |
+| Windows x64 | [Download EXE](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Windows-x64.exe) |
+| Mac with Apple Silicon | [Download app ZIP](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-macOS-arm64.zip) |
+| Mac with Intel | [Download app ZIP](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-macOS-x64.zip) |
+| Linux x64 | [Download AppImage](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Linux-x64.AppImage) |
+| Linux ARM64 | [Download AppImage](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Linux-arm64.AppImage) |
+
+Windows: open the EXE. macOS: extract the ZIP and open Make App.app. Linux: allow the AppImage to execute using your file manager and open it. These are unsigned previews; publisher signing and Apple notarization remain open gates.
+
+## What changed
+
+- Rebuilding the same local project/target retains its app identity. Local web apps also keep their browser origin, allowing saved browser data to survive a rebuild.
+- Eligible Windows native games use a small Rust runner instead of embedding the complete converter runtime.
+- Godot 4 source projects export from a temporary copy when the editor and matching templates are available. Choose SDK paths once in Export options when automatic detection needs help. Godot macOS source packaging remains unqualified; desktop converter support and engine-specific source adapters are separate.
+- Recent apps can open, back up and restore managed browser/profile data. Close the app first; restoration retains the previous profile. Native framework saves outside that profile need their own backup.
+- Generated browser apps can save user-initiated file exports through a native Save dialog. Background and foreign-origin download requests remain blocked.
+- Shared snapshots omit agent histories and regenerable editor caches. Windows uses shorter extraction paths for nested native tools, and macOS startup checks handle canonical system path aliases while refusing redirected profiles.
+- All twenty Aero appearances share the same creator and utility controls.
+
+## Coding tools
+
+Download the complete **Codex Plugin** archive for your OS from Assets. It includes Node and the converter. Extract it into a stable folder, run **Install Codex Plugin**, and open a new chat. Other harnesses can use **Connect Coding Tool** or the included CLI/MCP bridge. This independent integration is not an approved OpenAI Directory listing.
+
+## Evidence and scope
+
+BUILD-VERIFICATION.json identifies the exact passing source and five native platform jobs. Platform manifests and SHA256SUMS files identify the downloaded assets. The workflow creates and opens generated desktop apps, tests source removal/relocation, checks shutdown and exercises fresh runtime setup on the corresponding host.
+
+Local Windows checks additionally exercised an actual TypeScript application across two rebuilt exports, a real Godot source export, note editing/text export and browser-data backup/restore. Tests intentionally close their temporary copies; normal generated apps remain open until the user closes them or their own program ends. A startup check is not a complete gameplay or authenticated-cloud test.
+
+Generated Windows apps use an EXE, Mac apps use a complete .app bundle, and Linux apps use a .run file. Those finished outputs carry their project snapshot and supported runtime or compiled artifact. External accounts, APIs, databases, hardware and OS libraries remain project requirements.
+
+Native Android APK and iOS IPA export are not included. Static web exports support compatible browsers and HTTPS hosting; they do not turn arbitrary desktop/backend programs into mobile-native apps. Physical-mobile, clean-machine, manual screen-reader/high-DPI and publisher-trust acceptance remain open.
+
+The MIT-licensed [source and original starter projects](https://github.com/moonshineaitech/make-app) are free. No website deployment or account is needed to use the local converter.
+
 
 ## Previous: Make App 0.21.0 — reconnect moved apps
 

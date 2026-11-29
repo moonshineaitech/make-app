@@ -1,5 +1,12 @@
 # Validation and open gates
 
+## 0.22 native desktop release
+
+The published 0.22 prerelease passed native build, generated-app creation/open/shutdown, fresh receiving-profile, source-removal/relocation and harness-CLI acceptance on Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. Source/interface verification passed for the same commit. The canonical macOS startup-check path and isolated Windows extraction-cache regressions were corrected during this qualification.
+
+[Release verification](../qa/release-validation-0.22.json) records the exact source revision, workflow runs and all public file digests. Publisher signing, Apple notarization, clean-machine coverage, physical mobile and manual screen-reader/high-DPI acceptance remain open. This is a desktop preview; native Android APK and iOS IPA exports are not included.
+
+
 ## 0.22 local Windows qualification
 
 The local Windows x64 converter passed 134 regression tests with one POSIX-only skip, all 20 coding-tool integration tests, two native-runner tests, all twenty design usability checks and 54 utility checks. The source commit and EXE hash are recorded in [the sanitized evidence](../qa/local-validation-0.22.json).

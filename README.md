@@ -10,6 +10,14 @@ Turn a local project into an app you can double-click. Make App detects its setu
 
 The creator includes twenty selectable Frutiger Aero themes and a Classic appearance. The complete product website includes the same interactive renderer. [Preview, build and verify the website](docs/INTERFACE.md) with `npm run preview:site`.
 
+## Direct downloads
+
+[Windows x64 · EXE](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Windows-x64.exe) · [Mac · Apple Silicon](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-macOS-arm64.zip) · [Mac · Intel](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-macOS-x64.zip) · [Linux · x64](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Linux-x64.AppImage) · [Linux · ARM64](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Linux-arm64.AppImage)
+
+Public 0.22 desktop previews. Download the file for your own OS and processor; no GitHub account is required. On Mac, extract the ZIP and open the .app. On Linux, mark the AppImage executable before opening it. These previews remain unsigned and are not Apple-notarized.
+
+[Windows coding-tool bundle](https://github.com/moonshineaitech/make-app/releases/download/v0.22.0/Make-App-Codex-Plugin-Windows-x64.zip) includes Node and Make App for Codex/CLI/MCP use. Other OS bundles are under [release assets](https://github.com/moonshineaitech/make-app/releases/tag/v0.22.0). Recipients of your generated desktop apps do not need the converter or plugin.
+
 ## Start here
 
 1. Download the converter for your computer from **Releases**.
