@@ -4,6 +4,7 @@ public-release/
 .language-test-data/
 work/
 native/bin/
+native/lean/target/
 integrations/marketplace/plugins/
 integrations/codex/bin/
 integrations/codex/server/runtime/

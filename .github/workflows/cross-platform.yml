@@ -28,6 +28,7 @@ jobs:
       - run: npm run public:check
       - run: npm run build:supervisor
       - run: npm run build:launcher
+      - run: npm run build:native-runner
       - name: Verify portable SHA-256 vectors
         shell: bash
         run: |

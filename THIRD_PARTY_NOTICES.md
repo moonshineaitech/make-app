@@ -25,3 +25,7 @@ The ten Aero scene backgrounds were generated for Make App using the built-in im
 - node-addon-api — MIT, Node.js contributors (dependency of node-pty). Package license files are included with distributed dependencies.
 
 The photographic creator materials use the same original generated concepts. Text-free plates were edited using the built-in image-generation tool, then source artwork and control materials were extracted for live HTML controls. Asset hashes and the reconstruction method are in src/ui/assets/photographic/provenance.json.
+
+## Small native runner
+
+The Windows native runner uses flate2 and serde_json with their pinned dependencies in native/lean/Cargo.lock. Its compiled dependency inventory and original license texts are included in native/lean/licenses and in generated native exports under licenses/make-app-runtime.

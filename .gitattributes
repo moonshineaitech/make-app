@@ -3,3 +3,4 @@
 *.png binary
 *.ico binary
 *.whl binary
+native/lean/licenses/** -whitespace

@@ -1,6 +1,6 @@
 {
   "name": "appdock",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "description": "Create desktop apps and installable web exports from local projects",
   "author": "GoldRock AI",
   "license": "MIT",
@@ -34,7 +34,8 @@
     "test:views": "node scripts/run-design-check.cjs --views",
     "test:originals": "node scripts/run-design-check.cjs --originals",
     "test:motion": "node scripts/run-design-check.cjs --motion",
-    "test:usability": "node scripts/run-design-check.cjs --usability"
+    "test:usability": "node scripts/run-design-check.cjs --usability",
+    "build:native-runner": "node scripts/build-native-runner.cjs"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",
@@ -116,6 +117,14 @@
       {
         "from": "native/bin/appdock-launcher-win-x64.exe",
         "to": "bin/appdock-launcher.exe"
+      },
+      {
+        "from": "native/bin/make-app-native-win-x64.exe",
+        "to": "bin/make-app-native.exe"
+      },
+      {
+        "from": "native/lean/licenses",
+        "to": "native-licenses"
       }
     ],
     "npmRebuild": false,

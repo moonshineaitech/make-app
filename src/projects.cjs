@@ -33,10 +33,11 @@ async function discover(root,{shallow=false,target}={}){
   const manifest=names.includes('appdock.json')?JSON.parse(await read('appdock.json')):null;
   if(manifest?.schemaVersion===2)return record(root,manifest,'Project recipe');
   if(manifest)return null; // Legacy manifest stays compatible.
+  if(names.includes('project.godot'))return require('./godot-export.cjs').record(root,target);
   const language=await require('./languages.cjs').discover(root,{names,target});if(language)return language;
   const xcode=names.find(n=>n.endsWith('.xcodeproj')||n.endsWith('.xcworkspace'));
   if(xcode)return record(root,{mode:'tool',requirements:['xcodebuild'],run:['xcodebuild',xcode.endsWith('.xcworkspace')?'-workspace':'-project',xcode,'build'],notes:['Apple targets require macOS and the appropriate Xcode SDK. A Windows host cannot launch an iOS or macOS-only app.']},'Apple / Xcode target');
-  if(names.includes('project.godot'))return record(root,{mode:'native',requirements:['godot'],run:['godot','--path','.']},'Godot game');
+
   const unity=names.includes('Assets')&&names.includes('ProjectSettings');
   if(unity)return record(root,{mode:'native',requirements:['Unity'],run:['Unity','-projectPath','{root}'],notes:['Unity must be on PATH or the run command must point to your Unity editor executable.']},'Unity project');
   let pkg;if(names.includes('package.json'))pkg=JSON.parse(await read('package.json'));

@@ -1,4 +1,12 @@
-# Make App 0.21.0 — reconnect moved apps
+# Make App 0.22.0 — stable app data, smaller native exports and Godot source
+
+Rebuilds of the same local project and selected target retain a stored app identity. The creator can adopt the latest available matching earlier export. Browser sessions retain that identity, and local web apps keep a stable loopback origin. Supported programs receive MAKE_APP_DATA_DIR and APPDOCK_APP_DATA for persistent files. Data schema migration and arbitrary project-relative files remain application responsibilities.
+
+Eligible Windows x64 native applications use a small native runner with streamed payload verification/extraction and the existing Windows process supervisor. Exported native apps no longer need the complete creator runtime. Projects needing linked files or unsupported launch features retain the full runtime.
+
+Godot 4 source export discovers a host preset and an available editor/templates, imports and exports in a temporary snapshot, and packages the result. Source files are preserved. Native macOS source export remains unqualified and requires its application-bundle adapter; existing matching desktop builds remain a separate route.
+
+## Previous: Make App 0.21.0 — reconnect moved apps
 
 Recent apps can reconnect a moved or renamed standalone export with **Find moved app**. Its native picker accepts a finished app, compares its bounded embedded settings with the saved export identity, updates that entry and refreshes the current app’s Open action. Cancelled selection and a different export preserve the saved location. Local fallback history follows the new path without adding a duplicate row. Missing current exports no longer leave Open enabled.
 
