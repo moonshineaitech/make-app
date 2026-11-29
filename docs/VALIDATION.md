@@ -1,5 +1,18 @@
 # Validation and open gates
 
+## 0.22 local Windows qualification
+
+The local Windows x64 converter passed 134 regression tests with one POSIX-only skip, all 20 coding-tool integration tests, two native-runner tests, all twenty design usability checks and 54 utility checks. The source commit and EXE hash are recorded in [the sanitized evidence](../qa/local-validation-0.22.json).
+
+An actual TypeScript server project was exported twice with the packaged converter, opened with isolated receiving profiles, system Node unavailable and runtime downloads blocked. Both exports kept the same app identity and browser origin, and a saved browser preference survived the second export. Its source fingerprint stayed unchanged. A Windows long-path regression now launches a bundled native tool from the shorter runtime cache.
+
+An actual Godot source project was exported through the packaged converter without changing its source fingerprint. Its small native runner passed headless startup and shutdown in a temporary receiving profile. The public Godot starter also completed its save/read self-test with engine notices included. These are not complete gameplay checks.
+
+The public Glass Notes starter passed editing, user-initiated text export through a native Save dialog, saved-note continuity across two exports, browser-profile backup/restore and preservation of the previous profile. No private project files or raw private logs are included in the public evidence or starter kit.
+
+This is local Windows evidence, not native Mac/Linux qualification or a signed stable release. A separate release build records the exact platform assets it actually qualifies.
+
+
 ## 0.21 local Windows qualification
 
 The final local Windows x64 converter passed 122 regression tests, with one POSIX-only test skipped, and all 20 plugin/integration tests. Every approved design passed missing-export recovery controls, disabled unavailable Open actions, historical-check guidance, readable native menus, narrow layouts and automated accessibility checks. The utility views passed 54 checks. The local built browser demo continued to label simulated startup checks explicitly.

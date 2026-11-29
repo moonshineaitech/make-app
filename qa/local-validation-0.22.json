@@ -1,0 +1,66 @@
+{
+  "version": "0.22.0",
+  "runtimeSourceCommit": "b7b1d140a6be092f17738c815d4f22999e7286da",
+  "windowsSha256": "1163a043101215c52163288d58dc254d229413c0bedcd1fe5fe2f70727c3be9e",
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "unitTests": {
+    "total": 135,
+    "passed": 134,
+    "failed": 0,
+    "skipped": 1
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0,
+    "includesGodotInspection": true
+  },
+  "nativeRunnerTests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "interface": {
+    "themes": 20,
+    "utilityChecks": 54,
+    "automatedAccessibilityViolations": 0
+  },
+  "actualWebProject": {
+    "createdWithPackagedConverter": true,
+    "standalone": true,
+    "bundledNode": true,
+    "systemNodeUnavailable": true,
+    "runtimeDownloadsBlocked": true,
+    "sourceFingerprintUnchanged": true,
+    "rebuilds": 2,
+    "stableIdentity": true,
+    "stableBrowserOrigin": true,
+    "savedBrowserPreferenceSurvivedRebuild": true
+  },
+  "actualGodotSource": {
+    "createdWithPackagedConverter": true,
+    "standalone": true,
+    "sourceFingerprintUnchanged": true,
+    "runnerKind": "native",
+    "bytes": 130413368,
+    "startupCheck": "passed",
+    "temporaryProfileRemoved": true,
+    "scope": "Headless process startup and shutdown; not complete gameplay"
+  },
+  "publicNotesExample": {
+    "editAndExportText": true,
+    "userSaveDialogRequested": true,
+    "rebuilds": 2,
+    "noteSurvivedRebuild": true,
+    "browserProfileBackupAndRestore": true,
+    "priorProfileRetained": true,
+    "sourceFingerprintUnchanged": true
+  },
+  "windowsLongPathRegression": {
+    "nativeToolLaunchFromShortCache": true,
+    "fullBundleHashValidated": true
+  },
+  "githubActionsRun": false,
+  "websitePublished": false,
+  "binaryReleasePublished": false,
+  "scope": "Local Windows evidence only. Signing, fresh-machine, native Mac/Linux, physical-mobile, manual accessibility and vendor-directory acceptance remain separate gates."
+}

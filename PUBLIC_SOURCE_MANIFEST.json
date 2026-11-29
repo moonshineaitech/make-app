@@ -146,8 +146,13 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 12501,
-      "sha256": "ea65be276c53aca32e9b9cbe6c4a0ebe80ace6d34cdd882b56180a9720406e64"
+      "bytes": 14134,
+      "sha256": "7528e0a3a1f0b96d270abb8d8d6a2fccec85ab7fa78e0d26589708176ef43028"
+    },
+    {
+      "path": "docs/assets/creator-kit-notes.png",
+      "bytes": 939773,
+      "sha256": "04f95fd2562664fae71585d6ddf79d33eeb11169c5e7b26102748ecf5f39f1b3"
     },
     {
       "path": "docs/assets/make-app-light.png",
@@ -495,6 +500,36 @@
       "sha256": "bc9475a24f79cc72908d45c9fd4a072da09b4c065b17b3f3f0cca33024057ea5"
     },
     {
+      "path": "marketing/GUMROAD-LISTING.md",
+      "bytes": 3933,
+      "sha256": "fff34e1bd1a798798bcd2499a6148fada1dea90d23589c1740ac87eb4e8f65d4"
+    },
+    {
+      "path": "marketing/LAUNCH-COPY.md",
+      "bytes": 2885,
+      "sha256": "641b35157e805adb8b09ecb2a64d87922c6c6b0809366daa0a58383d7e519f3e"
+    },
+    {
+      "path": "marketing/QUICKSTART.md",
+      "bytes": 2750,
+      "sha256": "27fc77dbf2447f1bb1421882656e24dff021cea9dbc7aa52cab73cb68a26af2b"
+    },
+    {
+      "path": "marketing/cover.html",
+      "bytes": 4114,
+      "sha256": "ffd4376fb7302f88c6aab779e11f558fc0bf6b006a839080ca9ac9358a031b0e"
+    },
+    {
+      "path": "marketing/cover.png",
+      "bytes": 674385,
+      "sha256": "bf1c4f641b8ae35630429ccfe9101d7ef6340c0b1e591b8eab4483eb176d83b7"
+    },
+    {
+      "path": "marketing/thumbnail.png",
+      "bytes": 503472,
+      "sha256": "5ef56992d9330e0ee5bb07db85b3e953050f93725715e728ce474b9c173d3399"
+    },
+    {
       "path": "native/lean/Cargo.lock",
       "bytes": 3940,
       "sha256": "62c4791a6c39002c6a2f427bb5ba48f41e1da167377eff53cfb4df8f3ea597f5"
@@ -573,6 +608,11 @@
       "path": "qa/local-validation-0.21.json",
       "bytes": 2329,
       "sha256": "576eb22ce528a1ad5339c2dc602b631c0c260ac0780cae2efaa9a9b2364338e0"
+    },
+    {
+      "path": "qa/local-validation-0.22.json",
+      "bytes": 1951,
+      "sha256": "be4254475754df54954dcbb2132a447be25899e79c401fb746c5a441eb88256a"
     },
     {
       "path": "qa/local-validation-0.8.json",
