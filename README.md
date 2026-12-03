@@ -1,14 +1,18 @@
 # Make App
 
-**Turn a local project into an app you can move, open and share.**
+**Turn a supported project folder into a desktop app you can open and share.**
 
 Choose your project. Make App detects its setup, prepares supported dependencies and saves a standalone desktop app. Click **Download app** to get your finished file, then upload it yourself to Gumroad, your website or another download host. Recipients do not need Make App or the original project folder.
 
 **Free · MIT licensed · Local execution · No Make App account or API key**
 
+Already made a small app or game with Codex or another coding tool? Make App packages that existing project into a finished file: an EXE on Windows, an app bundle on Mac, or an executable on Linux. You can try the included [Glass Notes starter](docs/GETTING_STARTED.md#try-a-starter-first) before using your own project.
+
+**Make App** is the packaging tool. **Your exported app** is the separate file you create. The optional **Creator Kit** is a prepared Windows examples-and-guides bundle; it does not unlock paid software features. Make App does not write a new game from a text prompt or host an online store.
+
 [Quick start](docs/GETTING_STARTED.md) · [Technical specifications](docs/TECHNICAL_SPECIFICATIONS.md) · [Codex](docs/CODEX.md) · [Other coding tools](docs/HARNESSES.md) · [All documentation](docs/README.md)
 
-![Make App desktop creator](docs/assets/make-app-windows.png)
+![Make App 0.23 desktop creator with the Glass Notes starter selected](docs/assets/make-app-0.23.png)
 
 <a id="direct-downloads"></a>
 <a id="choose-your-download"></a>
@@ -111,6 +115,12 @@ The published 0.23 release passed native converter creation, private app downloa
 Release assets include the five converters, five complete coding-tool bundles, per-platform SHA-256 lists, CycloneDX dependency inventories, platform manifests and `BUILD-VERIFICATION.json`: **26 files in total**. [Exact source and asset hashes](qa/release-validation-0.23.json) · [Native acceptance run](https://github.com/moonshineaitech/make-app/actions/runs/46302089519) · [Source/interface run](https://github.com/moonshineaitech/make-app/actions/runs/46302091206).
 
 Publisher signing, Apple notarization, broader clean-machine/library testing and manual accessibility acceptance remain open. The [validation record](docs/VALIDATION.md) separates current release evidence from earlier real-project checks.
+
+## Creator Kit and launch materials
+
+The app and starter source are free. The optional Windows Creator Kit organizes two runnable examples, three editable starters and practical guides. Its Gumroad listing is still a draft; no checkout URL is published here. Use the [free downloads above](#download-make-app) to get Make App now.
+
+The repository includes the latest [first-time buyer guide](marketing/QUICKSTART.md), [buyer FAQ](marketing/BUYER-FAQ.md), [draft listing](marketing/GUMROAD-LISTING.md), [launch copy](marketing/LAUNCH-COPY.md) and [campaign images with editable layouts](marketing/README.md). Private project exports and customer data are not included.
 
 ## Get help or contribute
 

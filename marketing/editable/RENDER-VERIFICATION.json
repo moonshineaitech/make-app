@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "panels": [
+    {
+      "name": "01-cover",
+      "panel": "cover",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "02-workflow",
+      "panel": "workflow",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "03-share",
+      "panel": "share",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "04-included",
+      "panel": "included",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "05-designs",
+      "panel": "designs",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "06-projects",
+      "panel": "projects",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "07-coding-tools",
+      "panel": "coding",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "08-before-buying",
+      "panel": "buy",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "cover-botanical",
+      "panel": "botanical",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "thumbnail",
+      "panel": "thumbnail",
+      "width": 1000,
+      "height": 1000,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "social-wide",
+      "panel": "social",
+      "width": 1600,
+      "height": 900,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "social-square",
+      "panel": "social-square",
+      "width": 1080,
+      "height": 1080,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "social-story",
+      "panel": "story",
+      "width": 1080,
+      "height": 1920,
+      "problems": [],
+      "missingImages": []
+    },
+    {
+      "name": "preview-sheet",
+      "panel": "contact",
+      "width": 1600,
+      "height": 720,
+      "problems": [],
+      "missingImages": []
+    }
+  ]
+}

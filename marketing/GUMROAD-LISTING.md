@@ -1,55 +1,83 @@
-# Make App Creator Kit
+# Make App Creator Kit — Windows
 
-**A project you can double-click. A starting point you can make your own.**
+**Turn a supported project folder into a desktop app you can open and share.**
 
-Turn supported local projects into standalone desktop apps, then learn the workflow with three small, editable projects. Build on your computer. Move the finished app. Keep your source folder at home.
+Already built a small app or game with Codex or another coding tool? Make App reads its setup and packages it into a finished file. On Windows, that file is an `.exe`. The person opening it does not need Make App or your original project folder.
 
-## Product summary
+The **Creator Kit** is the optional Windows bundle: Make App 0.23, two finished examples, three editable starter projects and step-by-step guides. You can try an example before packaging anything.
 
-A Windows download, three editable starter projects and a practical guide to creating, sharing and updating local apps.
+**Make App and the starter sources are also available free under the MIT license on [GitHub](https://github.com/moonshineaitech/make-app).** The paid kit is an optional, organized convenience bundle with prepared examples and guidance. It does not unlock exclusive software features.
 
-## Included
+## Is this for me?
 
-- Make App for Windows x64, with twenty Frutiger Aero designs and Classic appearance.
-- Glass Notes: a local notes app with automatic saving and text export.
-- Orbital Garden: a Godot game with floating orbs and a saved best score.
-- CSV Summary: a Python tool that summarizes an included CSV file.
-- Editable source for every starter, a quick-start guide, checksums and license information.
+This kit is for someone who already has a local project, or wants to learn with the included examples. You do not need to write a Make App configuration file for recognized project layouts. Some projects still need dependencies, build tools or an entry-point choice.
 
-Make App detects supported project setup, creates an executable and keeps a local list of your exports. Windows native games can use its smaller native runner. Browser and console apps include the desktop runtime they require. Rebuilding the same local project keeps its Make App identity; supported browser storage keeps its origin. Recent apps provides startup checks, moved-file recovery and managed-data backup options.
+Make App packages an existing project. It does not write a new game from a text prompt, operate an online store or host your app. Codex and other coding tools are optional, separate software.
 
-## Your first app
+**Three names to know:** Make App is the packaging tool. The Creator Kit is this download bundle. Your finished app is the separate file you create and can share.
 
-1. Open Make App.
-2. Choose the included Glass Notes folder.
-3. Click Create app, then Open app.
-4. Write a note. Close the app, move its EXE and open it again.
+## How it works
 
-The exported app includes its project snapshot. The original folder and converter are not needed to run it on a compatible computer.
+Choose a local project, let Make App read its setup and click **Create app**. The finished desktop app includes its project snapshot and supported runtime or compiled build. Click **Download app** to get your own sharing file, then upload it manually to your site, Gumroad or another host.
+
+The receiving computer does not need Make App or your original project folder. Your generated apps stay private until you choose to share them. Each recipient keeps their own local app data.
+
+## What you receive
+
+- **Make App 0.23 for Windows x64:** the converter, twenty Frutiger Aero designs plus Classic, OS/CPU guidance, progress, cancellation and recent exports.
+- **Glass Notes, ready to run:** a small local notes app with automatic note saving and user-initiated text export. Supplied as a separate EXE download.
+- **Orbital Garden, ready to play:** a small Godot game with floating orbs, a thirty-second round and a saved best score. Included inside the main kit ZIP.
+- **Three editable starter projects:** Glass Notes, Orbital Garden and a dependency-free Python CSV Summary tool with sample data.
+- **The full Make App project source ZIP:** clean tracked source, without development caches, private projects or installed node_modules.
+- **Practical guides:** first app, sharing formats, updating/saves, coding-tool connections, troubleshooting, technical specifications and checksums.
+
+## Which download should I open?
+
+- **Start here — `Make-App-Creator-Kit-Windows-x64.zip`:** right-click → Extract All, then open `START-HERE.html`. Contains the packaging tool, the finished game, starter projects and guides.
+- **Try a finished app — `Glass-Notes-Windows-x64.exe`:** open this separate download to write a note. You do not need to build anything first.
+- **Optional developer files — `Make-App-Source-0.23.0.zip`:** the editable Make App project itself. Skip this if you only want to use the tool or examples.
+
+These downloads are for Windows x64, the usual Intel/AMD Windows computers. They are not native Windows ARM builds. For a Mac or Linux computer, use the matching free converter linked below.
+
+## Your first five minutes
+
+1. Extract the Creator Kit ZIP and open **START-HERE.html**.
+2. Open **Make App.exe** and choose `Starter projects/glass-notes`.
+3. Click **Create app**, then **Open app** to use your finished notes app.
+4. Click **Download app** when you want the sharing file in Downloads.
+5. Try another supported project or edit one of the included starters.
+
+Preparation time depends on the project, dependencies, internet access and computer. No universal build-time promise is made.
+
+## Made for people building locally
+
+Use the converter directly, or follow the guide to the independent local Codex plugin, CLI and stdio MCP integration. Matching coding-tool bundles are available free on GitHub. Other local harnesses can use supported adapters or the CLI/MCP route; hosted-only chats need a local bridge or worker.
+
+Implemented packaging paths include supported JavaScript/TypeScript, Python, Rust, Go, C/C++, self-contained .NET, plain-source Java, HTML/browser games and recognized completed native builds. Godot 4 source needs a matching editor and export templates. Detection is not a guarantee that every framework variant is supported.
+
+## Files you can actually take with you
+
+Windows exports are EXEs. Mac builds travel as complete app ZIPs. Linux exports are executable `.run` files. Build on the corresponding OS and CPU: the Windows kit does not cross-compile arbitrary Mac or Linux apps.
+
+Make App's free public converter downloads also cover Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. This paid kit's ready-to-run binaries are **Windows x64**. Compatible static web exports can be hosted over HTTPS for phones/tablets; native APK and IPA creation are not included.
 
 ## Before you buy
 
-This is a convenience and learning bundle. **Make App and these starter sources are also available free under the MIT license on GitHub:** https://github.com/moonshineaitech/make-app. Payment supports this packaged distribution and its preparation; it does not buy exclusive source code.
+- The converter and example binaries are **unsigned previews**. Mac downloads are not Apple notarized.
+- Packaging can download tools/dependencies and run setup/build scripts in a temporary snapshot. Use trusted projects; project code runs with your account permissions.
+- External APIs, credentials, databases, OS libraries, GPUs and hardware remain app requirements. Make App does not supply those services.
+- Godot source creation needs authoring tools while building. The included completed game EXE can play without the editor or source folder.
+- Browser/native-game storage follows its documented data contract. Arbitrary files inside versioned extracted code are not automatically migrated across rebuilds.
+- Ruby/Docker standalone export is unavailable; Unity editor source requires a completed engine export. Maven/Gradle and unusual frameworks need plan-specific validation.
+- Startup checks test initial opening and deliberately stop their temporary instance. They do not certify complete gameplay or every application feature.
+- No guaranteed income, response-time SLA, lifetime update plan or future feature delivery is included in this offer.
 
-The current download is an unsigned Windows x64 preview. macOS and Linux need their matching converter and separate native qualification. It is not a phone-native compiler. Static web exports can be hosted for compatible browsers.
+## Why pay if the code is free?
 
-Godot source creation requires a Godot 4 editor and matching export templates. Select their locations in Export options if automatic detection cannot find them. Python creation may download a verified runtime. Recipients of supported standalone exports do not need those authoring tools.
+Choose the free GitHub download if you only need the converter. Choose this kit if you want the prepared Windows examples, organized starter projects and buyer-friendly guide collection in one purchase. The software and source remain MIT licensed; dependency licenses and notices are included.
 
-External APIs, accounts, databases, hardware and OS libraries remain project requirements. Startup checks verify initial opening and shutdown, rather than full gameplay or every app feature. Third-party projects may require adapter work. Browser/profile backups do not include framework saves outside Make App's managed folder.
+## Support
 
-## Listing fields
+Start with the included troubleshooting guide. Reproducible bugs can be reported through [GitHub Issues](https://github.com/moonshineaitech/make-app/issues/new?template=bug.yml). Include the version, OS/CPU, project type and a redacted error. Keep private source, saved sessions, data backups and credentials out of public reports.
 
-- Name: Make App Creator Kit
-- Suggested summary: Three editable projects. One local workflow. Your next double-clickable app.
-- Category: Software / Development tools
-- Suggested tags: desktop apps, local software, Godot, Python, developer tools
-- Suggested launch price: **$19 one time — draft only, awaiting the seller's decision**
-- Source license: MIT; dependencies retain their included licenses.
-- Product status: Local draft. Do not claim a live Gumroad listing until publication is verified.
-- Support: GitHub Issues for reproducible bugs. Do not promise a response time or future feature delivery.
-
-## Upload checklist
-
-Upload the prepared converter, starter-project ZIP, quick-start guide, checksums and cover. Verify their filenames and the selected price in the seller account. Publish only once the offer is approved and the relevant account is connected. Never add private project acceptance exports or raw test logs to the product.
-
-Gumroad's official connector accepts publicly linked files up to 250 MB each. This kit keeps the converter and starter source ZIP separate. See https://gumroad.com/help/article/355-connect-ai-assistants-to-gumroad.
+For purchase or download questions, reply through the contact shown on your Gumroad receipt. The seller's final refund/support policy is displayed at checkout; no unpublished policy is implied here.

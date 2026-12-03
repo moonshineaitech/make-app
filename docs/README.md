@@ -4,6 +4,8 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 
 | I want to… | Read |
 | --- | --- |
+| Try the small Notes starter before using my own project | [Beginner walkthrough](GETTING_STARTED.md#try-a-starter-first) |
+| Understand the optional kit, its downloads and campaign assets | [Creator Kit guide](../marketing/README.md) |
 | Pick a project, create an app and download my file | [Getting started](GETTING_STARTED.md) |
 | Understand exactly what is bundled, supported and required | [Technical specifications](TECHNICAL_SPECIFICATIONS.md) |
 | Install/use the independent local Codex plugin | [Codex guide](CODEX.md) |

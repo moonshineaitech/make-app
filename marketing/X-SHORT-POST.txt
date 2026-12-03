@@ -1,0 +1,6 @@
+I built Make App to turn the projects I make with Codex into apps I can double-click and share.
+
+Choose a supported project → Create app → Download your file.
+
+Free, open source. Windows, Mac & Linux previews:
+https://github.com/moonshineaitech/make-app

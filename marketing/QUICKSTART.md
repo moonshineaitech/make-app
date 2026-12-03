@@ -1,29 +1,37 @@
-# Make App Creator Kit · quick start
+# Make App Creator Kit: start here
 
-## Start with Glass Notes
+Make App packages an existing supported project into a separate app file. It does not create a new app from a text prompt. This guide explains the optional prepared Windows kit; the converter and starter source are also [free on GitHub](../README.md#download-make-app).
 
-Keep the starter sources in a stable local folder. Open Make App for Windows x64, choose `glass-notes`, then click **Create app**. The exported EXE is saved to your Desktop. Click **Open app**, write a note and use **Export text** to save a text file through the native Save dialog.
+## Which file should I download?
 
-Close the generated app before rebuilding. Choose the same source folder to retain its local app identity. Renaming or moving the exported EXE does not change that identity. Moving the source folder or using another authoring computer requires deliberate identity transfer; see the app-data guide.
+| File in the prepared kit | What to do |
+| --- | --- |
+| Make-App-Creator-Kit-Windows-x64.zip | Start here. Right-click → Extract All, then open START-HERE.html. Includes Make App, Orbital Garden, starters and guides. |
+| Glass-Notes-Windows-x64.exe | Try a finished notes app. Open directly; no build needed. |
+| Make-App-Source-0.23.0.zip | Optional developer source for editing Make App itself. Skip it for normal use. |
 
-The exported app carries the project files. Move it to another compatible Windows computer to share the app. Each person keeps their own notes and sign-in state; your private app data is not embedded in the EXE.
+These names describe the local prepared kit. They are not published GitHub release assets, and no live Gumroad checkout is linked. The runnable examples are unsigned Windows x64 previews for Intel/AMD computers. [Other OS converter downloads](../README.md#download-make-app).
 
-## Make the Python tool
+## Just try a finished app
 
-Choose `csv-summary`. Make App prepares a supported Python runtime if required and bundles it. Open the generated app to see the sample CSV report. Change `sample.csv` in your source and rebuild to distribute another version. You can inspect and edit the complete `main.py` source.
+Open the separate Glass Notes EXE and write a note. Use Export text when you want a text file. Or open Ready-to-run/Orbital Garden.exe inside the extracted kit: click the floating orbs; Space starts a new round. Neither finished example needs the packaging tool or original source folder to run. Each person keeps their own notes and scores.
 
-## Make the Godot game
+## Create your first EXE
 
-Install Godot 4 and its matching release export template. In **Export → Godot source projects**, select the editor and release template if they are not detected automatically. Choose `orbital-garden`, then create its app. Make App exports a temporary source copy and bundles the resulting game. Click or tap orbs; Space starts a new round. Godot saves the best score in its own `user://` directory.
+1. Extract the complete kit and open Make App.exe.
+2. Select Starter projects/glass-notes and give the app a name.
+3. Click **Create app**. Wait for the completion screen; the default finished file is saved on Desktop.
+4. Click **Open app** and write a note. This is the normal-use action; Make App can be closed.
+5. Click **Download app** for a sharing copy in Downloads. Move it or upload it yourself. Nothing is published automatically.
 
-## Check and share
+**Check launch** is an optional temporary startup check. It opens and stops its own test instance. Use **Open app** when you want to keep using the app.
 
-Use **Export → Check launch** on a finished app. It starts a temporary receiving copy, checks initial opening and stops it. Also try the app's actual features before distributing it. A passing startup check does not prove complete functionality.
+If using the free GitHub download instead of the prepared kit, follow the [free starter walkthrough](../docs/GETTING_STARTED.md#try-a-starter-first).
 
-Use **Views → Recent apps → Find moved app** to reconnect an exported file after moving it. **App data** can open, back up or restore managed browser/profile data for desktop-runtime exports. Close the app first. Backups contain private data and may include signed-in sessions. Keep them private. Restoration retains the previous profile beside the restored one. Native games may use their framework's own save location instead.
+## When you are ready for another project
 
-## What you received
+Choose your own supported project folder, or edit one of the starters. The CSV Summary Python starter has sample data. Creating the Godot game from source requires a matching Godot 4 editor and export templates; the completed game EXE does not need those authoring tools.
 
-The converter is an unsigned Windows x64 preview. These starter sources and Make App are MIT licensed and also available free at https://github.com/moonshineaitech/make-app. Third-party runtimes keep their included notices. A paid purchase supports the convenience bundle; it does not grant exclusive ownership of the software.
+Keep your source folder stable for rebuilds and close a running version before opening its replacement. Mutable data belongs in framework save locations or the documented app data directory. [Saves and backups](../docs/APP_DATA.md).
 
-Source, platform details and reproducible bug reports: https://github.com/moonshineaitech/make-app.
+Projects may still need external APIs, credentials, OS libraries or hardware. Build desktop apps on the matching OS and CPU. Follow normal OS trust policy for unsigned files. [Compatibility and limits](../docs/TECHNICAL_SPECIFICATIONS.md) · [Troubleshooting](../docs/GETTING_STARTED.md#troubleshooting) · [Buyer FAQ](BUYER-FAQ.md).

@@ -24,6 +24,24 @@ chmod +x Make-App-Linux-x64.AppImage
 
 The published Linux converter can also be invoked with `APPIMAGE_EXTRACT_AND_RUN=1` when the normal AppImage mount path is unavailable. Its desktop/runtime libraries are still required. [Platform limits](CROSS_PLATFORM.md).
 
+<a id="try-a-starter-first"></a>
+
+## Try a starter first
+
+New to packaging apps? Try Glass Notes before choosing your own project. It is a small notes app with text export; no Codex integration or Make App configuration file is required.
+
+1. Download and open Make App for your computer using the app downloads above.
+2. On the repository page, choose **Code → Download ZIP**, then extract it. This separate ZIP supplies the example source, not the converter.
+3. In Make App, choose the extracted `examples/creator-kit/glass-notes` folder. Keep this source folder somewhere stable if you plan to rebuild it.
+4. Click **Create app** and wait for the completion screen. Click **Open app**, write a note, then close the notes window.
+5. Click **Download app** to get your sharing file in Downloads. Open that file directly to use Notes again; you can close Make App.
+
+**Expected result:** a separate notes app that can open without Make App or the original project folder. Saved notes stay in that computer's app storage; sharing the app file does not share your notes. Internet access may be needed while preparing the runtime.
+
+**Which action should I use?** Create app makes the file; Open app runs it normally; Download app saves a sharing copy. Check launch is an optional temporary test that deliberately closes its own instance.
+
+For the prepared Windows Creator Kit, extract the main kit ZIP and open `START-HERE.html`. Glass Notes is also supplied as a separate ready-to-run EXE. Its full Make App source ZIP is optional developer material. [Kit guide](../marketing/QUICKSTART.md).
+
 ## 2. Choose your project
 
 Use **Browse folder**, a saved Codex project, or **Projects → Choose file**. For a repository, choose the application folder containing its manifest. If it is a workspace with several apps, choose the runnable project and then its entry point.

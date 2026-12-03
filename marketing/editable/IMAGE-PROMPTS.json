@@ -1,0 +1,14 @@
+{
+  "mode": "Built-in image_gen",
+  "created": "2026-11-29",
+  "assets": [
+    {
+      "file": "Artwork/lagoon.png",
+      "prompt": "Create a premium Frutiger Aero / Y2K glass product-campaign background, landscape 16:9, 2400 by 1350 target. Reference image is STYLE INSPIRATION ONLY for Make App's existing midnight lagoon glass materials, never reproduce any UI or lettering. Photorealistic CGI, physically convincing optical glass, deep midnight petrol-blue and luminous restrained cyan. On the RIGHT HALF, a large elegant translucent glass folder floats just above a mirror-smooth shallow lagoon; inside it a precise small luminous rounded-square application tile with four little rounded inset squares, suggesting a local project becoming a finished app. Tiny natural green leaf detail near the water is allowed, no other objects. Beautiful subtle water caustics and clean studio rim light, plausible refraction, detailed clear edges, polished editorial technology photography. LEFT HALF remains dark and visually quiet for later live typography. Elegant professional spacing, clean silhouette, restrained highlights, luxurious calm with rich depth. NO text, letters, numbers, badges, dashboards, device screens, invented UI, watermarks, rockets, random spheres, confetti, people or fake logos. This is original decorative campaign artwork, not a screenshot. Preserve the dark-blue aqua material direction of the supplied reference."
+    },
+    {
+      "file": "Artwork/botanical.png",
+      "prompt": "Original premium Frutiger Aero Y2K product campaign artwork for Make App. Landscape 16:9 2400 x 1350 target. Use the supplied image as MATERIAL AND BOTANICAL COLOR INSPIRATION ONLY; do not reproduce the application UI, composition or any text. Photorealistic optical-glass CGI on an airy pale mint and pearl-white reflective surface. A single beautiful pale-aqua translucent glass folder on the RIGHT HALF contains a small luminous rounded-square cyan application tile with four inset rounded squares. A fresh glossy green leaf with dew curves gently behind the folder; a delicate water reflection below. Tasteful professional editorial lighting, bright clean daylight, real glass refraction and restrained iridescence. LEFT HALF is softly illuminated ivory with generous quiet empty space for later dark live typography; top-left also mostly empty. Crisp subject silhouette, generous margins, pleasing asymmetry, luxury software product photography, smooth material and believable optical detail. No screen, dashboard, UI, text, lettering, numbers, price, badges, watermarks, people, extra folders or scattered orbs. Bright botanical companion to a midnight petrol-blue campaign, same elegant cyan glass app/folder symbol."
+    }
+  ]
+}

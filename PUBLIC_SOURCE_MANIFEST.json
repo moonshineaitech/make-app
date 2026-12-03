@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11158,
-      "sha256": "bbf4b660523f82357da719c30ff41cdecebda9ecddbd8b4d56d02465ba597763"
+      "bytes": 12494,
+      "sha256": "6e7ecdef4e900a30e054ae4b2404b0c125a39fcc2cb19d662499fcc84a1b9554"
     },
     {
       "path": "SECURITY.md",
@@ -126,8 +126,8 @@
     },
     {
       "path": "docs/GETTING_STARTED.md",
-      "bytes": 10039,
-      "sha256": "fa3ca2ba8504efbf5b5fa8353b7c31d7d4d1b4b150536f908aec558790e0bd0e"
+      "bytes": 11630,
+      "sha256": "268d449504eb23f3fd0a9b8fffb5581b5099839f0a3484d58ccd1e79f97c8e7e"
     },
     {
       "path": "docs/HARNESSES.md",
@@ -156,8 +156,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 2144,
-      "sha256": "1eebe83b918f859dbf0b1125c23ce3435584d271fb35460aa93f8ab67dedfdcb"
+      "bytes": 2382,
+      "sha256": "d6eba3391e8625687ec7286acf7b8ba5a9b148ba948809a6a42067962dfd084e"
     },
     {
       "path": "docs/RELEASE_NOTES.md",
@@ -183,6 +183,11 @@
       "path": "docs/assets/creator-kit-notes.png",
       "bytes": 939773,
       "sha256": "04f95fd2562664fae71585d6ddf79d33eeb11169c5e7b26102748ecf5f39f1b3"
+    },
+    {
+      "path": "docs/assets/make-app-0.23.png",
+      "bytes": 1183670,
+      "sha256": "23613d5b15cc205e684f23ea7c7ba925666e7f51b928291365d6bfb64a822acc"
     },
     {
       "path": "docs/assets/make-app-light.png",
@@ -535,19 +540,124 @@
       "sha256": "bc9475a24f79cc72908d45c9fd4a072da09b4c065b17b3f3f0cca33024057ea5"
     },
     {
+      "path": "marketing/BUYER-FAQ.md",
+      "bytes": 4187,
+      "sha256": "df7e1c9edb2d466a69b94ff193c84be5190bc6aaf04a4abfb644b5ed56717906"
+    },
+    {
+      "path": "marketing/BUYER-WELCOME.md",
+      "bytes": 1580,
+      "sha256": "7415ae009c8feac16cd9b03204bc85518c2a4d5e395c1a060a12762e60550377"
+    },
+    {
+      "path": "marketing/GUMROAD-FIELDS.md",
+      "bytes": 3788,
+      "sha256": "b634031b6c64335970f771650a70ff214ae332f4a05d15299d871ceaff5b72f3"
+    },
+    {
       "path": "marketing/GUMROAD-LISTING.md",
-      "bytes": 3933,
-      "sha256": "fff34e1bd1a798798bcd2499a6148fada1dea90d23589c1740ac87eb4e8f65d4"
+      "bytes": 7387,
+      "sha256": "40187045d0cbe37950aa11d41a930941e74c7c49e40295eba3b00eb40c490e45"
     },
     {
       "path": "marketing/LAUNCH-COPY.md",
-      "bytes": 2885,
-      "sha256": "641b35157e805adb8b09ecb2a64d87922c6c6b0809366daa0a58383d7e519f3e"
+      "bytes": 6214,
+      "sha256": "177dbe6caeaf8704444a8d69f803bcec96250d8dbc1e93fa1fdac74207167505"
+    },
+    {
+      "path": "marketing/OFFER-AND-LAUNCH-PLAN.md",
+      "bytes": 3966,
+      "sha256": "eea7b0dc13567235b5a9960e3f1177813c8c131913f7b1465808e4dd0014c7d1"
     },
     {
       "path": "marketing/QUICKSTART.md",
-      "bytes": 2750,
-      "sha256": "27fc77dbf2447f1bb1421882656e24dff021cea9dbc7aa52cab73cb68a26af2b"
+      "bytes": 3073,
+      "sha256": "3d85c7fc650dd9f9628a0ab8960ea456b788f660659ebbb74a4eb2fe6d4f559f"
+    },
+    {
+      "path": "marketing/README.md",
+      "bytes": 3802,
+      "sha256": "b6bf180c2ade3da105318f8e3518d920cba93c26c17c3f988857d805e470b546"
+    },
+    {
+      "path": "marketing/SUPPORT-REPLIES.md",
+      "bytes": 1842,
+      "sha256": "60820830ae3142d25ce7919bced51032ca919bc24d72931e0b4260e2f5650bcb"
+    },
+    {
+      "path": "marketing/X-SHORT-POST.txt",
+      "bytes": 258,
+      "sha256": "772a0e4dc193e38a782635d705fa99d56851c0908185d7d5d6b64048278ce625"
+    },
+    {
+      "path": "marketing/campaign/01-cover.png",
+      "bytes": 1222671,
+      "sha256": "9a636916608ae816e0072a24a009b54f10af5e538b15829885e0949bf57c69f3"
+    },
+    {
+      "path": "marketing/campaign/02-workflow.png",
+      "bytes": 812526,
+      "sha256": "7f6f136fd12c2c162b74f6d13a748f8337ecfdcad4eb478fd26edaa0204a267e"
+    },
+    {
+      "path": "marketing/campaign/03-share.png",
+      "bytes": 699638,
+      "sha256": "9b4550135df2b085a524b96740a8fab68e78e4944ddf8c8ccc0607086190b082"
+    },
+    {
+      "path": "marketing/campaign/04-included.png",
+      "bytes": 711065,
+      "sha256": "f05ad51e90fe80efc21cfd2b481e0fe7bf62cef1f487102101f23c2e87ef2289"
+    },
+    {
+      "path": "marketing/campaign/05-designs.png",
+      "bytes": 920454,
+      "sha256": "714709e0ae49a9fceadf2f2f8055c77000395502144acfda373b7fa145a600e1"
+    },
+    {
+      "path": "marketing/campaign/06-projects.png",
+      "bytes": 809190,
+      "sha256": "2c59c8a59da30a97eb0906dd6452f5d98f9f06ecb9992a3d97f720099cc22d3a"
+    },
+    {
+      "path": "marketing/campaign/07-coding-tools.png",
+      "bytes": 686678,
+      "sha256": "0d7e2486b8b3df01232cfb6a746d19ddff4b2ae8e02a301aeaebd77a61bda996"
+    },
+    {
+      "path": "marketing/campaign/08-before-buying.png",
+      "bytes": 512965,
+      "sha256": "0821345cccbe2945cf90a39703b11d1f047f403e92e3d69995c77fb4c532d151"
+    },
+    {
+      "path": "marketing/campaign/cover-botanical.png",
+      "bytes": 1286278,
+      "sha256": "ef48c805d5a90e8ff4fe4d26e425a709d17fd33da0c4c800fe13fcfa347f0268"
+    },
+    {
+      "path": "marketing/campaign/preview-sheet.jpg",
+      "bytes": 173876,
+      "sha256": "2bfb247efbf89c714afbf49d46e522a2b8f0663031bd9d3f4af0e96db520e958"
+    },
+    {
+      "path": "marketing/campaign/social-square.png",
+      "bytes": 1037057,
+      "sha256": "68cd12d33f4f3b6abb79daaa1e59b665c811ee1918b3fa67be4a33d97e738b09"
+    },
+    {
+      "path": "marketing/campaign/social-story.png",
+      "bytes": 1559448,
+      "sha256": "b2b842f55ee41e97a7b3e1aec1e89dea286bbf8dbd20e7cffb1addeea00d3408"
+    },
+    {
+      "path": "marketing/campaign/social-wide.png",
+      "bytes": 1215822,
+      "sha256": "e9e232cdfc0617f692d3d07425ff9879c65890c57bdf6ec13429fba31de68b8a"
+    },
+    {
+      "path": "marketing/campaign/thumbnail.png",
+      "bytes": 904701,
+      "sha256": "3e27f9cdb68270e2ba1c5d96b7676b902f29284a4e92a3791ada776cf7d2d545"
     },
     {
       "path": "marketing/cover.html",
@@ -558,6 +668,86 @@
       "path": "marketing/cover.png",
       "bytes": 674385,
       "sha256": "bf1c4f641b8ae35630429ccfe9101d7ef6340c0b1e591b8eab4483eb176d83b7"
+    },
+    {
+      "path": "marketing/editable/Artwork/botanical.png",
+      "bytes": 1659419,
+      "sha256": "2cc5ebe838b3f059ba7c078781384d16aca6dad28b9c04816123644807a55221"
+    },
+    {
+      "path": "marketing/editable/Artwork/lagoon.png",
+      "bytes": 1654137,
+      "sha256": "0da580ecd9dca1a6b099157eefa38017dd4a4fb19de5529e57b3f200d3cfee14"
+    },
+    {
+      "path": "marketing/editable/Assets/Licenses/geist.txt",
+      "bytes": 4368,
+      "sha256": "930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137"
+    },
+    {
+      "path": "marketing/editable/Assets/Licenses/lucide.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+    },
+    {
+      "path": "marketing/editable/Assets/brand.png",
+      "bytes": 1665,
+      "sha256": "deed1ee044f89e07da7511be348ee8f84670774f7a180356bd5ebfd4ec1719d5"
+    },
+    {
+      "path": "marketing/editable/Assets/geist-mono.woff2",
+      "bytes": 71212,
+      "sha256": "5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4"
+    },
+    {
+      "path": "marketing/editable/Assets/geist-sans.woff2",
+      "bytes": 69488,
+      "sha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e"
+    },
+    {
+      "path": "marketing/editable/Captures/creator-botanical.png",
+      "bytes": 1234170,
+      "sha256": "613a76a393ded258e7e4d04c1d9d6c787cbf689e85875702c09eeca3727f8cac"
+    },
+    {
+      "path": "marketing/editable/Captures/creator-downloaded.png",
+      "bytes": 1122932,
+      "sha256": "01db449f9c2dfab04fa59a609007d2aa6fba3fd9b090aebdc9d3a6f2336ceac3"
+    },
+    {
+      "path": "marketing/editable/Captures/creator-midnight.png",
+      "bytes": 1183670,
+      "sha256": "23613d5b15cc205e684f23ea7c7ba925666e7f51b928291365d6bfb64a822acc"
+    },
+    {
+      "path": "marketing/editable/Captures/game.png",
+      "bytes": 81612,
+      "sha256": "07d6a330cd677de86de3a51337eab1dbabc18c52f07f2d1be7e17b4d4870c28b"
+    },
+    {
+      "path": "marketing/editable/Captures/notes-presented.png",
+      "bytes": 277595,
+      "sha256": "1d3f31fcef401bece050cab8801e7072a98945ecd1db2e73dca2456603e136eb"
+    },
+    {
+      "path": "marketing/editable/IMAGE-PROMPTS.json",
+      "bytes": 2746,
+      "sha256": "9ff00d0c07d857c234488c684cc1859ddfa0b0d4f32c4f54b9e0ed57cc1a6f76"
+    },
+    {
+      "path": "marketing/editable/RENDER-VERIFICATION.json",
+      "bytes": 2263,
+      "sha256": "1b1f9df7df9322e9134702d035ef073d297641a8722ba5f12b06e4f5628da3e3"
+    },
+    {
+      "path": "marketing/editable/campaign.html",
+      "bytes": 20059,
+      "sha256": "851377d7e81f171e9f37e1f7bc3efc3c0f3cf21e223f0cbae974bcd428f4a87f"
+    },
+    {
+      "path": "marketing/editable/render.cjs",
+      "bytes": 3890,
+      "sha256": "743198e26b554786a8d44b404aa82df9f802f634359d9e466ffe9c386dd9a8d8"
     },
     {
       "path": "marketing/thumbnail.png",
