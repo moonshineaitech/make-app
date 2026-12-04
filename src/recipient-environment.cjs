@@ -3,8 +3,9 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const blocked = /^(?:APPDOCK(?:_|$)|MAKE_APP(?:_|$)|ELECTRON(?:_|$)|NODE_OPTIONS$|NODE_PATH$|PATH$|PATHEXT$|LD_|DYLD_|__proto__$|constructor$|prototype$)/i;
 function names(record) {
+  const managed = new Set(Object.keys(record.bundledEnvironment || {}).map(name => name.toUpperCase()));
   return [...new Set([...(Array.isArray(record.plan?.requiredEnv) ? record.plan.requiredEnv : []), ...(Array.isArray(record.recipientSettingNames) ? record.recipientSettingNames : [])])]
-    .filter(name => typeof name === 'string' && /^[A-Za-z_][A-Za-z0-9_]{0,99}$/.test(name) && !blocked.test(name))
+    .filter(name => typeof name === 'string' && /^[A-Za-z_][A-Za-z0-9_]{0,99}$/.test(name) && !blocked.test(name) && !managed.has(name.toUpperCase()))
     .sort().slice(0, 50);
 }
 function validate(record, payload) {

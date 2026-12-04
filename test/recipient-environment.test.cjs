@@ -1,6 +1,19 @@
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs/promises'), path = require('node:path'), os = require('node:os'), crypto = require('node:crypto');
 const settings = require('../src/recipient-environment.cjs');
 const record = { plan: { requiredEnv: ['SERVICE_TOKEN'] }, recipientSettingNames: ['SERVICE_URL', 'SERVICE_TOKEN'] };
+test('bundled runtime paths are not editable recipient settings',()=>{
+ const scoped={plan:{requiredEnv:['SERVICE_TOKEN']},recipientSettingNames:['JAVA_HOME','PYTHONPATH','SERVICE_URL'],bundledEnvironment:{JAVA_HOME:{path:'tools/java'},PYTHONPATH:{paths:['project/python']}}};
+ assert.deepEqual(settings.names(scoped),['SERVICE_TOKEN','SERVICE_URL']);assert.throws(()=>settings.validate(scoped,{values:{JAVA_HOME:'different-runtime'},remove:[],remember:true}));
+});
+test('failure messages and nested details are scrubbed before persistence without changing the original error',()=>{
+ const diagnostics=require('../src/diagnostics.cjs'),value='fixture-private-value-0291',error=Object.assign(new Error('Failed request '+value),{code:'ENOENT',name:'RuntimeError',appdockFailure:{message:'token '+value,details:{attempts:['URL?key='+value]}}});
+ const clean=diagnostics.safeFailure(error,[value]);assert.equal(clean.code,'ENOENT');assert.equal(clean.name,'RuntimeError');assert.ok(!clean.stack.includes(value));assert.ok(!JSON.stringify(clean.appdockFailure).includes(value));assert.ok(error.message.includes(value));assert.ok(error.appdockFailure.details.attempts[0].includes(value));
+});
+test('process status and on-disk run events redact recipient values',async t=>{
+ const {directory}=await fixture(t),value='fixture-private-status-0291',session=new(require('../src/engine.cjs').ProjectSession)({id:'fixture',root:directory,plan:{mode:'tool',run:['node','main.cjs']},recipientSettingNames:['MY_SETTING']},{env:{MY_SETTING:value}});
+ session.setState('app','failed',{message:'Cannot spawn '+value,details:{url:'https://example.invalid/?key='+value}});await session.receipt.queue;
+ assert.ok(!JSON.stringify(session.statuses).includes(value));const saved=await fs.readFile(session.receipt.file,'utf8');assert.ok(!saved.includes(value));assert.match(session.statuses.app.message,/\[redacted\]/);assert.equal(JSON.parse(saved).events[0].message,undefined);
+});
 test('reset retains unreadable credentials beside the profile and keeps app data intact',async t=>{
  const {file,directory,storage}=await fixture(t);await fs.writeFile(file,'unreadable-encrypted-file');const data=path.join(directory,'app-data');await fs.mkdir(data);await fs.writeFile(path.join(data,'saved-note.txt'),'keep this note');
  const store=settings.create({directory,appId:'fixture-app',storage});await assert.rejects(store.values());assert.deepEqual(await store.reset(),{reset:true,previousRetained:true});assert.deepEqual(await store.values(),{});

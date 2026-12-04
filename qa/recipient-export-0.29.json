@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "version": "0.29.0",
+  "realPackagedConverter": true,
+  "originalSourceUnavailableDuringRuns": true,
+  "recipientRuns": [
+    {
+      "passed": true,
+      "mode": "initial",
+      "firstRunRequiredSettings": true,
+      "warmSettingsReused": false,
+      "menuRestart": true,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": true,
+      "sessionOnlyNotPersisted": false,
+      "appId": "f396c9e7-6979-48f5-90f3-b0945ac18676",
+      "version": "0.29.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    },
+    {
+      "passed": true,
+      "mode": "warm",
+      "firstRunRequiredSettings": false,
+      "warmSettingsReused": true,
+      "menuRestart": true,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": false,
+      "sessionOnlyNotPersisted": true,
+      "appId": "f396c9e7-6979-48f5-90f3-b0945ac18676",
+      "version": "0.29.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    },
+    {
+      "passed": true,
+      "mode": "session-ended",
+      "firstRunRequiredSettings": true,
+      "warmSettingsReused": false,
+      "menuRestart": false,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": false,
+      "sessionOnlyNotPersisted": true,
+      "appId": "f396c9e7-6979-48f5-90f3-b0945ac18676",
+      "version": "0.29.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    }
+  ],
+  "authorSecretNotInDescriptor": true,
+  "bundledRuntimeOffline": true,
+  "scope": "Owned Node fixture; required setup, real menu/restart, warm encryption reuse, session expiration and retained data. Not provider authentication.",
+  "testedConverterSourceCommit": "7886e6c6e21c83c6d07662b2cb9b3580a7cf2f51",
+  "testedConverterSHA256": "68af8029b9f76951cc0576a3652c4cfeba384d5db6ee66006b6afa91609e364e"
+}

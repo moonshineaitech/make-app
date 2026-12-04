@@ -45,7 +45,7 @@ async function prepare(record,{signal,onLog=()=>{},toolCache,prepareRuntime=true
   const packed=await archive.pack(roots,bundleFile,{filter:projectFilter,onLog,signal,resolveLink});
   const latest=await sourceReview.capture(record,{signal}),review=prepared?sourceReview.compare(sourceBaseline,latest):sourceReview.assertStable(sourceBaseline,latest);
   if(review.status==='changed')onLog('Your source changed after its snapshot was captured. This app is ready; rebuild to include newer edits.\n');else if(review.status==='unknown')onLog('Source-file comparison was incomplete. The app contains the files captured during creation.\n');
-  exported.bundledEnvironment=environment;exported.bundledNode=node&&prepareRuntime;exported.needsInstall=false;if(exported.plan)exported.plan={...exported.plan,setup:[]};
+  exported.bundledEnvironment=environment;if(exported.recipientSettingNames){exported.recipientSettingNames=require("./recipient-environment.cjs").names(exported);if(!exported.recipientSettingNames.length)delete exported.recipientSettingNames;}exported.bundledNode=node&&prepareRuntime;exported.needsInstall=false;if(exported.plan)exported.plan={...exported.plan,setup:[]};
   return{record:exported,file:bundleFile,sourceReview:review,preparationExecuted:prepared,descriptor:{...packed,excludedDirectories:[...excludedRoots],environment,platform:process.platform,arch:process.arch},cleanup:()=>fs.rm(temporary,{recursive:true,force:true,maxRetries:5,retryDelay:100})};
  }catch(e){await fs.rm(temporary,{recursive:true,force:true,maxRetries:5,retryDelay:100});throw e;}
 }

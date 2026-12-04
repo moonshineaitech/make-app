@@ -35,3 +35,7 @@ Configured status and setting names can be displayed; stored values are not read
 [Identity and data](APP_DATA.md) · [Build/source checks](SOURCE_REVIEW.md) · [Quality gates](QUALITY_GATES.md)
 
 The native menu uses the macOS application-menu API and retains Edit/Window roles there; Windows and Linux use their window menu. Dock activation can reopen a closed standalone window. Platform dispatch is source-tested; new native Mac/Linux binaries are not qualified by Windows checks. [Electron menu API](https://www.electronjs.org/docs/latest/api/menu).
+
+For an app that opens its own native game/tool window, reopen the exported file to show its controller, then choose App settings there. The controller is not shown during its ordinary native launch. On macOS, Dock activation can also bring back the controller.
+
+Check launch uses a separate temporary profile. It reports missing declared settings without prompting or copying credentials from your normal profile. Use Open app to finish your own setup; a startup check is not an authentication test.

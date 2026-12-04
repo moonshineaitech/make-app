@@ -1,3 +1,9 @@
+# Unsloppable.io 0.29 local Windows evidence
+
+The [qualified Windows candidate](../qa/local-validation-0.29.json) passed native creation, rebuild, private download, opening and saved-data retention, with all 413 packaged source/template/assets matched. The [standalone recipient fixture](../qa/recipient-export-0.29.json) ran with its original source unavailable and checked initial required settings, real menu restarts, encrypted reuse, session expiration and retained app data. [Forty-two settings layouts](../qa/recipient-settings-layouts-0.29.json) passed across twenty Aero designs and Classic with visible actions and no automated WCAG-tagged violations.
+
+[Two real projects](../qa/real-projects-0.29.json) passed scoped checks: a TypeScript/server app opened its page and settings menu and retained local storage; Godot source produced a small-runner export that passed headless startup. Both source fingerprints stayed unchanged. This does not certify provider credentials, full app workflows, gameplay, native Mac/Linux, clean physical devices or signing. The 0.29.1 privacy hardening patch is qualified separately; the prepared Gumroad kit remains 0.28.1.
+
 # Validation and open gates
 
 ## 0.25 local build-review candidate

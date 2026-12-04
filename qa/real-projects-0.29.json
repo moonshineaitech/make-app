@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "version": "0.29.0",
+  "testedConverterSourceCommit": "7886e6c6e21c83c6d07662b2cb9b3580a7cf2f51",
+  "testedConverterSHA256": "68af8029b9f76951cc0576a3652c4cfeba384d5db6ee66006b6afa91609e364e",
+  "privateExportsPublished": false,
+  "cases": [
+    {
+      "type": "Existing TypeScript web/server project",
+      "sourceUnchanged": true,
+      "pageOpened": true,
+      "localStorageChecked": true,
+      "recipientSettingsMenuChecked": true,
+      "observedOpenMs": 15114,
+      "bundledNode": true,
+      "runtimeDownloadsBlocked": true
+    },
+    {
+      "type": "Existing Godot source project",
+      "sourceUnchanged": true,
+      "runnerKind": "native",
+      "bytes": 130425854,
+      "headlessStartupPassed": true
+    }
+  ],
+  "scope": "Healthy local workflows on 0.29.0; not provider authentication, molecular workflows, gameplay, fresh physical machines or native Mac/Linux acceptance. The 0.29.1 privacy patch is qualified separately."
+}
