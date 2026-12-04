@@ -1,3 +1,9 @@
+# Unsloppable.io 0.29.1 local Windows hardening
+
+The [0.29.1 Windows qualification](../qa/local-validation-0.29.1.json) matched all 413 packaged runtime/template/assets and passed creation, rebuild, download, opening and saved-data retention. Its [standalone receiver](../qa/recipient-export-0.29.1.json) passed three launches with original source unavailable: required setup, real menu restarts, encrypted reuse and session expiration. An [intentional failed launch](../qa/recipient-failure-0.29.1.json) confirmed redaction in the returned error, saved library error and run receipt. The source suite passed 200 tests with one POSIX skip; all 20 integration tests passed.
+
+The unchanged settings UI inherits the 42-layout 0.29 evidence below. Healthy real-project checks are pinned to the separately qualified 0.29 binary; they were not rerun for this error-handling/setting-scope patch. This is an unsigned local Windows preview. Signing, clean physical computers, manual accessibility and new native Mac/Linux acceptance remain open. No release or Gumroad listing was published.
+
 # Unsloppable.io 0.29 local Windows evidence
 
 The [qualified Windows candidate](../qa/local-validation-0.29.json) passed native creation, rebuild, private download, opening and saved-data retention, with all 413 packaged source/template/assets matched. The [standalone recipient fixture](../qa/recipient-export-0.29.json) ran with its original source unavailable and checked initial required settings, real menu restarts, encrypted reuse, session expiration and retained app data. [Forty-two settings layouts](../qa/recipient-settings-layouts-0.29.json) passed across twenty Aero designs and Classic with visible actions and no automated WCAG-tagged violations.

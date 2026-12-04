@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "version": "0.29.1",
+  "deliberateLaunchFailureObserved": true,
+  "returnedErrorRedacted": true,
+  "savedLibraryErrorRedacted": true,
+  "runReceiptRedacted": true,
+  "encryptedSettingsNotPlaintext": true,
+  "ownedFixture": true,
+  "externalAccountUsed": false,
+  "testedConverterSourceCommit": "7d26920ccb34e5c1e88431670d4cbe8d7a34dfc8",
+  "testedConverterSHA256": "d2b7c3a5e67b718b64f613ed0981d950cf4dccfae9d112b4b9d0064bc49f3d82"
+}
