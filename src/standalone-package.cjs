@@ -57,4 +57,11 @@ async function materialize(spec,dataRoot,{file,signal,onLog=()=>{},onProgress=()
  const environment={};for(const [key,value]of Object.entries(b.environment||{})){if(value.path)environment[key]=resolve(value.path);else if(value.paths)environment[key]=value.paths.map(resolve).join(path.delimiter)+(key==='PATH'?path.delimiter+(process.env.PATH||''):'');else if(typeof value.value==='string')environment[key]=value.value;else throw Error('Invalid bundled environment.');}
  return{...spec.record,root:resolve(spec.record.root),source:resolve(spec.record.source),bundledEnvironment:environment,portable:true,directLaunch:true,localProject:false,needsInstall:false};
 }
-module.exports={prepare,materialize,filter,clean,support};
+function hydrate(record,prepared){
+ if(!prepared?.portable||!prepared.directLaunch||record.id!==prepared.id)throw Error('The prepared app does not match this profile.');
+ // A stable profile survives updates, but a previous bundle's paths and workspace
+ // recovery state must never override the newly verified bundle's launch record.
+ for(const key of ['originRoot','originSource','stateRoot','workspaceFolder','workspaceLease','workspaceGeneration','workspaceIdentity','workspaceVerified','workspaceMode','workspaceReused','previousWorkspace','usePreviousEnvironment','resolvedToolchains','setupKey','buildKey','lastLogs','lastError','lastFailure','executionSummary'])delete record[key];
+ Object.assign(record,prepared,{grants:{}});return record;
+}
+module.exports={prepare,materialize,hydrate,filter,clean,support};

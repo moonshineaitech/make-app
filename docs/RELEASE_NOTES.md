@@ -4,6 +4,7 @@
 - Edits after capture leave the prepared app usable and show a source-update notice. Incomplete checks are labeled; they never claim that all source stayed unchanged.
 - Export opens at the saved result, with **Rebuild latest** to re-inspect the project and create a fresh app. Automatic save names preserve the earlier file and stable app identity.
 - Source notices persist in Recent apps without recording private filenames or file contents. Older receipts remain compatible.
+- Rebuilt portable apps clear stale extracted-folder/workspace references when opening an existing profile, preserving app identity and recipient data while using the new bundle's launch record.
 
 The checks use metadata, not transactional/content guarantees. [Scope and limits](SOURCE_REVIEW.md). The prepared 0.27 Gumroad kit remains a separate versioned draft; this source-review update is a new local Windows preview, not a public multi-platform release.
 

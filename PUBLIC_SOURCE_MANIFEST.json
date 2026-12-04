@@ -176,8 +176,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 36865,
-      "sha256": "9c75721735a3c35552ae2683a4fb08fe649cea6b3e15848461a3821a6450502d"
+      "bytes": 37060,
+      "sha256": "0e77bf4d51b498d89a5c47eb53748536d16b35ddb8a55f921a959082aa0b54d2"
     },
     {
       "path": "docs/RELEASING.md",
@@ -186,8 +186,8 @@
     },
     {
       "path": "docs/SOURCE_REVIEW.md",
-      "bytes": 3085,
-      "sha256": "7a9f4765ee0d0b85d93d78358765cf7fcdcab3f7aa0a51cc53c8b0422c65b63f"
+      "bytes": 3491,
+      "sha256": "c9af3d476fc2058dca7df604d60a91796abb9a3b17380dffbe5158d2bc59e0cf"
     },
     {
       "path": "docs/TECHNICAL_SPECIFICATIONS.md",
@@ -1011,8 +1011,8 @@
     },
     {
       "path": "qa/real-source-review-0.28.json",
-      "bytes": 869,
-      "sha256": "dfcb4e0e61a7fd85b924eac81b8d8d12b41ab4a5ff408bc2bd9f50b43f3dd5f5"
+      "bytes": 1057,
+      "sha256": "a2e901fd8da54f04aaefc055fe20c2b01d940a33163fc432cec8b584a506f5db"
     },
     {
       "path": "qa/release-validation-0.22.json",
@@ -1311,8 +1311,8 @@
     },
     {
       "path": "src/creator-smoke.cjs",
-      "bytes": 14367,
-      "sha256": "90b012c84f83a4ddc28ec065f74013b0202e56053da184b1e6d81ecabedeac91"
+      "bytes": 14735,
+      "sha256": "5bee33b1624bb4d37fd0f3eee298c63dc7d13d0cdcf29d9fd710f8e94fe341b1"
     },
     {
       "path": "src/creator-source-review-smoke.cjs",
@@ -1441,8 +1441,8 @@
     },
     {
       "path": "src/main.cjs",
-      "bytes": 70689,
-      "sha256": "9de1050f490cb8be5146c1938c388acd79954b3c9617b69a6ad1b541e2d723ee"
+      "bytes": 70719,
+      "sha256": "0689f970f0058cd51b004381e120af6ce455260bcb8549470a52df61b19c11b6"
     },
     {
       "path": "src/managed.cjs",
@@ -1586,8 +1586,8 @@
     },
     {
       "path": "src/standalone-package.cjs",
-      "bytes": 14561,
-      "sha256": "dee6a0b2ffc1ff376f1abcc2a4b569b857893a93c09587deb2fc1e5108fd5931"
+      "bytes": 15320,
+      "sha256": "694be4e534f1f9f5b9540071f49f3df91e8ecdc1f491fed1bd5b71913c58ec14"
     },
     {
       "path": "src/starter-projects.cjs",
@@ -3366,8 +3366,8 @@
     },
     {
       "path": "test/source-review-package.test.cjs",
-      "bytes": 2240,
-      "sha256": "5e3535d8373c1aaf428950fa9abcf786a0e654dbe8f265307fa194fa005e9b72"
+      "bytes": 3227,
+      "sha256": "189bb9841cd81c7dadabeaaa8a05ba93b907e2723cc8bb631b218d5cb33c5722"
     },
     {
       "path": "test/source-review.test.cjs",

@@ -4,6 +4,8 @@ Desktop exports contain files captured while creating the app. Editing the origi
 
 In 0.28, **Export → Your saved app** shows the creation-time source check. **Rebuild latest** re-inspects the selected project and creates a fresh output with its existing app identity. The earlier output is retained when using automatic save names. A user-selected overwrite still follows the native save dialog's overwrite choice.
 
+When an updated desktop-runtime app opens an existing profile, it now discards the previous bundle's extracted-folder and workspace-recovery references before applying the newly verified bundle. Its app identity and recipient data remain in place. This prevents an obsolete source pointer from treating a rebuilt app as an unapproved mutable project; ordinary project-library approval checks still apply.
+
 | Result | Meaning |
 | --- | --- |
 | No source changes detected during creation | The checked file metadata matched. Later edits still require a new export. |
