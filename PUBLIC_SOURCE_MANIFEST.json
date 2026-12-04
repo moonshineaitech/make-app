@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13151,
-      "sha256": "4083a119986411a5064111ae86b10504ef285cf8b98899ac0e80e9ea2290b591"
+      "bytes": 13205,
+      "sha256": "b4117168c7c763caa30f9f125c9dddd292604139f1041df6c11b649049a8afd8"
     },
     {
       "path": "SECURITY.md",
@@ -166,8 +166,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 32321,
-      "sha256": "1cea6909a44818451dcc4544c45598c7ba18dbd699c77ba8df2002487bef440a"
+      "bytes": 32349,
+      "sha256": "4f9735ff9caecd1df7caddd25f14860070e9c11ef27fcd15fc353f3177e02a56"
     },
     {
       "path": "docs/RELEASING.md",
@@ -181,8 +181,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 19891,
-      "sha256": "f9025e24109b8113752294589ed714b19830dd272801b18c770a4280ced9faff"
+      "bytes": 20934,
+      "sha256": "fd5fb9b5279d9e0ef11c4691ae01c9794efae69980091d81763e29cfa50c9602"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -848,6 +848,11 @@
       "path": "qa/local-validation-0.23.json",
       "bytes": 1596,
       "sha256": "f4450b568bd1dee41915d34fb1fbf720ce70d48986e0f062952d37be32d85232"
+    },
+    {
+      "path": "qa/local-validation-0.24.1.json",
+      "bytes": 1158,
+      "sha256": "4ab224a06ec4f5d2d91a2fce95fb0c59a4d1d42d0b4d2d964235ebc0b497ea57"
     },
     {
       "path": "qa/local-validation-0.24.json",

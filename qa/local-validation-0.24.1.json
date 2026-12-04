@@ -1,0 +1,43 @@
+{
+  "version": "0.24.1",
+  "sourceCommit": "59a0327ebb4bfbc8d587d7bbbac018cb4cdbd0e9",
+  "bytes": 154807864,
+  "sha256": "2ca60757a6fa0a51f933372c97cba4e69067104211be22335fffec60fe6b0b6f",
+  "unsignedPreview": true,
+  "platform": "Windows x64",
+  "packagedSourceAndAssetsVerified": 396,
+  "nativeCreator": {
+    "passed": true,
+    "createdThroughDesktopUI": true,
+    "openFromCreator": true,
+    "openFromRecentApps": true,
+    "startupCheckPassed": true,
+    "openedAppStopped": true
+  },
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "windowFitLayouts": 84,
+  "workAreaGeometryTests": true,
+  "githubActionsDispatched": false,
+  "themes": 21,
+  "viewportSizes": [
+    "1240x900",
+    "1000x720",
+    "940x560",
+    "540x440"
+  ],
+  "horizontalOverflow": 0,
+  "shortWindowsUseReadableLayout": true,
+  "initialWindowFitsWorkArea": true,
+  "unitTests": {
+    "total": 156,
+    "passed": 155,
+    "failed": 0,
+    "skipped": 1
+  },
+  "scope": "Local Windows x64 window-fit candidate. Mac/Linux native qualification and signing/notarization are not established by this result."
+}

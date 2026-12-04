@@ -1,5 +1,11 @@
 # Validation and open gates
 
+## 0.24.1 local window-fit patch
+
+The local Windows x64 EXE passed native creator creation, opening from the creator and Recent apps, startup checks, and minimize/maximize/restore acceptance. Its 396 packaged runtime/template/asset files matched source commit `59a0327ebb4bfbc8d587d7bbbac018cb4cdbd0e9`. The final native source/preload layout check covered all twenty designs plus Classic at actual 1240×900, 1000×720, 940×560 and 540×440 viewports (84 layouts), with no horizontal overflow or toolbar overlap. Short windows used the readable responsive layout and retained window controls. Geometry tests cover usable desktop bounds, small screens and offset displays. The local regression suite passed 155 tests with one platform-specific skip.
+
+[Exact binary hash and scoped evidence](../qa/local-validation-0.24.1.json) are recorded separately from the 0.24 draft. No GitHub Actions were dispatched for this patch. Mac/Linux native qualification, signing and notarization remain open; the existing public downloads were not replaced.
+
 ## 0.24 native release qualification
 
 The combined converter/plugin security update passed [all five native targets](https://github.com/moonshineaitech/make-app/actions/runs/47265635998) and [source/interface verification](https://github.com/moonshineaitech/make-app/actions/runs/47265638291) at `488d4389ac772e0f39efb08feba86ff5bc236eae`. Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64 each built the converter and passed the create/download/open, fresh receiving-profile, bundled-runtime, source-removal/relocation, CLI and simultaneous-app checks. Both full dependency audits passed. The source run includes the shared design, Aero, views, originals, motion and usability checks.

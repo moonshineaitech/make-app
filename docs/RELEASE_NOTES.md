@@ -4,7 +4,7 @@
 - Measures the bottom toolbar so artwork and the sticky Create bar stay above it. The toolbar wraps only when needed.
 - Short windows use the readable responsive layout with native minimize, maximize/restore and close controls. The existing photographic designs remain available at suitable sizes.
 
-Actual native source/preload checks covered all twenty designs and Classic at four delivered viewport sizes (84 layouts). Geometry tests cover taskbar edges, small screens and offset displays. The Windows EXE is a local candidate with its packaged verification recorded separately; the 0.24 five-platform draft and published 0.23 files retain their original evidence. This patch has not been natively qualified on Mac/Linux.
+Actual native source/preload checks covered all twenty designs and Classic at four delivered viewport sizes (84 layouts). Geometry tests cover taskbar edges, small screens and offset displays. The [local Windows EXE passed packaged creator and window-control verification](../qa/local-validation-0.24.1.json); the 0.24 five-platform draft and published 0.23 files retain their original evidence. This patch has not been natively qualified on Mac/Linux.
 
 ---
 
