@@ -1041,8 +1041,8 @@
     },
     {
       "path": "scripts/verify-window-fit.cjs",
-      "bytes": 6811,
-      "sha256": "7ecffb0162d41bf33d28cf4d1f44a83b02b1e5da02d16ebc8b297be65948b5e9"
+      "bytes": 7380,
+      "sha256": "ce72ce211f23d0892212afc270f701dd9ff15e0a6ae306c2465cee4cce0fd853"
     },
     {
       "path": "site/aero-site.css",
@@ -1446,8 +1446,8 @@
     },
     {
       "path": "src/ui/aero-scenes.js",
-      "bytes": 14961,
-      "sha256": "711adac0081979de8f2a07fa11a9cc86459f9f4be773c569a3df2c7fe4f55c4e"
+      "bytes": 15063,
+      "sha256": "8ff0ae9a9d049b9cb52ab67760d831c63e78bda07f9e09719df98a364494a24f"
     },
     {
       "path": "src/ui/aero.css",

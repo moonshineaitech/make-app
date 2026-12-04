@@ -108,6 +108,8 @@
  window.addEventListener('make-app:appearance',apply);window.addEventListener('make-app:render',reflect);
  photoMedia.addEventListener('change',apply);forced.addEventListener('change',apply);window.addEventListener('resize',resize);
  const dock=byId('workflow-tools');if(dock)new ResizeObserver(resize).observe(dock);
+ new ResizeObserver(resize).observe(root);
+ window.visualViewport?.addEventListener('resize',resize);
  new MutationObserver(reflect).observe(document.body,{attributes:true,attributeFilter:['data-phase']});
  apply();
  Promise.all([document.fonts.load('400 30px Geist'),document.fonts.load('700 60px Geist')]).then(apply);

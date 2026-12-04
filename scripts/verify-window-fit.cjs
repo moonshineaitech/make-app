@@ -8,7 +8,8 @@ const assert = require('node:assert/strict');
 const output = path.resolve(process.env.MAKE_APP_WINDOW_FIT_OUTPUT || path.join(__dirname, '../work/window-fit'));
 for(const name of ['roaming','profile'])require('node:fs').mkdirSync(path.join(output,name),{recursive:true});
 process.env.APPDOCK_DATA = path.join(output, 'profile');
-process.env.MAKE_APP_CHECK_ROOT = output;
+delete process.env.MAKE_APP_CHECK_ROOT;
+delete process.env.MAKE_APP_CHECK_TOKEN;
 app.disableHardwareAcceleration();
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 let checked = false;
@@ -41,6 +42,7 @@ app.on('browser-window-created', (_event, win) => {
           for(let n=0;n<50;n++){const size=await run('[innerWidth,innerHeight]');if(Math.abs(size[0]-width)<=1&&Math.abs(size[1]-height)<=1)break;await pause(20);}
           await run("scrollTo({top:0,behavior:'instant'});document.getAnimations().filter(a=>Number.isFinite(a.effect.getComputedTiming().endTime)).forEach(a=>a.finish());true");
           await pause(80);
+          for(let n=0;n<50;n++){const settled=await run("(()=>{const photo=!!document.documentElement.dataset.photo,expected=matchMedia('(min-width:860px) and (min-height:700px)').matches&&!!window.makeAppScenes?.[document.documentElement.dataset.aero],scene=document.getElementById('creator-viewport').getBoundingClientRect(),dock=document.getElementById('workflow-tools').getBoundingClientRect();return photo===expected&&(!photo||(scene.right<=innerWidth+1&&scene.bottom<=dock.top-10));})()");if(settled)break;await pause(20);}
           const geometry = await run(`(()=>{const box=id=>{const r=document.getElementById(id).getBoundingClientRect();return{top:r.top,bottom:r.bottom,left:r.left,right:r.right,height:r.height}},dock=box('workflow-tools'),photo=!!document.documentElement.dataset.photo,caption=document.querySelector('.native-caption');return{width:innerWidth,height:innerHeight,photo,dock,scene:box('creator-viewport'),caption:getComputedStyle(caption).display!=='none',horizontalOverflow:document.documentElement.scrollWidth>innerWidth+1};})()`);
           assert.ok(Math.abs(geometry.width-width)<=1&&Math.abs(geometry.height-height)<=1,'Native resize was not delivered: '+JSON.stringify({requested:[width,height],actual:geometry,native:win.getContentBounds()}));
           if(geometry.horizontalOverflow)console.error(JSON.stringify({theme,...geometry,elements:await run("[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return s.display!=='none'&&r.width>0&&(r.right>innerWidth+1||r.left< -1)}).slice(0,12).map(e=>({id:e.id,class:e.className,box:e.getBoundingClientRect().toJSON()}))")}));
