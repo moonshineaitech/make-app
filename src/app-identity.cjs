@@ -14,7 +14,8 @@ async function fromExport(record,file,{expectedDescriptorIdentity,strict=true}={
  if(expectedDescriptorIdentity&&descriptor.identity!==expectedDescriptorIdentity)throw Error('The previous app changed after you selected it. Choose it again before creating the update.');
  if(!uuid(spec.record.id))throw Error('The previous app identity is invalid.');
  const origin=spec.identitySource||{target:spec.record.selectedTarget,adapter:spec.record.adapter};
- if((origin.target||null)!==(record.selectedTarget||null)||(origin.adapter||null)!==(record.adapter||null)){
+ const originKind=origin.kind||spec.record.kind;
+ if((origin.target||null)!==(record.selectedTarget||null)||(origin.adapter||null)!==(record.adapter||null)||originKind&&record.kind&&originKind!==record.kind){
   if(!strict)return null;
   throw Error('The previous app uses a different project type or target. Choose its matching project and entry point, or another previous app.');
  }
