@@ -31,6 +31,8 @@ Earlier changes include the [0.26 rebrand and Windows qualification](qa/local-va
 
 **Source development: 0.27.** The [local Windows qualification](qa/local-validation-0.27.json) passed the creator and standalone workflow with all 402 packaged runtime/template/assets matched to source. It adds the native lifetime fix and post-compilation runner selection. A [controlled Rust GUI fixture](qa/native-fixture-0.27.json) produced a 1.66 MB native export versus 158.20 MB with the desktop runtime forced on; this is one fixture, not a general export-size guarantee. New Mac/Linux 0.27 binaries and public release publication remain separate.
 
+**Development update: 0.28.** Desktop exports now show a creation-time source check and **Rebuild latest**. Detected edits before the snapshot is ready stop creation with a readable retry action; later edits produce a notice on the usable app. Large or linked projects can have incomplete checks, which are labeled explicitly. [Source-check scope](docs/SOURCE_REVIEW.md). The prepared Gumroad kit remains the separately versioned 0.27 draft.
+
 | Your computer | Download the app | Optional Codex / CLI / MCP bundle |
 | --- | --- | --- |
 | Windows · Intel / AMD x64 | [EXE · 137.7 MB](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Windows-x64.exe) | [Windows ZIP](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Windows-x64.zip) |

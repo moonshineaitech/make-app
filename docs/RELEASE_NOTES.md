@@ -1,3 +1,14 @@
+# Unsloppable.io 0.28 — source notices and one-click rebuilds
+
+- Desktop exports record a bounded, read-only source-file comparison. Detected edits during initial capture stop creation before compilation with an actionable retry message.
+- Edits after capture leave the prepared app usable and show a source-update notice. Incomplete checks are labeled; they never claim that all source stayed unchanged.
+- Export opens at the saved result, with **Rebuild latest** to re-inspect the project and create a fresh app. Automatic save names preserve the earlier file and stable app identity.
+- Source notices persist in Recent apps without recording private filenames or file contents. Older receipts remain compatible.
+
+The checks use metadata, not transactional/content guarantees. [Scope and limits](SOURCE_REVIEW.md). The prepared 0.27 Gumroad kit remains a separate versioned draft; this source-review update is a new local Windows preview, not a public multi-platform release.
+
+---
+
 # Unsloppable.io 0.27 — native app lifetime and smaller compiled exports
 
 - Fixed normal Windows native-export launches closing immediately: the process-supervisor control pipe now remains open until the actual application exits. Existing affected app files require rebuilding.

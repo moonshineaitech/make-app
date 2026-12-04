@@ -4,6 +4,7 @@ function explain({message,log='',source='',operation='create',projectType='',ver
  const values=secrets(environment),clean=value=>redactLocations(redact(value,values),[source,os.homedir(),os.tmpdir()]).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'');
  const failure=classify(Error(message),{phase:operation==='create'?'build':operation==='open'?'run':'setup',output:log,values});
  const recovery={
+  'source-updating':{action:'recreate',label:'Try creating again'},
   'godot-tools':{action:'tools',label:'Set Godot paths'},
   'missing-runtime':{action:'export',label:'Review required tools'},
   'missing-credential':{action:'details',label:'Review project details'},

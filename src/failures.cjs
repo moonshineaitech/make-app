@@ -3,6 +3,7 @@ function classify(error, { phase = 'run', task, output = '', values = [] } = {})
   const message = redact(error?.message || String(error), values);
   const text = message + '\n' + redact(output, values);
   const rules = [
+    ['source-updating', /Source files changed while|Project changed while bundling/i, 'Project files are still changing', 'Let your coding tool finish saving, then create again. The earlier app and original project are retained.'],
     ['cancelled', /cancelled|canceled|aborted|AbortError/i, 'Operation cancelled', 'Run the project again when you are ready.'],
     ['workspace-busy', /Another AppDock operation|operation lease/i, 'Project is already being prepared', 'Stop the existing operation before retrying.'],
     ['godot-tools', /Godot.*(?:editor|template).*(?:not found|missing|choose|unavailable|required|needs)|(?:choose|install|missing|matching).*Godot.*(?:editor|template)/i, 'Godot authoring tools need attention', 'Open Export options and select the Godot 4 editor and matching release export template. A completed engine export can be packaged separately.'],

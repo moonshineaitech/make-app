@@ -121,3 +121,4 @@ pre{font-size:13px;line-height:1.7}
 /* Desktop creation uses a fresh Desktop filename unless a location is requested. */
 .save-choice{display:flex;align-items:center;gap:10px;font-size:14px!important;line-height:1.6;color:var(--secondary);margin:18px 0}
 .save-choice input[type=checkbox]{appearance:auto;width:18px;height:18px;min-height:18px;flex:none;margin:0;accent-color:var(--accent)}
+.source-review-note{margin:18px 0;padding:16px;border:1px solid var(--glass-border);border-radius:14px;background:var(--solid);color:var(--ink);overflow-wrap:anywhere}.source-review-note strong{display:block;font-size:15px;line-height:1.5}.source-review-note p{font-size:14px;line-height:1.55;color:var(--muted);margin:7px 0 12px;white-space:normal}.source-review-note .button{max-width:100%;white-space:normal}

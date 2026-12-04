@@ -2,7 +2,11 @@
  const $=id=>document.getElementById(id),dialog=$('export-settings'),controller=window.makeAppCreator;let state=controller.state();
  let tools={};const showTools=()=>{$('godot-tools-status').textContent=[tools.godotEditor?'Editor: '+tools.godotEditor:'Editor: automatic detection',tools.godotTemplate?'Template: '+tools.godotTemplate:'Template: installed presets or automatic detection'].join(' · ');};window.makeApp.exportTools?.().then(value=>{tools=value;showTools();draw();}).catch(error=>{$('godot-tools-status').textContent=error.message;});for(const [id,key]of [['choose-godot-editor','godotEditor'],['choose-godot-template','godotTemplate']])$(id).onclick=async()=>{if(window.makeApp.preview){$('godot-tools-status').textContent='Choose SDK files in the desktop app.';return;}try{const result=await window.makeApp.chooseExportTool(key);if(!result.cancelled){tools=result.tools;showTools();draw();}}catch(error){$('godot-tools-status').textContent=error.message;}};
  const close=()=>dialog.close();
- function open(){for(const id of ['app-views','theme-picker','project-information'])if($(id).open)$(id).close();draw();if(!dialog.open)dialog.showModal();$('export-settings-title').focus({preventScroll:true});}
+ const reviewNote=document.createElement('section');reviewNote.className='source-review-note';reviewNote.hidden=true;
+ const reviewTitle=document.createElement('strong'),reviewCopy=document.createElement('p'),rebuild=document.createElement('button');rebuild.type='button';rebuild.className='button secondary';rebuild.textContent='Rebuild latest';
+ reviewNote.append(reviewTitle,reviewCopy,rebuild);$('latest-export-path').after(reviewNote);
+ rebuild.onclick=()=>{close();Promise.resolve(controller.recreate()).catch(error=>{const status=$('status');status.textContent=error.message;status.setAttribute('role','alert');});};
+ function open(){for(const id of ['app-views','theme-picker','project-information'])if($(id).open)$(id).close();draw();if(!dialog.open)dialog.showModal();$('export-settings-title').focus({preventScroll:true});if(state.completed?.executable)(reviewNote.hidden?$('latest-export'):reviewNote).scrollIntoView({block:'center'});}
  function draw(){
   const host=state.platform,target=state.target,web=state.format==='web';for(const id of ['choose-godot-editor','choose-godot-template'])$(id).disabled=!!state.busy;
   $('desktop-targets').hidden=web;$('export-desktop').setAttribute('aria-pressed',String(!web));$('export-web').setAttribute('aria-pressed',String(web));
@@ -22,6 +26,7 @@
   $('export-sharing-copy').textContent=web?'Host the exported folder over HTTPS for phones, tablets and browsers. Native code and backend services still need their own host.':(target?.share||'Use the output for the matching OS and CPU.')+' The original project folder and Unsloppable.io are not required on the receiving computer.'+(target?.platform==='win32'?' Single-file output is limited to 2 GB.':'');
   $('export-host').textContent=host?(window.makeApp.preview?'Browser demonstration · ':'This computer: ')+host.name+' '+host.arch:'';
   const completed=state.completed;$('latest-export').hidden=!completed?.executable;$('check-latest-output').hidden=web;$('latest-export-path').textContent=completed?.executable||'';$('download-latest-output').hidden=web;$('download-latest-output').disabled=!!state.busy||!!window.makeApp.preview;
+  const review=window.makeAppSourceReview.describe(completed?.sourceReview);reviewNote.hidden=!review;reviewTitle.textContent=review?.label||'';reviewCopy.textContent=review?.copy||'';rebuild.hidden=web;rebuild.disabled=!!state.busy||!!window.makeApp.preview;
   for(const id of ['export-desktop','export-web','show-latest-output','check-latest-output','copy-output','another-app'])$(id).disabled=!!state.busy;
  }
  for(const button of dialog.querySelectorAll('[data-target-platform]'))button.onclick=()=>{const os=button.dataset.targetPlatform,choices=state.platform.targets.filter(t=>t.platform===os),choice=choices.find(t=>t.arch===state.platform.arch)||choices[0];controller.selectTarget(os,choice.arch);};
