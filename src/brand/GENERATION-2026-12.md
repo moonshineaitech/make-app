@@ -1,0 +1,13 @@
+# Unsloppable.io glass U — December 2026 refinement
+
+Generated with the built-in image tool. The transparent master is unchanged; platform icon files are deterministic resizes and format encodings. A companion monochrome SVG supports single-color contexts. Earlier identities remain in the previous brand packs and Git history.
+
+Initial prompt:
+
+Use case: logo-brand. A final production application icon for Unsloppable.io, a desktop tool that turns local software projects into standalone applications. One sculptural capital U symbol only, no lettering, no board, no extra objects. A bold perfectly frontal symmetrical U, broad rounded-square stems and softly squared deep bowl, strong open negative space, easily recognized at 24 pixels. Jewel aquamarine optical glass, rich opaque petrol teal core to preserve contrast, beautifully restrained pale cyan bevel reflections and a subtle mint lower refraction. The exceptional fit and finish of early 2000s Frutiger Aero luxury industrial design, clean polished continuous surfaces. Restrained three-dimensional depth. The U occupies 76 percent of a square canvas, centered, even generous transparent margins. Genuine transparent alpha outside and inside U, absolutely immaculate antialiased outer edges, NO speckles, NO floating particles, NO fringe, NO cast shadows, NO light beams, NO glow outside the shape, NO background plate, NO floor. Two broad elegant highlights rather than noisy reflections. No arrow, play symbol, sparkle, orbit, mascot or watermark. Make the actual usable isolated logo, with broad confident geometric shape.
+
+Refinement prompt:
+
+Refine this generated Unsloppable.io U as a production desktop app icon. Preserve the bold frontal glass U, but use a simpler controlled surface, solid teal glass body, clean wide bevel with a few broad cyan highlights. Replace the noisy optical refractions with pristine smooth design. ABSOLUTELY REMOVE ALL cyan scattered pixels, speckles, streaks or detached shapes outside the silhouette and within the U opening. Entire opening must be entirely transparent. Edges clean like a smooth vector die cut. Shrink logo by 12 percent for more margin. A single U shape only on genuine transparent alpha. No glow, shadow, atmosphere, tiny reflections or blur outside its perfectly smooth silhouette. Exact frontal viewpoint, balanced symmetry. This is a small software app icon with impeccable finish.
+
+Windows ICO includes 16–256 pixel sizes; macOS ICNS includes 16–1024; Linux PNG includes 16–1024. Web PNG and self-contained SVG wordmarks are supplied. Icon formats do not imply native Mac/Linux binary qualification or signing. Existing app IDs, profiles, saves, repository URL and make-app plugin ID stay compatible.

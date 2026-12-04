@@ -1,0 +1,37 @@
+{
+  "version": "0.29.2",
+  "baselineCommit": "4d669a731b2fc6d4e84ba3a198baf0cea6ed1d32",
+  "scope": "Brand assets, Windows preview and local Gumroad seller draft; tested 0.29.1 runtime retained",
+  "windows": {
+    "sha256": "435bc0a6b319a08ce302041762badafdc64ea950bfb9e3e81c87831230d0c91f",
+    "bytes": 139474142,
+    "unsigned": true,
+    "packagedSourceAndAssetsVerified": 415,
+    "nativeCreateDownloadOpenPassed": true,
+    "rebuildIdentityAndRecipientDataRetained": true
+  },
+  "campaign": {
+    "covers": 8,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": [
+      1000,
+      1000
+    ],
+    "missingImages": 0,
+    "textBoundsPassed": true,
+    "themeBrandLayouts": 42
+  },
+  "platformIcons": {
+    "windows": "ICO, 16-256 px",
+    "macOS": "ICNS, 16-1024 px",
+    "linux": "PNG, 16-1024 px",
+    "web": "PNG, 180/192/512 px",
+    "monochrome": "SVG"
+  },
+  "currentMacLinuxBinariesQualified": false,
+  "gumroadPublished": false,
+  "websitePublished": false,
+  "privateProjectsIncluded": false,
+  "githubActionsDispatched": false
+}

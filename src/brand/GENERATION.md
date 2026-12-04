@@ -1,5 +1,7 @@
 # Unsloppable.io — glass U identity, 0.28.1
 
+Historical prompt for the earlier mark. The current master uses the [December refinement](GENERATION-2026-12.md).
+
 Generated and refined with the built-in image generation tool. The final transparent master is preserved unchanged; platform icons are deterministic resizes and format encodings. Earlier glass identity is retained in the prior brand kit and Git history.
 
 Initial prompt:

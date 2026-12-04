@@ -42,3 +42,5 @@ Add the actual Gumroad URL only after the listing is published. Do not post a pl
 Open START-HERE.html from the customer ZIP and test the included EXE. Confirm the current BUILD-VERIFICATION.json and checksums. Set the price, seller contact and refund policy in Gumroad. Verify that all eight covers, the thumbnail and the exact ZIP uploaded correctly. Review the public listing as a first-time buyer, including its Windows x64 and unsigned-preview disclosures. No private user projects, app exports, credentials or customer data belong in this product.
 
 The brand name includes .io; this package does not deploy or replace the existing website at that domain. The source repository and existing plugin IDs remain unchanged for compatibility. Do not describe the integration as OpenAI-endorsed or claim signed/notarized binaries.
+
+Image requirements rechecked December 4, 2026 against the linked Gumroad Help Center: eight 1280 × 720 covers and one separate 1000 × 1000 thumbnail. This is a local seller kit, not a saved product in a Gumroad account.
