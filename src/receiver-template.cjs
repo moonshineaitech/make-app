@@ -1,4 +1,6 @@
-const fs=require('node:fs/promises'),sync=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+// A Mac receiver includes app.asar. Hash raw bundle bytes in Electron exactly as
+// Node did at build time, rather than entering Electron's virtual ASAR filesystem.
+const sync=process.versions.electron?require('original-fs'):require('node:fs'),fs=sync.promises,path=require('node:path'),crypto=require('node:crypto');
 const VERSION=require('../package.json').version;
 function readyRoot(root,platform=process.platform,arch=process.arch){return path.join(root,'release','receiver-'+VERSION+'-'+platform+'-'+arch);}
 async function digest(file,{signal}={}){

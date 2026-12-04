@@ -17,3 +17,7 @@ The release workflow does not rebuild unreviewed source or publish the draft. It
 Workflow actions are pinned to full commit SHAs; checkout credentials are not persisted. Build jobs are read-only. Only the separate draft job has release-write permission. It validates source/run identity before downloading assets and runs only the repository's asset verification code.
 
 Keep unsigned previews labeled accurately. Do not call the application production-ready while signing, clean-machine and manual accessibility gates are open. X announcements and OpenAI Directory submission remain separate publisher actions.
+
+## Qualification cadence
+
+Keep routine edits local. Run the native matrix and source/interface workflow as a deliberate release milestone after local checks pass, then inspect those exact run IDs through completion. Retry only diagnosed failures. Do not launch a new full matrix for each documentation or UI edit. The 0.30.1 native acceptance includes the Node/Electron raw-ASAR integrity contract before the normal creator, cold-start and parallel-app checks.

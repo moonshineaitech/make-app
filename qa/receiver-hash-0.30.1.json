@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "version": "0.30.1",
+  "host": "Windows x64",
+  "fixture": "Mac-style bundle with a valid ASAR containing actual source",
+  "baselineRejectedUnchangedBundle": true,
+  "baseline": {
+    "passed": false,
+    "expected": {
+      "sha256": "b8b57449c70a4dae576ba4b5adf3a796c61e68926f37ebf85f15bf4d2f8dfcde",
+      "bytes": 314,
+      "entries": 4
+    },
+    "actual": {
+      "sha256": "0582e777832ce5769e7d255beed0e85ed36feed64199a85a4bd20fc5f7975a7d",
+      "bytes": 42,
+      "entries": 5
+    }
+  },
+  "fixed": {
+    "passed": true,
+    "expected": {
+      "sha256": "b8b57449c70a4dae576ba4b5adf3a796c61e68926f37ebf85f15bf4d2f8dfcde",
+      "bytes": 314,
+      "entries": 4
+    },
+    "actual": {
+      "sha256": "b8b57449c70a4dae576ba4b5adf3a796c61e68926f37ebf85f15bf4d2f8dfcde",
+      "bytes": 314,
+      "entries": 4
+    }
+  },
+  "permanentAcceptance": {
+    "passed": true,
+    "rawArchiveBytes": 319,
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "scope": "Cross-runtime raw-file integrity contract, not native Mac execution qualification",
+  "fullLocalSuite": {
+    "passed": 207,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  }
+}
