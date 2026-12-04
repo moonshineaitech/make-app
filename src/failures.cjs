@@ -3,6 +3,7 @@ function classify(error, { phase = 'run', task, output = '', values = [] } = {})
   const message = redact(error?.message || String(error), values);
   const text = message + '\n' + redact(output, values);
   const rules = [
+    ['receiver-runtime', /Receiver runtime is (?:unavailable|damaged|incompatible)/i, 'The app receiver needs repair', 'Re-download the complete Unsloppable.io app, then create again. Your source and earlier exports are retained.'],
     ['source-updating', /Source files changed while|Project changed while bundling/i, 'Project files are still changing', 'Let your coding tool finish saving, then create again. The earlier app and original project are retained.'],
     ['cancelled', /cancelled|canceled|aborted|AbortError/i, 'Operation cancelled', 'Run the project again when you are ready.'],
     ['workspace-busy', /Another AppDock operation|operation lease/i, 'Project is already being prepared', 'Stop the existing operation before retrying.'],

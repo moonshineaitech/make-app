@@ -12,6 +12,7 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 | Connect another harness, use MCP or call the CLI | [Coding tools and commands](HARNESSES.md) |
 | Compare desktop/phone formats and target limits | [Platform support](CROSS_PLATFORM.md) |
 | Preserve saves, identity or managed profile backups | [Identity and app data](APP_DATA.md) |
+| Understand smaller app receivers and export size | [Smaller standalone exports](COMPACT_EXPORTS.md) |
 | Enter an exported app's own API keys or runtime settings | [Recipient settings](RECIPIENT_SETTINGS.md) |
 | Change a theme, motion or local website | [Interface and website](INTERFACE.md) |
 | Understand packaging and launch internals | [How it works](HOW_IT_WORKS.md) |
