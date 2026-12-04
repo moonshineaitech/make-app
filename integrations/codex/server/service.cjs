@@ -42,10 +42,17 @@ async function defaultOutput(root, format) {
   throw new Error('Choose an output path; too many apps with this name already exist.');
 }
 
-async function make({ path: source, output, target, format = 'desktop', compression }) {
+async function make({ path: source, output, target, format = 'desktop', compression, previousApp }) {
   const compressionProfile=require('./runtime/compression.cjs').select(compression).profile;
   if (!['desktop', 'web'].includes(format)) throw new Error('Choose desktop or web output.');
   const root = await projectPath(source);
+  let previous;
+  if(previousApp!==undefined){
+    if(format!=='desktop')throw new Error('Previous-app saves apply to desktop exports.');
+    if(typeof previousApp!=='string'||!previousApp.trim())throw new Error('Choose an earlier standalone app file.');
+    previousApp=path.resolve(previousApp);
+    previous=await require('./runtime/app-identity.cjs').fromExport(await detect(root,{target}),previousApp);
+  }
   output ||= await defaultOutput(root, format);
   if (!path.isAbsolute(output)) throw new Error('Choose an absolute output path.');
   if (format === 'web') return { ...await require('./runtime/web-export.cjs').exportWeb(root, output, { name: path.basename(root) }), executionStarted: false };
@@ -58,7 +65,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
   try {
     await new Promise((resolve, reject) => {
       const invocation = platform.builderCommand(executable, ['--make-executable', root, '--downloadable', '--output=' + output,
-        '--result-file=' + resultFile, '--compression=' + compressionProfile, ...(target ? ['--target=' + target] : [])]);
+        '--result-file=' + resultFile, '--compression=' + compressionProfile, ...(previousApp ? ['--previous-app='+previousApp] : []), ...(target ? ['--target=' + target] : [])]);
       const child = spawn(invocation.command, invocation.args, {
         env: { ...process.env, ...(process.platform === 'linux' ? { APPIMAGE_EXTRACT_AND_RUN: '1' } : {}) },
         shell: false, windowsHide: true, stdio: 'ignore'
@@ -68,6 +75,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
       child.once('exit', code => { clearTimeout(timer); code === 0 ? resolve() : reject(new Error('Executable creation failed. Check that the project and output path are available.')); });
     });
     const value=JSON.parse(await fs.readFile(resultFile, 'utf8'));
+    if(previous&&(value.previousIdentityApplied!==true||value.appId!==previous.id))throw Object.assign(new Error('The connected builder did not confirm the selected previous app identity. The created file is preserved at '+(value.executable||output)+'. Use the matching Unsloppable.io bundle before distributing this as an update.'),{code:'IDENTITY_NOT_APPLIED',createdFile:value.executable||output});
     value.compressionRequested=compressionProfile;
     value.compressionApplied=value.compressionProfile===compressionProfile;
     if(!value.compressionApplied)value.warnings=[...(Array.isArray(value.warnings)?value.warnings:[]),'The connected builder did not report applying '+compressionProfile+' compression. The created file is preserved; update the complete Unsloppable.io bundle to use this option.'];

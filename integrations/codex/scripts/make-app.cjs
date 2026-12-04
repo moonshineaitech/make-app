@@ -3,7 +3,7 @@ const path = require('node:path');
 const help = `Unsloppable.io — local apps from any coding tool
 
   make-app inspect [project] [--target NAME]
-  make-app make [project] [--format desktop|web] [--output PATH] [--target NAME] [--compression balanced|fast|compact]
+  make-app make [project] [--format desktop|web] [--output PATH] [--target NAME] [--compression balanced|fast|compact] [--previous-app PATH]
   make-app open [project]
   make-app projects
   make-app mcp
@@ -18,6 +18,8 @@ in a temporary snapshot. The finished application is not automatically opened.
 The JSON downloadFile points to your private sharing file; uploads are manual.
 Desktop compression defaults to balanced. Fast favors creation time; compact
 spends more time compressing for a potentially smaller file. All retain contents.
+For a moved project, --previous-app PATH requires that earlier app’s identity.
+Saves remain private on each receiving computer.
 Connect changes only the selected project's configuration; it preserves other
 servers and comments. Hosts may require trust approval or a new session.
 `;
@@ -28,7 +30,7 @@ function argumentsFor(argv) {
     if (!value.startsWith('--')) { positional.push(value); continue; }
     const at = value.indexOf('='), name = value.slice(2, at < 0 ? undefined : at);
     if (['dry-run', 'help'].includes(name)) { options[name] = true; continue; }
-    if (!['target', 'output', 'format', 'project','compression'].includes(name)) throw new Error('Unknown option: --' + name);
+    if (!['target', 'output', 'format', 'project','compression','previous-app'].includes(name)) throw new Error('Unknown option: --' + name);
     const content = at < 0 ? argv[++i] : value.slice(at + 1);
     if (!content || content.startsWith('--')) throw new Error('Provide a value for --' + name);
     options[name] = content;
@@ -67,7 +69,7 @@ async function main(argv = process.argv.slice(2)) {
   if (action === 'projects') return service.projects();
   if (!['inspect', 'make', 'open'].includes(action)) throw new Error('Unknown command: ' + action + '. Use --help.');
   return service[action]({ path: path.resolve(source || '.'), ...(options.output ? { output: path.resolve(options.output) } : {}),
-    target: options.target, format: options.format, compression:options.compression });
+    target: options.target, format: options.format, compression:options.compression,previousApp:options['previous-app'] });
 }
 if (require.main === module) main().then(value => {
   if (value?.help) process.stdout.write(value.help);
