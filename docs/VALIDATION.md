@@ -8,7 +8,7 @@ An app built from the native-created Notes starter edited/exported text while it
 
 A scoped 4,000-small-module packing benchmark had median 2,885 ms before and 2,558 ms after, with byte-identical archives across six runs. It describes one Windows fixture under the recorded conditions, not whole-project or launch performance. Small-file growth and cancellation preserve bounded reads, handle closure and partial-output cleanup.
 
-[Sanitized local evidence](../qa/local-validation-0.24.json) identifies the exact candidate hash and runtime source commit. Packaged runtime source/templates and binary assets were compared with the checkout; text line endings were normalized. Public downloads remain the separately qualified 0.23 preview. No Actions run, new public binary release, website deployment or private-app publication was performed.
+[Sanitized local evidence](../qa/local-validation-0.24.json) identifies the exact candidate hash and runtime source commit. Packaged runtime source/templates and binary assets were compared with the checkout; text line endings were normalized. Public downloads remain the separately qualified 0.23 preview. The local qualification itself dispatched no Actions and published no binary, website or private app. Any later native release qualification is recorded separately.
 
 
 ## 0.23 native desktop release

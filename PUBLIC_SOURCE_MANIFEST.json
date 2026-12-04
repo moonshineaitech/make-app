@@ -181,8 +181,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 18475,
-      "sha256": "af86b7d2609058d21623f6d7b8888496e569d638831b1680541f82d6d4e853b1"
+      "bytes": 18536,
+      "sha256": "6501ddb253f7c3e9eddc7848de4906630377ac45d4ef25e52a3054faff830ce1"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -2996,8 +2996,8 @@
     },
     {
       "path": "test/bundle-archive.test.cjs",
-      "bytes": 7953,
-      "sha256": "abee2f7c5e81e394f11ffb23ecfdd344233e48f3da870b810b3291b2eae65a1e"
+      "bytes": 8008,
+      "sha256": "f61b70fa792c4abb9bcaa181d97a718367841072828371b279faecd47f4d67ea"
     },
     {
       "path": "test/core.test.cjs",
