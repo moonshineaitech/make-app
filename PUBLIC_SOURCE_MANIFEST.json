@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14181,
-      "sha256": "ef3a01b55624963b2387ef21c4cdc28a4f51a3b7c30f249f50770beca0000caf"
+      "bytes": 14332,
+      "sha256": "fde28fa46aac47d0c8577c6b0a27a3f66822e0ca36e37ee9f3a19ac1c79252e0"
     },
     {
       "path": "SECURITY.md",
@@ -151,8 +151,8 @@
     },
     {
       "path": "docs/NATIVE_EXPORTS.md",
-      "bytes": 2629,
-      "sha256": "c99d1371ca80f040da313027b7c3dd892f471270a9721a91cd0e89309b47d8bb"
+      "bytes": 3113,
+      "sha256": "6381d8e81d40d895f5a08bf8fc7676dd3c233a7b5b7083d5cf477a725d6ce59e"
     },
     {
       "path": "docs/OPENAI_SUBMISSION.md",
@@ -776,8 +776,8 @@
     },
     {
       "path": "marketing/unsloppable/LISTING.md",
-      "bytes": 5061,
-      "sha256": "758d6ead8eb4dfefecb32d2be83cb7d15a07c1a3f17f8d711bbdfdc47ba8a5a3"
+      "bytes": 5435,
+      "sha256": "a76674ab6c39351be00c0ed4fda86e89ef1040e615f8433cb92a0e24f04d62f6"
     },
     {
       "path": "marketing/unsloppable/README.md",
@@ -975,6 +975,11 @@
       "sha256": "045f8172a4fb8d848cbe9b02f956e78c6971ca32e5ae389f7d8d79dff5676e3d"
     },
     {
+      "path": "qa/local-validation-0.27.json",
+      "bytes": 976,
+      "sha256": "3c7f7f62038abc40bcc9b6254d83203141c4cdbcbe19244723f0124be1faf4f6"
+    },
+    {
       "path": "qa/local-validation-0.8.json",
       "bytes": 1105,
       "sha256": "d1047fd504ecb1c0898b18b9612c1dfff70e874c4fb6bec9cd99eb8e9118579a"
@@ -993,6 +998,11 @@
       "path": "qa/originals-smoke.json",
       "bytes": 68390,
       "sha256": "814ff728dd9c1107ea2a0f3fc14a1ee4fffadcf795589f1e338cb9eb7514fd05"
+    },
+    {
+      "path": "qa/real-native-lifetime-0.27.json",
+      "bytes": 715,
+      "sha256": "b6aa9c791a8145336247d93291f3e217e23a66ade76a7132df924229416671fb"
     },
     {
       "path": "qa/release-validation-0.22.json",

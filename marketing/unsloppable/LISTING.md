@@ -6,6 +6,8 @@ Unsloppable.io, formerly Make App, is a local desktop packaging tool. Choose an 
 
 Your desktop export includes a project snapshot and its supported runtime, dependencies or compiled build. The recipient does not need your original project folder or an installation of Unsloppable.io. External accounts, credentials, databases, hardware and system libraries can still be requirements of your app.
 
+Version 0.27 fixes small native exports closing immediately during normal launch and chooses the smaller runner after compiling eligible desktop projects. Apps that need the desktop runtime's console, settings or service management keep it. Rebuild affected small-runner exports made with older versions; updating the converter alone cannot patch an existing exported EXE.
+
 ## What you receive
 
 - **Unsloppable.io 0.27 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.

@@ -18,4 +18,6 @@ The corrected runner takes ownership of the pipe separately and holds it until t
 - A purpose-built Rust Windows-API GUI fixture exercises compilation, small-runner selection, a relocated EXE, a hidden source folder, a recipient PATH without a compiler, writable app data and a real observed native window. The size comparison uses the same project with the desktop runtime forced on.
 - Real-project qualification is recorded separately from fixture coverage. Headless Godot process lifetime is not a gameplay or graphics acceptance test.
 
+The [real Godot export check](../qa/real-native-lifetime-0.27.json) observed its engine during a normal launch without probe flags, kept it running for ten seconds and verified owned-process shutdown in an isolated receiving home. The source tree was changing concurrently during export, so that run does not certify source preservation. The [local packaged converter record](../qa/local-validation-0.27.json) includes the fixed runner's SHA-256, matched against the bundled binary.
+
 The small runner is currently a Windows x64 optimization. This change does not establish new native macOS/Linux qualification, eliminate project-specific libraries/services, or make every GUI framework self-contained.

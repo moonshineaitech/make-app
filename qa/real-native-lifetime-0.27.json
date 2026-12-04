@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "version": "0.27.0",
+  "realGodotSource": true,
+  "sourceUnchanged": null,
+  "sourcePreservationAudit": "Unproven: project source was being edited concurrently; lifetime check used the completed export snapshot.",
+  "runnerKind": "native",
+  "normalLaunchWithoutProbeFlags": true,
+  "engineProcessObserved": true,
+  "remainedOpenMilliseconds": 10000,
+  "exportRelocated": true,
+  "isolatedRecipientHome": true,
+  "bundledRuntime": true,
+  "compilerAbsentFromRecipientPath": true,
+  "ownedProcessTreeStopped": true,
+  "bytes": 130449847,
+  "scope": "Real project export and normal headless process lifetime/shutdown; not a gameplay or graphics playtest or source-preservation certification."
+}
