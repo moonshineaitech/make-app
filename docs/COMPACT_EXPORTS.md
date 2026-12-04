@@ -19,3 +19,5 @@ Use `npm run build:windows`, `npm run build:mac` or `npm run build:linux` on the
 The converter checks the receiver before using it. Missing or damaged packaged receiver files produce repair guidance and preserve source and earlier exports. Re-download the complete converter and create again. Development without a built receiver can fall back to the full runtime; an explicit `APPDOCK_EXECUTABLE_TEMPLATE` remains available for qualified custom templates and controlled comparisons.
 
 `runtimeVariant` in the export result and embedded descriptor identifies `receiver`, `native` or `full`. The existing `runnerKind` stays `electron` or `native` for API compatibility. Manifest hashing detects mismatched or corrupted build content; publisher signing and operating-system trust are separate controls.
+
+Project archives also use [balanced compression](EXPORT_COMPRESSION.md) by default from 0.31. This retains the archive format and filtered project contents; it is separate from omitting creator artwork from the receiver.

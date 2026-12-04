@@ -28,3 +28,5 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 The complete [previous README](history/README-before-0.23-refresh.md) is preserved as a historical snapshot; some of its behavior descriptions and test counts are superseded. [Design refinements](DESIGN_REFINEMENTS.md) retain the detailed visual work.
 
 Generated user apps and private project evidence do not belong in this public repository or its release assets. The static website stays local until its owner chooses to publish it.
+
+- [Export compression](EXPORT_COMPRESSION.md): automatic balanced compression, saved app options, CLI/MCP profiles and scoped measurements.

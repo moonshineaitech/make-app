@@ -67,7 +67,11 @@ async function make({ path: source, output, target, format = 'desktop', compress
       child.once('error', error => { clearTimeout(timer); reject(error); });
       child.once('exit', code => { clearTimeout(timer); code === 0 ? resolve() : reject(new Error('Executable creation failed. Check that the project and output path are available.')); });
     });
-    return JSON.parse(await fs.readFile(resultFile, 'utf8'));
+    const value=JSON.parse(await fs.readFile(resultFile, 'utf8'));
+    value.compressionRequested=compressionProfile;
+    value.compressionApplied=value.compressionProfile===compressionProfile;
+    if(!value.compressionApplied)value.warnings=[...(Array.isArray(value.warnings)?value.warnings:[]),'The connected builder did not report applying '+compressionProfile+' compression. The created file is preserved; update the complete Unsloppable.io bundle to use this option.'];
+    return value;
   } finally { await fs.rm(temporary, { recursive: true, force: true }); }
 }
 

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "version": "0.31.0",
+  "sourceCommit": "ec192f3c0695792b8f813fa5014f94c2da694803",
+  "platform": "Windows x64",
+  "bytes": 241926097,
+  "sha256": "8a80162bad83585afd46267684b4855fd655ee9be0d40161412e44f41198882c",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 419,
+  "nativeCreator": true,
+  "compressionProfile": "compact",
+  "compressionSelectedThroughUI": true,
+  "rebuildIdentityRetained": true,
+  "recipientDataRetained": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "renderer": {
+    "designs": 21,
+    "profilesPerDesign": 3,
+    "passed": true
+  },
+  "unitTests": {
+    "passed": 211,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 22,
+    "failed": 0
+  },
+  "macLinuxCurrentBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "privateProjectsIncluded": false,
+  "gumroadPublished": false,
+  "scope": "Actual locally packaged Windows creator; shared renderer and compression evidence in export-compression-0.31.json",
+  "sourceOrPrivateAppsPublished": false
+}

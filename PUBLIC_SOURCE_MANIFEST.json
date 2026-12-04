@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17485,
-      "sha256": "7f14d5055fda5535087c9d9aef45fb293b84c2ee8bdad262d087fb5e0113fba4"
+      "bytes": 18325,
+      "sha256": "94e532ba91ddd5b63b12d2d428df018479d09ed0952b1122cfd5bb19259069bc"
     },
     {
       "path": "SECURITY.md",
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/COMPACT_EXPORTS.md",
-      "bytes": 3092,
-      "sha256": "389a700d32bb1e7d19258eede7a61e6cdd87b48c272189071af0d84b76c399c4"
+      "bytes": 3314,
+      "sha256": "7d17aef3619c787107ba76dec40c4d45bcd737334d2857dbdaf1299c606a4c85"
     },
     {
       "path": "docs/CROSS_PLATFORM.md",
@@ -128,6 +128,11 @@
       "path": "docs/DISTRIBUTION.md",
       "bytes": 6031,
       "sha256": "03b26eda1ae25021647fcd82092b3aabfd08bedb78a64051d27badf9e58ce609"
+    },
+    {
+      "path": "docs/EXPORT_COMPRESSION.md",
+      "bytes": 4022,
+      "sha256": "8151e8219f6113e053fda7c6de79624ce0920650fc715f0c3282f9b5e3b0bf80"
     },
     {
       "path": "docs/GETTING_STARTED.md",
@@ -171,8 +176,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 2806,
-      "sha256": "1a9ffc4fb41cce67268b230845fa21ad0f912042afc81ac891381dbe3c949441"
+      "bytes": 2947,
+      "sha256": "0982129a63ae2af53004a93b1a8546d9d9164cec75afeeaf820263f82457a5e6"
     },
     {
       "path": "docs/REBRAND.md",
@@ -186,8 +191,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 42756,
-      "sha256": "193106b7ac237dc07d6c881127a18ba9a943d2c1a30acc5927908f6107ad2a73"
+      "bytes": 45365,
+      "sha256": "ddf1d7c8874f537dde08d58d0e3102b41bd90862415c2d90c9a4b14790a515e9"
     },
     {
       "path": "docs/RELEASE_NOTES_0.28.1.md",
@@ -218,6 +223,11 @@
       "path": "docs/RELEASE_NOTES_0.30.md",
       "bytes": 1856,
       "sha256": "c696271bc730fa607c2c0e8bd8ea0e13fee3b141b439ccf77e78b89ecba89fd9"
+    },
+    {
+      "path": "docs/RELEASE_NOTES_0.31.md",
+      "bytes": 2603,
+      "sha256": "581c0fbd2df1ff3e5ec0984e0f5f44bfe054379fa4191411cd313ebfa8eab8f0"
     },
     {
       "path": "docs/RELEASING.md",
@@ -561,8 +571,8 @@
     },
     {
       "path": "integrations/codex/scripts/make-app.cjs",
-      "bytes": 4804,
-      "sha256": "783dcc2c52702071674ff5f0d6ccd64448fb00fb57c567b855b257fbc3228cf9"
+      "bytes": 4963,
+      "sha256": "2b4d43fd0390a0a654f60d63802011feeff8c94d09f6879126b13f4173c8f011"
     },
     {
       "path": "integrations/codex/server/index.cjs",
@@ -571,8 +581,8 @@
     },
     {
       "path": "integrations/codex/server/service.cjs",
-      "bytes": 5524,
-      "sha256": "00f768f7e28024ed97e95fc92062ad842daf6e2c3af48255245a053ff7608f6a"
+      "bytes": 5955,
+      "sha256": "58a1711673950752cc3e915ba856384deb221422830cdf316ba3555f0a3fed7f"
     },
     {
       "path": "integrations/codex/skills/run-project/SKILL.md",
@@ -586,8 +596,8 @@
     },
     {
       "path": "integrations/codex/test/compression.test.cjs",
-      "bytes": 2077,
-      "sha256": "d317b554f55c0dd6381ae68575258488e3473365f3ca8848ae34319d979e1f97"
+      "bytes": 2596,
+      "sha256": "dfb2887f034c4fc809391526dece345bb783c1ccd937713517245a3973c16b01"
     },
     {
       "path": "integrations/codex/test/harnesses.test.cjs",
@@ -1000,6 +1010,11 @@
       "sha256": "8209aaa9f7b572d0233685deedb3e5900451db69c21866a5e322841a3bf72174"
     },
     {
+      "path": "qa/export-compression-0.31.json",
+      "bytes": 3325,
+      "sha256": "09c7ab0af2e43c097f1792aafda127286a8cf9a41fd183ee07388fb30f1fa570"
+    },
+    {
       "path": "qa/fingerprint-performance-0.8.json",
       "bytes": 312,
       "sha256": "5af12ae395044bb2b0581b3744cc577b0c6b2d1f4132905f315597e7ed3c7b7f"
@@ -1088,6 +1103,11 @@
       "path": "qa/local-validation-0.30.json",
       "bytes": 1439,
       "sha256": "c27d67cc73e101742f74f3a16e1cb85aaa7fbc879e99f99d45cd85a3731a5cf2"
+    },
+    {
+      "path": "qa/local-validation-0.31.json",
+      "bytes": 1137,
+      "sha256": "090864c2b6d4f545be7b45b397cae79f4b06eb0b803dbb936d89bae59a2ce8ef"
     },
     {
       "path": "qa/local-validation-0.8.json",
@@ -1376,8 +1396,8 @@
     },
     {
       "path": "scripts/verify-usability.cjs",
-      "bytes": 13551,
-      "sha256": "482ed3968573c84df2c51de76c8df8818a88d023b73cf89bad18b7bfae53a552"
+      "bytes": 13781,
+      "sha256": "8e3027d728a95ee66d011c1bd31202823697bb423a6186e87a3f7bdba967a6ca"
     },
     {
       "path": "scripts/verify-views.cjs",

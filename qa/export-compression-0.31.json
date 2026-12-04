@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "version": "0.31.0",
+  "scope": "Local Windows preview, same-payload compression and scoped private-project checks; not a cross-platform production release",
+  "binarySourceCommit": "ec192f3c0695792b8f813fa5014f94c2da694803",
+  "format": "Existing gzip and MAKEAPP-BUNDLE-1 retained",
+  "defaultProfile": "balanced",
+  "profiles": [
+    {
+      "profile": "balanced",
+      "gzipLevel": 6,
+      "archiveBytes": 330184549,
+      "compressionPassMs": 15982,
+      "savedArchiveBytes": 26732832,
+      "savedArchivePercent": 7.489921596169059
+    },
+    {
+      "profile": "compact",
+      "gzipLevel": 9,
+      "archiveBytes": 328940454,
+      "compressionPassMs": 32327,
+      "savedArchiveBytes": 27976927,
+      "savedArchivePercent": 7.838488257875007
+    }
+  ],
+  "controlledBaseline": {
+    "version": "0.30.0",
+    "archiveBytes": 356917381,
+    "measurementNode": "20.15.0",
+    "project": "One private TypeScript application snapshot; no source or application binaries published"
+  },
+  "identicalUncompressedStream": true,
+  "freshDefaultExport": {
+    "archiveMatchesControlledBalancedRecompression": true,
+    "sameFiles": true,
+    "sameUncompressedBytes": true,
+    "sameAppIdentity": true,
+    "oldExeBytes": 471482542,
+    "newExeBytes": 444750961,
+    "savedExeBytes": 26731581,
+    "savedExePercent": 5.669686280770073
+  },
+  "nativeCreator": {
+    "selectedThroughUI": true,
+    "profile": "compact",
+    "rebuildIdentityRetained": true,
+    "recipientDataRetained": true,
+    "packagedFilesMatched": 419
+  },
+  "renderer": {
+    "designs": 21,
+    "profilesPerDesign": 3,
+    "errors": [],
+    "minimumMenuContrast": 11.916496660712188,
+    "classicDarkSchemeChecked": true
+  },
+  "harness": {
+    "realCli": true,
+    "profile": "compact",
+    "applied": true,
+    "sourceFixtureUnavailable": true,
+    "relocatedAppOpened": true,
+    "olderBuilderWarningTested": true
+  },
+  "realProjects": [
+    {
+      "type": "TypeScript runtime app",
+      "profile": "balanced",
+      "bytes": 444750961,
+      "sourceFingerprintMatched": true,
+      "page": true,
+      "recipientSettings": true,
+      "localStorage": true,
+      "observedOpenMs": 15000,
+      "scope": "Page, settings, local storage and continued opening; provider/scientific workflows not exercised"
+    },
+    {
+      "type": "Godot source game",
+      "profile": "balanced",
+      "bytes": 125161540,
+      "sourceFingerprintMatched": true,
+      "runnerKind": "native",
+      "headlessStartupAndShutdown": true,
+      "scope": "Matching editor source export and native startup; not a gameplay playtest"
+    }
+  ],
+  "oldToNewSavedData": {
+    "sameIdentity": true,
+    "sameReceivingProfile": true,
+    "runs": [
+      {
+        "version": "0.30.0",
+        "passed": true,
+        "storedDataRetained": true,
+        "settingsMenu": true,
+        "observedOpenMilliseconds": 15000
+      },
+      {
+        "version": "0.31.0",
+        "passed": true,
+        "storedDataRetained": true,
+        "settingsMenu": true,
+        "observedOpenMilliseconds": 15000
+      }
+    ]
+  },
+  "tests": {
+    "unitPassed": 211,
+    "posixSkipped": 1,
+    "integrationPassed": 22
+  },
+  "currentMacLinuxBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "privateProjectsPublished": false,
+  "gumroadPublished": false
+}
