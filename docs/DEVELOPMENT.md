@@ -19,7 +19,7 @@ npm ci --prefix integrations/codex
 
 ### Build dependency security
 
-The 0.24 build locks `cross-spawn` to 7.1.2, the builder's modern `minimatch` consumers to 11.0.10, and `tar` to 8.1.2. These resolve the advisories caught by the release audit. The full audit remains enabled, including development dependencies.
+The 0.24 build locks `cross-spawn` to 7.1.2 in both the converter and plugin lockfiles, the builder's modern `minimatch` consumers to 11.0.10, and `tar` to 8.1.2. These resolve the advisories caught by the release audit. Both full audits remain enabled, including development dependencies.
 
 The pinned builder still expects tar 7. Its file-based archive operations also work with tar 8, but node-gyp 12.4.0's streamed header installer requires an adaptation. `scripts/prepare-build-tools.cjs` verifies exact versions and the complete normalized installer SHA-256 before changing that one call to tar 8's async-input API. It preserves the checksum transform, header filter, warning handler and rollback behavior. An unknown installer fails setup for review; rerunning preparation is safe. Remove this adaptation when a reviewed upstream node-gyp update provides native tar 8 support.
 
