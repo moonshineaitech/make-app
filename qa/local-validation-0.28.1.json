@@ -1,0 +1,57 @@
+{
+  "version": "0.28.1",
+  "product": "Unsloppable.io",
+  "sourceCommit": "595a93dc0a16d4907984852f2d526ae189eea353",
+  "bytes": 139627461,
+  "sha256": "30cb139abb395efadf9e2355116ab3b278a9897d9a2c4234e34b0889b64fc3ad",
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 405,
+  "nativeCreator": true,
+  "sourceReviewPersisted": true,
+  "rebuildLatest": true,
+  "rebuildIdentityRetained": true,
+  "recipientDataRetained": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "preflightReview": true,
+  "compactExportFits": true,
+  "inheritedRuntimeRegression": {
+    "version": "0.28.0",
+    "passed": 181,
+    "skipped": 1,
+    "failed": 0,
+    "runtimeCodeUnchanged": true
+  },
+  "integrationTests": {
+    "passed": 19,
+    "skipped": 1,
+    "failed": 0
+  },
+  "themeLayouts": 42,
+  "githubActionsDispatched": false,
+  "privateProjectsIncluded": false,
+  "publishedToGumroad": false,
+  "inheritedSourceNoticeLayouts": {
+    "version": "0.28.0",
+    "passed": 42
+  },
+  "macLinux0281Qualified": false,
+  "identity": {
+    "master": "RGBA PNG",
+    "masterSize": 1254,
+    "windowsICOResolutions": 7,
+    "macICNSResolutions": 7,
+    "linuxPNGResolutions": 9,
+    "webIcons": [
+      180,
+      192,
+      512
+    ],
+    "exactPackagedAssetsVerified": true
+  }
+}

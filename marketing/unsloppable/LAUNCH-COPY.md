@@ -49,4 +49,3 @@ The optional Creator Kit puts the Windows preview, editable starters, source and
 Show the real app: choose Examples → Glass Notes, review the detected setup, click Create app, then open the finished app. Show its file in Explorer and open it from a second folder. End on the free repository link and the optional kit's real checkout URL.
 
 Keep creation waiting time visible or label any time cuts. Do not show private project lists or credentials. Do not describe the UI preview as an actual build recording.
-
