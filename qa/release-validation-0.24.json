@@ -1,0 +1,188 @@
+{
+  "version": "0.24.0",
+  "sourceCommit": "488d4389ac772e0f39efb08feba86ff5bc236eae",
+  "draft": true,
+  "published": false,
+  "prerelease": true,
+  "release": "https://github.com/moonshineaitech/make-app/releases/tag/untagged-4acf8295aed7580b3456",
+  "releaseId": 468691334,
+  "all26AssetsVerified": true,
+  "nativeRun": {
+    "id": 47265635998,
+    "url": "https://github.com/moonshineaitech/make-app/actions/runs/47265635998",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "sourceRun": {
+    "id": 47265638291,
+    "url": "https://github.com/moonshineaitech/make-app/actions/runs/47265638291",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "releaseRun": {
+    "id": 47266873771,
+    "url": "https://github.com/moonshineaitech/make-app/actions/runs/47266873771",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "privateGeneratedAppsRemainLocal": true,
+  "unsignedPreview": true,
+  "downloads": [
+    {
+      "name": "BUILD-VERIFICATION.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/BUILD-VERIFICATION.json",
+      "bytes": 1514,
+      "digest": "sha256:79e276725431b8bcb766a14264044fa7547961510a886cdf096a823273b23d89"
+    },
+    {
+      "name": "Make-App-Codex-Plugin-Linux-arm64.tar.gz",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Codex-Plugin-Linux-arm64.tar.gz",
+      "bytes": 202848891,
+      "digest": "sha256:66618f1f79e2bde019ce23c41dd3cf717c7cb22b60c5e47fb565d3a013f97549"
+    },
+    {
+      "name": "Make-App-Codex-Plugin-Linux-x64.tar.gz",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Codex-Plugin-Linux-x64.tar.gz",
+      "bytes": 201927246,
+      "digest": "sha256:c28c7be9413fcc18b81823ce7fda972a821208114aa349ad65ccd91e3c90db9b"
+    },
+    {
+      "name": "Make-App-Codex-Plugin-macOS-arm64.tar.gz",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Codex-Plugin-macOS-arm64.tar.gz",
+      "bytes": 191774682,
+      "digest": "sha256:793c9d1e47ab8984da8fc8839770786642a9e535e6f600b0f916faf9cd27859a"
+    },
+    {
+      "name": "Make-App-Codex-Plugin-macOS-x64.tar.gz",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Codex-Plugin-macOS-x64.tar.gz",
+      "bytes": 196303135,
+      "digest": "sha256:819919bfa717eed6121766d19b2dd1bba1cfe750fab5ae72feba3663407c5820"
+    },
+    {
+      "name": "Make-App-Codex-Plugin-Windows-x64.zip",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Codex-Plugin-Windows-x64.zip",
+      "bytes": 178662427,
+      "digest": "sha256:538e2706e96e10a06085a724e8d3c881321c3227ee848e33f81f30de978c15de"
+    },
+    {
+      "name": "Make-App-Linux-arm64.AppImage",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Linux-arm64.AppImage",
+      "bytes": 154177571,
+      "digest": "sha256:fc972a75113b17825f8cdd5f6c26c8c15e1b787e8bd3628a9b42fdeaf236d22c"
+    },
+    {
+      "name": "Make-App-Linux-x64.AppImage",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Linux-x64.AppImage",
+      "bytes": 152946366,
+      "digest": "sha256:2cc63657a85afbe7da65ed0a7070952e336d4bed32a7e821ba95745d0cadb1e5"
+    },
+    {
+      "name": "Make-App-macOS-arm64.zip",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-macOS-arm64.zip",
+      "bytes": 143859617,
+      "digest": "sha256:e3465a16cdc67a501b3126a1b9c4473b940e3001d0b34a52a97789a910b2279f"
+    },
+    {
+      "name": "Make-App-macOS-x64.zip",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-macOS-x64.zip",
+      "bytes": 148053728,
+      "digest": "sha256:6199fef1dd3c5eac5646781b1dc9adb52850651166985a378dd064ea8aed1375"
+    },
+    {
+      "name": "Make-App-Windows-x64.exe",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/Make-App-Windows-x64.exe",
+      "bytes": 137705997,
+      "digest": "sha256:ebc7f4fd5799c9c78b740d7ee7289195f3eaaecd08d0c21c4fd663de8776d488"
+    },
+    {
+      "name": "release-manifest-darwin-arm64.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/release-manifest-darwin-arm64.json",
+      "bytes": 2043,
+      "digest": "sha256:1923682bf12e9dff51ade1371aabf5e41f32d4ac5a888b7c1e12939def073393"
+    },
+    {
+      "name": "release-manifest-darwin-x64.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/release-manifest-darwin-x64.json",
+      "bytes": 2032,
+      "digest": "sha256:9069d8c7de8fb1476825eb7ba1cfe8c61e4b193b92e8e6976e49483ac7aa3385"
+    },
+    {
+      "name": "release-manifest-linux-arm64.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/release-manifest-linux-arm64.json",
+      "bytes": 2044,
+      "digest": "sha256:195c79a1ab4488830ab6edc22568a22608b8b3dac9d7d57c8e1a8bb0021efbe2"
+    },
+    {
+      "name": "release-manifest-linux-x64.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/release-manifest-linux-x64.json",
+      "bytes": 2032,
+      "digest": "sha256:15f86fb7ff18199aa115b1293fab6381fc5ca25049f11d519d2c00ead5767c69"
+    },
+    {
+      "name": "release-manifest-win32-x64.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/release-manifest-win32-x64.json",
+      "bytes": 2029,
+      "digest": "sha256:91218725543a2a12464b57a8e88394c061f1c36f48a74a6d206ca31330a65989"
+    },
+    {
+      "name": "sbom-darwin-arm64.cdx.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/sbom-darwin-arm64.cdx.json",
+      "bytes": 26649,
+      "digest": "sha256:daf3d4978bdec44a9cf77dd2547df5b127c4668eadd252766b9d432999ce42a4"
+    },
+    {
+      "name": "sbom-darwin-x64.cdx.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/sbom-darwin-x64.cdx.json",
+      "bytes": 26649,
+      "digest": "sha256:f8b59c1813ca175dadb014005ec54d8d43716eb6b09f68224d76521e19435b03"
+    },
+    {
+      "name": "sbom-linux-arm64.cdx.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/sbom-linux-arm64.cdx.json",
+      "bytes": 26649,
+      "digest": "sha256:99826aebe9ce8960b4f609bd966e12c8665ae97d7d64bc58798776f89a67c09e"
+    },
+    {
+      "name": "sbom-linux-x64.cdx.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/sbom-linux-x64.cdx.json",
+      "bytes": 26649,
+      "digest": "sha256:fd45ebaad0446022b9cfd10b3d4c90fc2724b97af66fa24ad338d6d859a288b8"
+    },
+    {
+      "name": "sbom-win32-x64.cdx.json",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/sbom-win32-x64.cdx.json",
+      "bytes": 26649,
+      "digest": "sha256:9e159a6dc6a382a3637665516e44facb54f35dac18e53dcd877cfa23aeb4ace0"
+    },
+    {
+      "name": "SHA256SUMS-darwin-arm64.txt",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/SHA256SUMS-darwin-arm64.txt",
+      "bytes": 291,
+      "digest": "sha256:05ae735720bbc61bb23047494e43e34494ddb037e829f0bd36f7d3368739635f"
+    },
+    {
+      "name": "SHA256SUMS-darwin-x64.txt",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/SHA256SUMS-darwin-x64.txt",
+      "bytes": 285,
+      "digest": "sha256:cb38c125eb7c0298d3702eb34d3d78cbddbee76be0bb76013d11cffb6c016bd3"
+    },
+    {
+      "name": "SHA256SUMS-linux-arm64.txt",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/SHA256SUMS-linux-arm64.txt",
+      "bytes": 295,
+      "digest": "sha256:2bc17027c1fba2c93347e9fe59dc26f912cd7e48ca3de7035d010ad3a33bc750"
+    },
+    {
+      "name": "SHA256SUMS-linux-x64.txt",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/SHA256SUMS-linux-x64.txt",
+      "bytes": 289,
+      "digest": "sha256:fbb3048eca2d441d61a7a7416beae3c46e2852f40af118bd2da5251c4a1e3330"
+    },
+    {
+      "name": "SHA256SUMS-win32-x64.txt",
+      "url": "https://github.com/moonshineaitech/make-app/releases/download/untagged-4acf8295aed7580b3456/SHA256SUMS-win32-x64.txt",
+      "bytes": 285,
+      "digest": "sha256:3b9a378a65c38a89709b0df1b08d986183f28d903d7973f1d24e6944decaf0ba"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# Make App 0.24 — local candidate: easier first use and recovery
+# Make App 0.24 — verified draft: easier first use and recovery
 
-Public downloads remain the independently qualified 0.23 preview until a new release passes its own native gates. This source/local candidate adds:
+Public downloads remain the independently qualified 0.23 preview. Version 0.24 passed its own source/interface and five-target native gates and remains a verified draft. It adds:
 
 - **Examples:** choose Glass Notes, CSV Summary or Orbital Garden inside the app. An editable project is created in Documents, selected automatically and reused without overwriting edits.
 - **Useful failure recovery:** specific explanations for missing Godot tools, dependency conflicts, network/access/disk problems, unsupported exports and oversized files, with relevant corrective actions.
@@ -9,7 +9,7 @@ Public downloads remain the independently qualified 0.23 preview until a new rel
 - **Earlier compatibility guidance:** unsupported Mac Godot source is refused before export starts. Completed native builds keep their supported path.
 - **Build dependency security:** patched archive, matching and process-spawn dependencies; guarded compatibility preparation preserves native header download checksums. The full dependency audit remains a release gate.
 
-The approved twenty Aero designs and Classic remain intact. The new chooser passed 42 layouts; final native and real-project results retain their exact Windows/binary scope. See the [implementation ledger](IMPROVEMENT_PROGRESS.md) and [validation record](VALIDATION.md). Signing, other-target qualification, independent users/security review and manual accessibility remain open.
+The approved twenty Aero designs and Classic remain intact. The new chooser passed 42 local layouts. After the security update, source/interface verification and native qualification passed on Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. The earlier local real-project results retain their exact Windows/binary scope. See the [implementation ledger](IMPROVEMENT_PROGRESS.md) and [validation record](VALIDATION.md). Signing/notarization, independent users/security review, broader device/project coverage and manual accessibility remain open. All 26 draft assets were verified; public downloads remain 0.23.
 
 ---
 

@@ -15,7 +15,7 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 | Change a theme, motion or local website | [Interface and website](INTERFACE.md) |
 | Understand packaging and launch internals | [How it works](HOW_IT_WORKS.md) |
 | Build from source or find the relevant module | [Development and repository map](DEVELOPMENT.md) |
-| Verify the current binaries and remaining gates | [Validation evidence](VALIDATION.md), [release hashes](../qa/release-validation-0.23.json), [quality gates](QUALITY_GATES.md) |
+| Verify the current binaries and remaining gates | [Validation evidence](VALIDATION.md), [public release hashes](../qa/release-validation-0.23.json), [0.24 draft hashes](../qa/release-validation-0.24.json), [quality gates](QUALITY_GATES.md) |
 | Read changes by version | [Release notes](RELEASE_NOTES.md) |
 | Track dependability improvements and remaining acceptance gaps | [Implementation and evidence ledger](IMPROVEMENT_PROGRESS.md) |
 | Produce an independently qualified binary release | [Releasing](RELEASING.md) |

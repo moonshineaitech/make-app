@@ -1,5 +1,11 @@
 # Validation and open gates
 
+## 0.24 native release qualification
+
+The combined converter/plugin security update passed [all five native targets](https://github.com/moonshineaitech/make-app/actions/runs/47265635998) and [source/interface verification](https://github.com/moonshineaitech/make-app/actions/runs/47265638291) at `488d4389ac772e0f39efb08feba86ff5bc236eae`. Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64 each built the converter and passed the create/download/open, fresh receiving-profile, bundled-runtime, source-removal/relocation, CLI and simultaneous-app checks. Both full dependency audits passed. The source run includes the shared design, Aero, views, originals, motion and usability checks.
+
+The [verified release workflow](https://github.com/moonshineaitech/make-app/actions/runs/47266873771) passed and created a draft with all 26 expected assets. [Exact source, release state and asset hashes](../qa/release-validation-0.24.json) are recorded separately from the local candidate. Public downloads remain 0.23 until publication. Builds remain unsigned and Mac builds are not notarized. These fixture checks do not establish universal language/framework compatibility, complete private-app workflows, gameplay or independent clean-device acceptance. The local real-project qualification below remains tied to its own exact Windows binary.
+
 ## 0.24 local Windows candidate
 
 The local Windows candidate includes editable starter selection, classified creation failures and redacted support reports. It passed actual native create, private download/reuse, opening, recent apps, startup/cancellation and the corrective Godot-settings flow. Existing starter edits were preserved. Source tests passed 150 regressions with one platform-specific skip; all 20 integration tests passed. Twenty shared-theme checks and 42 example-chooser layouts across the twenty Aero designs plus Classic passed without automated accessibility violations.

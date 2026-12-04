@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12830,
-      "sha256": "320cfff9e59ccde1bf256280d7d2e3f785d391065413bc3e2e54c6d0664f64f2"
+      "bytes": 12983,
+      "sha256": "088e77b35fbc447b888f05475173f22776a9d8d042d50792ca2c2d80ff6f5f9c"
     },
     {
       "path": "SECURITY.md",
@@ -126,8 +126,8 @@
     },
     {
       "path": "docs/GETTING_STARTED.md",
-      "bytes": 12640,
-      "sha256": "802ba67d4c8b44d63c444124c6c03fbf66b2ff23c110d5daaf8e668b339b8bea"
+      "bytes": 12723,
+      "sha256": "75210c89dc738ad213762c675c79061f97417e0e263c394d2332f6ffbe200034"
     },
     {
       "path": "docs/HARNESSES.md",
@@ -141,8 +141,8 @@
     },
     {
       "path": "docs/IMPROVEMENT_PROGRESS.md",
-      "bytes": 4212,
-      "sha256": "181ed20ac3a11f6955fb6e7d3158fe28c00022fed99862511c17e40f3d8205ec"
+      "bytes": 4401,
+      "sha256": "84e0f8229609ed0879fe4754393a3e2cb178a75a667674b09fc66c3ba5d5babd"
     },
     {
       "path": "docs/INTERFACE.md",
@@ -161,13 +161,13 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 2513,
-      "sha256": "24c879666bd568b68f976a947748dc1f9e7326b964865770ffb7d67445a319ed"
+      "bytes": 2577,
+      "sha256": "7920b1c00ec9444fd087c7ef73e4569485bb0ba0c10352b846fe1779bfa10f26"
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 31109,
-      "sha256": "057554210bd13b9105d898b5be4cdef26ef1ba685fc9e964283a63286720ecd4"
+      "bytes": 31391,
+      "sha256": "fc70b2d3cff4caade3565808c9dd4b50ecb4f60d43aa35fdd1224697edcf2da0"
     },
     {
       "path": "docs/RELEASING.md",
@@ -181,8 +181,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 18536,
-      "sha256": "6501ddb253f7c3e9eddc7848de4906630377ac45d4ef25e52a3054faff830ce1"
+      "bytes": 19891,
+      "sha256": "f9025e24109b8113752294589ed714b19830dd272801b18c770a4280ced9faff"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -878,6 +878,11 @@
       "path": "qa/release-validation-0.23.json",
       "bytes": 9736,
       "sha256": "7b6a9bf0ff631bdc06185a2b8ffcb720118ba484d45a57aaf0fb7ce012348ace"
+    },
+    {
+      "path": "qa/release-validation-0.24.json",
+      "bytes": 9026,
+      "sha256": "d6db5d49d00db1cd081ea063e9c0f80f2239cc3089e20954d45f60f119f35237"
     },
     {
       "path": "qa/views-smoke.json",

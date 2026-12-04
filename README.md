@@ -21,7 +21,7 @@ Already made a small app or game with Codex or another coding tool? Make App pac
 
 **Current release: [0.23.0](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0), public preview.** Builds are unsigned; Mac builds are not Apple notarized. Native acceptance passed for all five targets below. [Evidence and remaining gates](docs/VALIDATION.md).
 
-**Source development: 0.24.** The current source adds an in-app Examples chooser, corrective build-error guidance, redacted support reports and small-file packing improvements. These changes are under local Windows qualification and are not included in the 0.23 downloads below. [Changes and open gates](docs/IMPROVEMENT_PROGRESS.md).
+**Source development: 0.24.** The current source adds an in-app Examples chooser, corrective build-error guidance, redacted support reports, small-file packing improvements and patched build dependencies. Its source/interface checks and all five native targets passed; the verified release remains a draft. These changes are not included in the public 0.23 downloads below. [Draft qualification](qa/release-validation-0.24.json) · [Changes and open gates](docs/IMPROVEMENT_PROGRESS.md).
 
 | Your computer | Download the app | Optional Codex / CLI / MCP bundle |
 | --- | --- | --- |

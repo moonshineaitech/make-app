@@ -1,6 +1,6 @@
 # Dependability work
 
-This is an implementation and evidence ledger, not a claim of a perfect product. The objective is a dependable local project-to-app tool. Published 0.23 downloads retain their own qualification; 0.24 is a local Windows candidate until its separate release gates pass.
+This is an implementation and evidence ledger, not a claim of a perfect product. The objective is a dependable local project-to-app tool. Published 0.23 downloads retain their own qualification. The 0.24 source/interface checks and all five native targets passed at commit `488d4389ac772e0f39efb08feba86ff5bc236eae`; [all 26 draft assets were verified](../qa/release-validation-0.24.json). The release remains a draft.
 
 ## 0.24 changes
 
@@ -12,7 +12,7 @@ This is an implementation and evidence ledger, not a claim of a perfect product.
 | Packing | Bounded reads replace per-file streams for files up to 256 KiB; larger assets remain streamed. File-change checks and archive format are preserved. | Six alternating fixture runs produced byte-identical archives. A 4,000-small-module fixture on one Windows host had median 2,885 ms before and 2,558 ms after; about 11% less time. A real-project test ran concurrently. This is not a whole-app speed claim. |
 | Compatibility | macOS Godot source is rejected during support inspection, before an expensive source export. Completed builds retain their supported path. | Host-specific unit coverage. Native Mac source packaging is still unqualified. |
 | Continued opening | Optional native test observation can watch a web app remain usable before stopping that test's own instance. | Bounded real-project acceptance; full workflows, gameplay and authenticated services remain separate. |
-| Build dependency security | Patched process spawning in both converter/plugin lockfiles, matching and archive dependencies; source setup prepares a guarded tar 8 adaptation before native compilation. | Both full lockfile audits: zero known advisories. Three added regression tests cover real builder extraction and streamed header/checksum handling. Native release requalification is required. |
+| Build dependency security | Patched process spawning in both converter/plugin lockfiles, matching and archive dependencies; source setup prepares a guarded tar 8 adaptation before native compilation. | Both full lockfile audits: zero known advisories. Three added regression tests cover real builder extraction and streamed header/checksum handling. All five native targets and the source/interface run passed for the combined fix. |
 
 The 0.24 source with the security update passed 153 regression tests with one platform-specific skip and all 20 integration tests. The preceding candidate separately passed native creator acceptance. Shared controls passed twenty themes; the new chooser passed 42 layouts across twenty Aero designs plus Classic, with no automated accessibility violations. Final binary hashes and qualification belong in the versioned validation record, not inferred from source tests.
 
