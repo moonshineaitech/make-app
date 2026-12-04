@@ -4,6 +4,8 @@ This is an implementation and evidence ledger, not a claim of a perfect product.
 
 ## 0.24 changes
 
+The later [0.25 local Windows candidate](../qa/local-validation-0.25.json) adds a shared read-only project review and early output/temp-space guards. Export presents measured file bytes, example setting names without values, free space and Godot guidance. CLI/MCP expose the same report. Source scans are explicitly bounded; measurements are not export-size predictions. An existing TypeScript/server project and Godot source were reviewed without changed source-file fingerprints; the real Godot source also exported and passed headless startup/shutdown with unchanged source. Packaged native review/creation and compact-dialog checks passed. The broader gates below remain open.
+
 | Area | Change | Evidence / remaining work |
 | --- | --- | --- |
 | First use | Examples opens three included starters; choosing one creates an editable project in Documents / Make App Starter Projects and selects it. Reopening preserves edits and reuses its folder. | Native creator acceptance passed on the first 0.24 build; final candidate qualification is recorded separately. |

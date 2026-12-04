@@ -13,7 +13,7 @@ const localRead = { readOnlyHint: true, destructiveHint: false, idempotentHint: 
 const localWrite = { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false };
 server.registerTool('inspect_project', {
   title: 'Inspect a local project',
-  description: 'Detect launch requirements without running project code, installing packages or returning environment values. Use the current workspace root.',
+  description: 'Detect launch requirements without running project code or installing packages. Returns a read-only preflight review with bounded project-file measurements, named example settings and available temporary space; measurements are not export size. Review notices before creating. Example setting values are not returned. Use the current workspace root.',
   inputSchema: z.object({ path: z.string().min(1), target: z.string().optional() }), annotations: localRead
 }, guarded(service.inspect));
 server.registerTool('make_executable', {

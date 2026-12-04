@@ -4,6 +4,8 @@ Make App is a local app builder. The same engine is available as a Codex plugin 
 
 ## Start here
 
+In the 0.25 source/local candidate, inspection includes a `preflight` report: measured source-file bytes (explicitly partial when bounded), setting names from example files, tool guidance and temporary free space. It does not execute project code or return example values. Inspect first and explain notices before creating; measurements are not the finished export size. The converter checks known minimum output/temp storage before expensive preparation. Published older bundles retain their recorded capabilities.
+
 Download the complete **Codex Plugin** archive for your computer from [Releases](https://github.com/moonshineaitech/make-app/releases) and extract it to a folder you will keep. Despite the archive's compatibility name, version 0.8.1 and later also include connections for other coding tools. Node and the converter are bundled. Draft release downloads are visible only to repository collaborators until published.
 
 **Codex:** run **Install Codex Plugin**, open a new chat and ask:

@@ -1,7 +1,7 @@
 # Make App 0.25 — local build-review candidate
 
 - **Before creating:** project-file measurements, default-save and temporary free space, settings named in example files and Godot editor guidance appear in Export. Short/large scans explicitly report a lower bound, not a predicted export size.
-- **Read-only inspection:** the desktop review, CLI and MCP expose the same review metadata without running project code or requesting network access. Setting values are not returned.
+- **Read-only inspection:** the desktop review, CLI and MCP expose the same preflight metadata without running project code or requesting network access. The preflight report returns setting names, not their example values.
 - **Earlier failures:** known output-runtime shortfalls are rejected before preparation. Projects needing a source copy check the measured minimum temporary space before downloading tools or copying source. A missing Godot editor is rejected before copying a game project.
 - **Consistent exclusions:** measurement shares the export's history/cache/secret-file and ignored-output filters. Linked folders are skipped during measurement and labeled incomplete; packaging retains its existing supported link handling.
 

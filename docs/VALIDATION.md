@@ -1,5 +1,13 @@
 # Validation and open gates
 
+## 0.25 local build-review candidate
+
+The Windows x64 candidate passed packaged creator, compact Export review, create/download/open, Recent apps, startup-check and window-control acceptance. Its 398 packaged runtime/template/asset files matched source commit `e853c0cc9da9e9fb10dad58b8adbc3aa961c05f5`. Local regressions passed 163 tests with one platform-specific skip; all 20 integration tests passed, including real MCP inspection returning preflight metadata without executing the project.
+
+The read-only review was exercised on an existing TypeScript/server project and a Godot source project; checked source-file fingerprints were unchanged. The TypeScript scan reached its bounded budget and truthfully reported a lower bound. The Godot source was additionally exported by the packaged converter and passed isolated headless startup/shutdown using the native runner, with the original full source fingerprint unchanged. This does not establish gameplay or authenticated service behavior. The generated game remains a private owner download, separate from the converter delivery.
+
+Tests verify secret/example values are omitted from the preflight report, links are skipped during measurement, oversized ignore reads are bounded, and known destination/temp shortfalls stop before expensive preparation or output writes. The figures do not predict export size or guarantee sufficient space for later downloads/build output. Unknown filesystem capacity remains unknown. [Exact binary hash and scoped evidence](../qa/local-validation-0.25.json) are recorded separately from previous releases. No Actions were dispatched; Mac/Linux native qualification and signing/notarization remain open.
+
 ## 0.24.1 local window-fit patch
 
 The local Windows x64 EXE passed native creator creation, opening from the creator and Recent apps, startup checks, and minimize/maximize/restore acceptance. Its 396 packaged runtime/template/asset files matched source commit `59a0327ebb4bfbc8d587d7bbbac018cb4cdbd0e9`. The final native source/preload layout check covered all twenty designs plus Classic at actual 1240×900, 1000×720, 940×560 and 540×440 viewports (84 layouts), with no horizontal overflow or toolbar overlap. Short windows used the readable responsive layout and retained window controls. Geometry tests cover usable desktop bounds, small screens and offset displays. The local regression suite passed 155 tests with one platform-specific skip.

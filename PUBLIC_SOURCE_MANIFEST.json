@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13286,
-      "sha256": "26c6115352e986175e20ce68bda3de45924ce477f61f57ca0faae6f4ee1c5cf2"
+      "bytes": 13339,
+      "sha256": "ae43af1286b2f5326ad28d109b03400c8c0c2793100230579666aeb539c008d5"
     },
     {
       "path": "SECURITY.md",
@@ -131,8 +131,8 @@
     },
     {
       "path": "docs/HARNESSES.md",
-      "bytes": 8084,
-      "sha256": "c077bfb71b4231a1905a24c681a28b3493505ec517a1f7ecd839c40cc9944c6d"
+      "bytes": 8601,
+      "sha256": "c3c5e8788d3593a2d42762d77bcc2c786176332ad37bb0b52ed6672e197d0906"
     },
     {
       "path": "docs/HOW_IT_WORKS.md",
@@ -141,8 +141,8 @@
     },
     {
       "path": "docs/IMPROVEMENT_PROGRESS.md",
-      "bytes": 4401,
-      "sha256": "84e0f8229609ed0879fe4754393a3e2cb178a75a667674b09fc66c3ba5d5babd"
+      "bytes": 5083,
+      "sha256": "141698e0a26aed0524b82bff02a209a4c3c7295b8dd05378c79e3483bc12c8dc"
     },
     {
       "path": "docs/INTERFACE.md",
@@ -166,8 +166,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 33772,
-      "sha256": "bc13cd6daf4f6ed23d607583525ded8e20d76eaea48b10718435ca3c7edf0218"
+      "bytes": 33812,
+      "sha256": "1f52b04774836c7ce24246bc8bf52b6b5c93c01e5cbc6cdd71cd60c79ff547d9"
     },
     {
       "path": "docs/RELEASING.md",
@@ -181,8 +181,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 20934,
-      "sha256": "fd5fb9b5279d9e0ef11c4691ae01c9794efae69980091d81763e29cfa50c9602"
+      "bytes": 22628,
+      "sha256": "0d5cbc6e3c801d68d9999946e25d85f8c92f296adf335d59170f245787399633"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -506,8 +506,8 @@
     },
     {
       "path": "integrations/codex/server/index.cjs",
-      "bytes": 3710,
-      "sha256": "c4b58007c6f40e44b52c3da52fbe3ebfef925e0f0c0b1b784ca52297152a3a75"
+      "bytes": 3918,
+      "sha256": "8a7006b7553263c5d42094422d76b5882ec8f3d91baaeb343cdbb4e51fcd7648"
     },
     {
       "path": "integrations/codex/server/service.cjs",
@@ -858,6 +858,11 @@
       "path": "qa/local-validation-0.24.json",
       "bytes": 3148,
       "sha256": "ecae8ad8a61dec5f74dee5f9ed3e256d8516c34b8c9615644701e8badf6a4936"
+    },
+    {
+      "path": "qa/local-validation-0.25.json",
+      "bytes": 1755,
+      "sha256": "795194d45fa8c5b17cc47708962c45110a79f0d573ac7691fcc384ad1915307a"
     },
     {
       "path": "qa/local-validation-0.8.json",

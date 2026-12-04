@@ -1,0 +1,65 @@
+{
+  "version": "0.25.0",
+  "sourceCommit": "e853c0cc9da9e9fb10dad58b8adbc3aa961c05f5",
+  "bytes": 154811563,
+  "sha256": "ae15d717d5da2329b184e8cce04a3b8c305479e46c6fa42ecefc4a38615d8519",
+  "unsignedPreview": true,
+  "platform": "Windows x64",
+  "packagedSourceAndAssetsVerified": 398,
+  "nativeCreator": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "preflightReview": true,
+  "compactExportFits": true,
+  "githubActionsDispatched": false,
+  "unitTests": {
+    "total": 164,
+    "passed": 163,
+    "failed": 0,
+    "skipped": 1
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "nativePreflight": {
+    "rendered": true,
+    "compactExportFits": true,
+    "createdThroughUI": true,
+    "openFromRecentApps": true,
+    "startupCheckPassed": true
+  },
+  "actualProjectReviews": [
+    {
+      "type": "TypeScript web/server",
+      "sourceFilesUnchanged": true,
+      "elapsedMs": 1218,
+      "complete": false,
+      "measuredBytes": 204777537,
+      "executionStarted": false,
+      "networkRequested": false
+    },
+    {
+      "type": "Godot source",
+      "sourceFilesUnchanged": true,
+      "elapsedMs": 156,
+      "complete": true,
+      "measuredBytes": 136049746,
+      "executionStarted": false,
+      "networkRequested": false
+    }
+  ],
+  "actualGodot": {
+    "sourceUnchanged": true,
+    "standalone": true,
+    "runnerKind": "native",
+    "headlessStartupPassed": true,
+    "temporaryReceivingProfileRemoved": true,
+    "gameplayNotVerified": true
+  },
+  "scope": "Local Windows x64 candidate. Real-project review is read-only; the Godot export was also built and checked headlessly. No Mac/Linux native or signing/notarization claim."
+}
