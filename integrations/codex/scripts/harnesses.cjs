@@ -114,12 +114,12 @@ async function update(id, { project = process.cwd(), pluginRoot = path.resolve(_
   }
   if (operation === 'disconnect' && current === undefined && !state) return { harness: id, config: file, connected: false, changed: false };
   if (operation === 'disconnect' && (!state || state.file !== relative || !isDeepStrictEqual(current, state.entry))) {
-    throw new Error('The Make App connection was changed or is not managed by this installer; it was left unchanged.');
+    throw new Error('The Unsloppable.io connection was changed or is not managed by this installer; it was left unchanged.');
   }
   let next, block;
   if (spec.toml) {
     if (operation === 'connect') {
-      block = '# Make App connection\n' + text + '# End Make App connection\n';
+      block = '# Unsloppable.io connection\n' + text + '# End Unsloppable.io connection\n';
       next = (original || '') + ((original && !original.endsWith('\n')) ? '\n' : '') + '\n' + block;
       // A trailing TOML table header would change the scope; validate the resulting document.
       if (!isDeepStrictEqual(getEntry(parse(next, spec), spec), entry)) throw new Error('Cannot append this MCP configuration safely.');
@@ -151,6 +151,6 @@ async function update(id, { project = process.cwd(), pluginRoot = path.resolve(_
     await replace(root, stateRelative, stateText, null);
   }
   return { harness: id, project: root, config: file, connected: operation === 'connect', changed: true,
-    message: operation === 'connect' ? 'Open a new session in this trusted project and ask: Make an app for this project. Keep the bundle in place.' : 'Removed this Make App connection. Other settings were preserved.' };
+    message: operation === 'connect' ? 'Open a new session in this trusted project and ask: Make an app for this project. Keep the bundle in place.' : 'Removed this Unsloppable.io connection. Other settings were preserved.' };
 }
 module.exports = { adapters, configuration, update, parse, getEntry };

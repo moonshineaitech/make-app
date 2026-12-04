@@ -1,7 +1,7 @@
 const fs=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto');
 const definitions=Object.freeze([
  {id:'glass-notes',name:'Glass Notes',description:'Write a note, keep it locally and export a text file.',requirements:'Recommended first app. No project dependencies.',files:['index.html','app.js','style.css']},
- {id:'csv-summary',name:'CSV Summary',description:'Turn a small CSV into a report, then edit it for your own data.',requirements:'Make App prepares a Python runtime; creation may need internet.',files:['main.py','sample.csv']},
+ {id:'csv-summary',name:'CSV Summary',description:'Turn a small CSV into a report, then edit it for your own data.',requirements:'Unsloppable.io prepares a Python runtime; creation may need internet.',files:['main.py','sample.csv']},
  {id:'orbital-garden',name:'Orbital Garden',description:'A small game with clickable orbs and a saved best score.',requirements:'Creating from source needs Godot 4 and matching export templates.',files:['project.godot','main.tscn','main.gd']}
 ]);
 const list=()=>definitions.map(({files,...item})=>({...item}));
@@ -11,7 +11,7 @@ async function create(id,{sourceRoot=path.join(__dirname,'../examples/creator-ki
  if(typeof destinationRoot!=='string'||!path.isAbsolute(destinationRoot))throw Error('Starter destination must be an absolute folder.');destinationRoot=path.resolve(destinationRoot);
  signal?.throwIfAborted();await directory(destinationRoot);const source=await fs.realpath(path.join(sourceRoot,id)),root=await fs.realpath(sourceRoot);if(path.dirname(source)!==root)throw Error('The included starter folder is redirected.');
  // Prepare all trusted template bytes before creating a destination. Never copy caches or follow links.
- const files=[];for(const name of selected.files){const file=path.join(source,name),stat=await fs.lstat(file);if(!stat.isFile()||stat.isSymbolicLink()||stat.size>2*1024*1024)throw Error('The included starter is missing or redirected. Reinstall Make App.');files.push([name,await fs.readFile(file)]);}
+ const files=[];for(const name of selected.files){const file=path.join(source,name),stat=await fs.lstat(file);if(!stat.isFile()||stat.isSymbolicLink()||stat.size>2*1024*1024)throw Error('The included starter is missing or redirected. Reinstall Unsloppable.io.');files.push([name,await fs.readFile(file)]);}
  const notice=await fs.readFile(license);const markerName='.make-app-starter.json';
  for(let attempt=0;attempt<1000;attempt++){
   signal?.throwIfAborted();const folder=path.join(destinationRoot,selected.name+(attempt?' '+(attempt+1):''));let owned=false;
@@ -19,7 +19,7 @@ async function create(id,{sourceRoot=path.join(__dirname,'../examples/creator-ki
    await fs.mkdir(folder);owned=true;
    for(const [name,bytes]of files){signal?.throwIfAborted();await fs.writeFile(path.join(folder,name),bytes,{flag:'wx'});}
    await fs.writeFile(path.join(folder,'LICENSE.txt'),notice,{flag:'wx'});
-   await fs.writeFile(path.join(folder,'START-HERE.md'),'# '+selected.name+'\n\nThis is your editable project copy. Change these files, then select this same folder in Make App and click Create app.\n\n'+selected.requirements+'\n\nOpen app runs your finished app. Download app saves a sharing file. Check launch is only a temporary startup test. Your saved notes/scores stay on their own computer.\n',{flag:'wx'});
+   await fs.writeFile(path.join(folder,'START-HERE.md'),'# '+selected.name+'\n\nThis is your editable project copy. Change these files, then select this same folder in Unsloppable.io and click Create app.\n\n'+selected.requirements+'\n\nOpen app runs your finished app. Download app saves a sharing file. Check launch is only a temporary startup test. Your saved notes/scores stay on their own computer.\n',{flag:'wx'});
    signal?.throwIfAborted();await fs.writeFile(path.join(folder,markerName),JSON.stringify({schemaVersion:1,id,instance:crypto.randomUUID()})+'\n',{flag:'wx'});
    return{id,name:selected.name,source:folder,reused:false,editable:true};
   }catch(error){

@@ -8,7 +8,7 @@
  function open(s){current=s;const result=window.makeAppReadinessModel.explain(s);fix=result.action;for(const id of ['project-information','export-settings','app-views','theme-picker'])if($(id)?.open)$(id).close();
   $('creation-help-title').textContent=result.title||'One step before creating.';$('creation-help-copy').textContent=result.copy;$('fix-creation').textContent=result.label;$('retry-inspection').disabled=!s.source.trim();$('creation-help-notice').textContent='';
   $('creation-help-log').hidden=!s.failure||!$('log').textContent;$('creation-help-log').open=false;$('creation-help-log-text').textContent=s.failure?$('log').textContent.slice(-12000):'';
-  const p=s.platform;$('creation-help-context').textContent=p?'Make App '+(p.version||'preview')+' · '+p.name+' '+p.arch:'';
+  const p=s.platform;$('creation-help-context').textContent=p?'Unsloppable.io '+(p.version||'preview')+' · '+p.name+' '+p.arch:'';
   report=s.failure?.recovery?.report?JSON.stringify(s.failure.recovery.report,null,2):[$('creation-help-context').textContent,'Project: [local path]','Detected: '+(s.selected?.label||'Not confirmed'),'Output: '+s.format+' · '+(s.target?.name||'')+' '+(s.target?.arch||''),'Reason: '+result.copy].join('\n').slice(0,32000);
   if(!dialog.open)dialog.showModal();$('creation-help-title').focus();
  }

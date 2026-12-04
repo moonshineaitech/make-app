@@ -1,6 +1,6 @@
-# Use Make App from your coding tool
+# Use Unsloppable.io from your coding tool
 
-Make App is a local app builder. The same engine is available as a Codex plugin with a reusable skill, a standard MCP server, and a JSON command-line interface. You do not need a Make App account, API key or another application platform.
+Unsloppable.io is a local app builder. The same engine is available as a Codex plugin with a reusable skill, a standard MCP server, and a JSON command-line interface. You do not need a Unsloppable.io account, API key or another application platform.
 
 ## Start here
 
@@ -14,7 +14,7 @@ Download the complete **Codex Plugin** archive for your computer from [Releases]
 
 The plugin combines tools and the `run-project` skill. It uses your current workspace, inspects its requirements and chooses a fresh output filename. You can also explicitly invoke `$run-project`. This is an independent plugin; it does not modify Codex itself or require an OpenAI API key.
 
-**Other tools, or a single Codex project:** open **Connect Coding Tool**, choose the tool and provide your project folder. It adds the local connection to that project's configuration. Open a new session in the trusted project and ask the same question. Your harness may ask you to trust the server or enable its tools; Make App does not bypass those controls.
+**Other tools, or a single Codex project:** open **Connect Coding Tool**, choose the tool and provide your project folder. It adds the local connection to that project's configuration. Open a new session in the trusted project and ask the same question. Your harness may ask you to trust the server or enable its tools; Unsloppable.io does not bypass those controls.
 
 On Linux, run `sh "Connect Coding Tool.sh"` in a terminal. On macOS, open `Connect Coding Tool.command`. On Windows, open `Connect Coding Tool.cmd`.
 
@@ -31,21 +31,21 @@ On Linux, run `sh "Connect Coding Tool.sh"` in a terminal. On macOS, open `Conne
 | `opencode` | Existing `opencode.jsonc` or `opencode.json`; JSONC when neither exists | Current OpenCode `mcp.servers`, local command array |
 | `generic` | `make-app.mcp.json` | Portable `mcpServers`; import this file in your client |
 
-Claude Code and current Copilot can share the same `.mcp.json` connection. Make App reuses a matching entry. Disconnect it through the adapter that originally installed it. Some older OpenCode releases use a different schema; use the CLI fallback or update your harness rather than assuming the current adapter matches every historical version.
+Claude Code and current Copilot can share the same `.mcp.json` connection. Unsloppable.io reuses a matching entry. Disconnect it through the adapter that originally installed it. Some older OpenCode releases use a different schema; use the CLI fallback or update your harness rather than assuming the current adapter matches every historical version.
 
-The installer preserves unrelated settings, server definitions and comments. It refuses malformed/ambiguous configuration, duplicate JSON keys, conflicting existing Make App entries and linked configuration paths. Small ownership receipts live under `.make-app/integrations/`. They contain only this connection's definition, not a backup of your other settings or credentials. Configuration embeds absolute paths to this machine's extracted bundle; do not commit those paths as team-wide installation instructions. Keep the bundle in place while connected.
+The installer preserves unrelated settings, server definitions and comments. It refuses malformed/ambiguous configuration, duplicate JSON keys, conflicting existing Unsloppable.io entries and linked configuration paths. Small ownership receipts live under `.make-app/integrations/`. They contain only this connection's definition, not a backup of your other settings or credentials. Configuration embeds absolute paths to this machine's extracted bundle; do not commit those paths as team-wide installation instructions. Keep the bundle in place while connected.
 
 ## Commands and removal
 
-The extracted archive includes `Make App.cmd` on Windows and `make-app` on macOS/Linux. Run it by its full path, or from the extracted directory. PowerShell examples:
+The extracted archive includes `Unsloppable.io.cmd` on Windows and `make-app` on macOS/Linux. Run it by its full path, or from the extracted directory. PowerShell examples:
 
 ```powershell
-& '.\Make App.cmd' connect cursor --project 'C:\Projects\My Project'
-& '.\Make App.cmd' status cursor --project 'C:\Projects\My Project'
-& '.\Make App.cmd' disconnect cursor --project 'C:\Projects\My Project'
+& '.\Unsloppable.io.cmd' connect cursor --project 'C:\Projects\My Project'
+& '.\Unsloppable.io.cmd' status cursor --project 'C:\Projects\My Project'
+& '.\Unsloppable.io.cmd' disconnect cursor --project 'C:\Projects\My Project'
 ```
 
-Preview changes with `--dry-run`. Disconnect removes only the managed Make App entry. If you edit that entry yourself, setup refuses to replace/remove it automatically. Run the original **Uninstall Codex Plugin** script to remove a global Codex plugin installation. Project connections and the global plugin are separate; choose one Codex route to avoid duplicate tools.
+Preview changes with `--dry-run`. Disconnect removes only the managed Unsloppable.io entry. If you edit that entry yourself, setup refuses to replace/remove it automatically. Run the original **Uninstall Codex Plugin** script to remove a global Codex plugin installation. Project connections and the global plugin are separate; choose one Codex route to avoid duplicate tools.
 
 ## Every harness with a local command tool
 

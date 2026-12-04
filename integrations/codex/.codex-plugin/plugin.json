@@ -1,12 +1,12 @@
 {
   "name": "make-app",
-  "version": "0.23.0",
+  "version": "0.26.0",
   "description": "Create desktop apps and installable web exports from local projects.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "requires_local_executor": true,
   "interface": {
-    "displayName": "Make App",
+    "displayName": "Unsloppable.io",
     "shortDescription": "Create a desktop or installable web app",
     "longDescription": "Create standalone desktop apps for Windows, macOS or Linux from a local project. Download the finished app file to share or manually upload it to your own store. Desktop exports include their project and supported runtime; web exports need HTTPS hosting. Independent local preview.",
     "developerName": "GoldRock AI",
@@ -24,8 +24,8 @@
     "supportURL": "https://github.com/moonshineaitech/make-app/issues",
     "privacyPolicyURL": "https://github.com/moonshineaitech/make-app/blob/main/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/moonshineaitech/make-app/blob/main/LICENSE",
-    "brandColor": "#335FB0",
-    "brandColorDark": "#9DB7F5",
+    "brandColor": "#007D80",
+    "brandColorDark": "#70E8D9",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
   }

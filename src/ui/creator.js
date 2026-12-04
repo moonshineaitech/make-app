@@ -120,7 +120,7 @@ $('creator-form').onsubmit = async event => {
   if(!eligible()){window.makeAppReadiness.open(snapshot());return;}
   if(completed&&!api.preview&&format()!=='web'){
     setBusy(true,'open');status('Opening '+completed.name+'…');
-    try{await api.openCreated();status(completed.name+' is opening. You can close Make App.');}
+    try{await api.openCreated();status(completed.name+' is opening. You can close Unsloppable.io.');}
     catch(error){status(error.message,true);setBusy(false);window.makeAppReadiness.failure(snapshot(),error,'open');}finally{if(busy)setBusy(false);}return;
   }
   clearResult(); cancelling=false;let creationFailure;setBusy(true); phase('creating'); status(format() === 'web' ? 'Exporting your web app…' : 'Making room for your next app…');
@@ -130,9 +130,9 @@ $('creator-form').onsubmit = async event => {
     completed=result;phase('success');
     window.dispatchEvent(new CustomEvent('make-app:created',{detail:{...result,source:$('source').value,createdAt:Date.now()}}));
     const filename = result.executable?.split(/[\\/]/).at(-1) || result.name + '.' + result.format;
-    status(result.preview ? 'Preview complete. Download Make App to create this file on your computer.'
+    status(result.preview ? 'Preview complete. Download Unsloppable.io to create this file on your computer.'
       : result.format === 'web' ? 'Web app exported. Host the folder over HTTPS to use it on your devices.' : filename + ' is ready'+(result.savedToDesktop?' on your Desktop':'')+'. Download the app file to share it, or click Open app to use it.');
-    $('reveal-label').textContent = result.preview ? 'Get Make App' : 'Show saved app'; $('reveal').hidden = false;
+    $('reveal-label').textContent = result.preview ? 'Get Unsloppable.io' : 'Show saved app'; $('reveal').hidden = false;
     if(result.historyWarning)status($('status').textContent+' '+result.historyWarning);
   } catch (error) { if(cancelling){phase('ready');status('Creation cancelled. Your existing files are unchanged.');}else{status(error.message,true);creationFailure=error;} }
   finally { setBusy(false);if(creationFailure)window.makeAppReadiness.failure(snapshot(),creationFailure); }

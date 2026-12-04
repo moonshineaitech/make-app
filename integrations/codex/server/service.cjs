@@ -26,7 +26,7 @@ async function builder() {
   const executable = process.env.APPDOCK_BUILDER || process.env.APPDOCK_EXECUTABLE ||
     path.join(__dirname, '../bin', platform.host().builderName);
   if (!path.isAbsolute(executable) || !await fs.stat(executable).catch(() => null)) {
-    throw new Error('The Make App builder is missing. Use the complete bundle for your OS.');
+    throw new Error('The Unsloppable.io builder is missing. Use the complete bundle for your OS.');
   }
   return executable;
 }

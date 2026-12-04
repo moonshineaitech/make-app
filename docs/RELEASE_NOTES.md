@@ -1,3 +1,14 @@
+# Unsloppable.io 0.26 — identity and Creator Kit draft
+
+- Make App is now Unsloppable.io, with a new glass U logo and Windows, macOS, Linux, web and coding-tool icon assets.
+- The creator, library, all twenty Aero designs plus Classic, original collection views and local website preview use the new name. Existing theme artwork remains available.
+- New package filenames use Unsloppable; the source repository, plugin IDs, internal executable name and data/export formats remain compatible. Existing saves and app identities retain their locations.
+- Eight upload-ready Gumroad explainer images, a thumbnail, editable image source, listing, buyer welcome and seller fields are prepared as local drafts. The free MIT tool and optional paid convenience bundle are clearly distinguished.
+
+Windows is a locally checked unsigned preview. Native Mac/Linux 0.26 binaries are not yet qualified. Public historical releases retain their original names. No Gumroad listing, website deployment or public binary release was published by this change.
+
+---
+
 # Make App 0.25 — local build-review candidate
 
 - **Before creating:** project-file measurements, default-save and temporary free space, settings named in example files and Godot editor guidance appear in Export. Short/large scans explicitly report a lower bound, not a predicted export size.

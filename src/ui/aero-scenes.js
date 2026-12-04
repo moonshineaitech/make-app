@@ -8,6 +8,8 @@
  for(const action of ['minimize','maximize','close'])byId('scene-'+action).disabled=!window.makeApp?.window;
  const remember=node=>{if(node&&!original.has(node))original.set(node,node.getAttribute('style'));return node;};
  function box(node,r){if(!node||!r)return;remember(node);Object.assign(node.style,{left:r[0]+'px',top:r[1]+'px',width:r[2]+'px',height:r[3]+'px'});node.classList.add('photo-slot');}
+ const brandIcon=document.createElement('img');brandIcon.className='scene-brand-icon';brandIcon.src='assets/brand.png';brandIcon.alt='';document.querySelector('#appearance').append(brandIcon);
+ const secondaryIcon=brandIcon.cloneNode();secondaryIcon.hidden=true;main.append(secondaryIcon);
  const measuring=document.createElement('canvas').getContext('2d');
  function metrics(spec,size=spec.fontSize){measuring.font=spec.fontStyle+' '+spec.weight+' '+size+'px Geist';measuring.letterSpacing=spec.letterSpacing+'px';return measuring.measureText(spec.text||'Focus Notes');}
  function text(node,spec,value){
@@ -56,11 +58,13 @@
   document.querySelector('.scene-art').style.backgroundImage='url("assets/photographic/'+scene.id+'/art.png")';
   main.style.color=scene.colors.ink||'#102032';
   for(const node of document.querySelectorAll('.scene-label,.scene-control'))node.hidden=true;
-  for(const [id,getNode]of Object.entries(staticNodes)){const node=getNode(),spec=scene.text[id];if(node){if(!originalHidden.has(node))originalHidden.set(node,node.hidden);node.hidden=!spec;}if(spec)text(node,spec,spec.text);}
-  const brand=scene.text.brand,icon=scene.icons.brand||scene.icons.brandIcon;
+  for(const [id,getNode]of Object.entries(staticNodes)){const node=getNode(),spec=scene.text[id];if(node){if(!originalHidden.has(node))originalHidden.set(node,node.hidden);node.hidden=!spec;}if(spec)text(node,spec.text==='Unsloppable.io'?{...spec,ink:undefined,fontSize:Math.min(spec.fontSize,29),letterSpacing:0,box:[...spec.box.slice(0,2),320,spec.box[3]]}:spec,spec.text);}
+  const oldBrand=scene.text.brand,brand={...oldBrand,ink:undefined,fontSize:Math.min(oldBrand.fontSize,30),letterSpacing:-.5,box:[...oldBrand.box.slice(0,2),300,oldBrand.box[3]]},icon=scene.icons.brand||scene.icons.brandIcon||[brand.box[0]-64,brand.box[1]-3,48,48];
   const brandBox=icon?[Math.min(icon[0],brand.box[0]),Math.min(icon[1],brand.box[1]),brand.box[0]+brand.box[2]-Math.min(icon[0],brand.box[0]),Math.max(icon[3],brand.box[3])]:brand.box;
   box(byId('appearance'),brandBox);
-  text(document.querySelector('.scene-brand-word'),relative(brand,brandBox),'Make App');
+  box(brandIcon,[icon[0]-brandBox[0]-3,icon[1]-brandBox[1]-3,icon[2]+6,icon[3]+6]);
+  const secondary=scene.icons.brandSecondary||(scene.id==='botanical_canopy'?[225,126,132,122]:null);secondaryIcon.hidden=!secondary;if(secondary)box(secondaryIcon,[secondary[0]-4,secondary[1]-4,secondary[2]+8,secondary[3]+8]);
+  text(document.querySelector('.scene-brand-word'),relative(brand,brandBox),'Unsloppable.io');
   byId('appearance').title=scene.name+' · click to change theme (Alt+T)';
   const titlebar=scene.id==='citrus_circuit'?[30,86,1425,75]:scene.id==='sunset_estuary'?[30,61,1425,76]:scene.id==='cobalt_hydro'?[35,65,1418,69]:scene.id==='pearl_current'?[66,29,1387,64]:[8,8,1471,66];
   box(document.querySelector('.scene-dragbar'),titlebar);

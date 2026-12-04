@@ -108,7 +108,7 @@ async function review(record, { destinationDirectory, temporaryDirectory, tools 
     (source.complete ? ' measured.' : ' measured; some files were not counted.');
   const checks = [{ id: 'project-files', status: 'info', message: summary + ' This is not the final export size; runtimes, build outputs and dependencies can add space.' }];
   if (record.nodeMajor || record.toolchains?.length || record.plan?.setup?.length) checks.push({ id: 'preparation', status: 'info', message: 'First creation may download runtime or build packages. Setup runs in a temporary project copy.' });
-  if (requiredSettings.length) checks.push({ id: 'required-settings', status: 'notice', message: 'Required settings: ' + requiredSettings.join(', ') + '. Each recipient needs their own values or account; Make App does not supply them.' });
+  if (requiredSettings.length) checks.push({ id: 'required-settings', status: 'notice', message: 'Required settings: ' + requiredSettings.join(', ') + '. Each recipient needs their own values or account; Unsloppable.io does not supply them.' });
   if (suggestedSettings.length) checks.push({ id: 'example-settings', status: 'info', message: 'Settings named in example files: ' + suggestedSettings.join(', ') + '. Review which your app actually needs. Values are not included in this report.' });
   if (record.plan?.services?.length) checks.push({ id: 'services', status: 'info', message: 'This project starts multiple services. Local services need their supported runtimes; external APIs and databases still need to be available.' });
   if (record.adapter === 'godot') {

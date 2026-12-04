@@ -1,5 +1,7 @@
 # Creator Kit and campaign materials
 
+**Current branding:** Make App is now Unsloppable.io. Use the [new Unsloppable.io campaign and Gumroad drafts](unsloppable/README.md) for the 0.26 kit. The materials below describe the historical 0.23 offer and retain their original filenames.
+
 **Make App** is the free MIT packaging tool. **An exported app** is the separate file a user creates. The optional **Windows Creator Kit** is a prepared examples-and-guides bundle. It does not unlock exclusive software features.
 
 The Gumroad listing, suggested $19 price and launch messages remain drafts. No checkout URL is published. Generated private user apps and customer data are excluded. Download the free converter from the [main README](../README.md#download-make-app).

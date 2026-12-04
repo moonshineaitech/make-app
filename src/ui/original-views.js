@@ -26,7 +26,7 @@
  function apply(){
   const id=document.documentElement.dataset.aero,original=ids.includes(id);dialog.toggleAttribute('data-original',original);if(original)dialog.dataset.original=id;else delete dialog.dataset.original;
   if(!original){dialog.querySelector('.views-brand img').src='assets/brand.png';return;}
-  const scene=window.makeAppScenes[id];name.textContent=scene.name;emblem.src='assets/originals/'+id+'-brand.jpg';art.src='assets/originals/'+id+'-signature.jpg';dialog.querySelector('.views-brand img').src=emblem.src;
+  const scene=window.makeAppScenes[id];name.textContent=scene.name;emblem.src='assets/brand.png';art.src='assets/originals/'+id+'-signature.jpg';dialog.querySelector('.views-brand img').src=emblem.src;
   for(const b of native.querySelectorAll('button'))b.querySelector('img').src='assets/photographic/'+id+'/'+b.dataset.windowAction+'.png';
   updateReceipt();
  }

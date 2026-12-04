@@ -20,7 +20,7 @@ async function locate(env=process.env){
   const packageRoot=await command(powershell,['-NoProfile','-NonInteractive','-Command',"Get-AppxPackage -Name OpenAI.Codex | Select-Object -First 1 -ExpandProperty InstallLocation"],{env,timeout:15000}).catch(()=>null);
   if(packageRoot){const file=path.join(packageRoot.trim(),'app/resources/codex.exe');if(path.isAbsolute(file)&&(await fs.stat(file).catch(()=>null))?.isFile())return file;}
  }
- throw new Error('Codex CLI was not found. Install or update the Codex desktop app, then try again. Make App itself works without Codex.');
+ throw new Error('Codex CLI was not found. Install or update the Codex desktop app, then try again. Unsloppable.io itself works without Codex.');
 }
 function command(executable,args,{env=process.env,timeout=60000,onOutput=()=>{}}={}){return new Promise((resolve,reject)=>{
  const child=spawn(executable,args,{env,shell:false,windowsHide:true,stdio:['ignore','pipe','pipe']});let output='';const timer=setTimeout(()=>{child.kill();reject(new Error('Codex did not respond within '+timeout/1000+' seconds.'));},timeout);
@@ -29,5 +29,5 @@ function command(executable,args,{env=process.env,timeout=60000,onOutput=()=>{}}
 async function install(operation='install',{pluginRoot=path.resolve(__dirname,'..'),env=process.env,onOutput=text=>process.stdout.write(text),dryRun=false}={}){
  await verifyBundle(pluginRoot);const steps=plan(pluginRoot,operation);if(dryRun)return{operation,steps,plugin:'make-app@make-app',profileChanged:false};const executable=await locate(env);for(const args of steps)await command(executable,args,{env,onOutput});return{operation,plugin:'make-app@make-app',completed:true};
 }
-if(require.main===module)install(process.argv[2]||'install',{dryRun:process.argv.includes('--dry-run')}).then(result=>{console.log(JSON.stringify(result,null,2));if(!process.argv.includes('--dry-run'))console.log(result.operation==='install'?'Installed. Open a new Codex chat and ask: Make an executable for this project.':'Removed the Make App plugin. Other plugins and project files were left in place.');}).catch(error=>{console.error(error.message);process.exitCode=1;});
+if(require.main===module)install(process.argv[2]||'install',{dryRun:process.argv.includes('--dry-run')}).then(result=>{console.log(JSON.stringify(result,null,2));if(!process.argv.includes('--dry-run'))console.log(result.operation==='install'?'Installed. Open a new Codex chat and ask: Make an executable for this project.':'Removed the Unsloppable.io plugin. Other plugins and project files were left in place.');}).catch(error=>{console.error(error.message);process.exitCode=1;});
 module.exports={within,verifyBundle,plan,locate,command,install};

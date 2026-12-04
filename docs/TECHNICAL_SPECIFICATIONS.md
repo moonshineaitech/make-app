@@ -2,14 +2,14 @@
 
 [Quick start](GETTING_STARTED.md) · [README](../README.md) · [Architecture narrative](HOW_IT_WORKS.md) · [Release evidence](../qa/release-validation-0.23.json)
 
-This specification describes the implemented Make App 0.23 workflow. The published binaries were built from [`d00c28dadfb9f490488ae973f62c5b5cfc695c25`](https://github.com/moonshineaitech/make-app/tree/d00c28dadfb9f490488ae973f62c5b5cfc695c25). Later documentation or help-text commits on `main` do not change those binary assets.
+This specification describes the implemented Unsloppable.io 0.23 workflow. The published binaries were built from [`d00c28dadfb9f490488ae973f62c5b5cfc695c25`](https://github.com/moonshineaitech/make-app/tree/d00c28dadfb9f490488ae973f62c5b5cfc695c25). Later documentation or help-text commits on `main` do not change those binary assets.
 
 ## Product contract
 
 | Property | Behavior |
 | --- | --- |
 | Primary input | A local project folder, detected workspace target, supported entry file or completed native build |
-| Configuration | Inference from existing project files; most supported projects need no Make App configuration. Ambiguous targets need a selection |
+| Configuration | Inference from existing project files; most supported projects need no Unsloppable.io configuration. Ambiguous targets need a selection |
 | Inspection | Reads project metadata/source to identify a launch plan; does not install or execute project code |
 | Desktop creation | Prepares a temporary snapshot, dependencies/runtime or compiled artifact, and a matching-host output |
 | Execution during creation | Dependency installers, build scripts and engine export commands may execute under the user's account. The finished application is not automatically opened |
@@ -17,19 +17,19 @@ This specification describes the implemented Make App 0.23 workflow. The publish
 | GUI Download app | Copies the completed local app into Downloads, or creates a complete Mac app ZIP there |
 | CLI default output | A fresh filename in the sibling `Make App Outputs` directory; JSON `downloadFile` identifies the sharing file |
 | Recipient requirements | Matching OS/architecture, sufficient disk space, applicable OS libraries, hardware and any app-specific external services/credentials |
-| Source dependency | Current standalone exports do not require the original project folder or a Make App installation |
+| Source dependency | Current standalone exports do not require the original project folder or a Unsloppable.io installation |
 | Publishing | Local creation/download never uploads a generated app or creates a store listing |
-| License | Make App source is MIT; bundled dependencies retain their licenses. Project assets/dependencies retain their own terms |
+| License | Unsloppable.io source is MIT; bundled dependencies retain their licenses. Project assets/dependencies retain their own terms |
 
-A desktop-runtime export includes a runtime derived from Make App, but opens the user's application directly. It does not require recipients to install the converter. A hosted-only coding session cannot access a laptop folder without a configured local bridge or worker.
+A desktop-runtime export includes a runtime derived from Unsloppable.io, but opens the user's application directly. It does not require recipients to install the converter. A hosted-only coding session cannot access a laptop folder without a configured local bridge or worker.
 
 ## Desktop targets and formats
 
 | OS / architecture | Public converter | Created app | Share using Download app | Native qualification |
 | --- | --- | --- | --- | --- |
 | Windows x64 | Portable `.exe` | Single `.exe` | Same EXE contents | `windows-latest` |
-| macOS ARM64 | ZIP containing `Make App.app` | Complete `.app` bundle | ZIP containing the entire generated `.app` | `macos-15` |
-| macOS Intel x64 | ZIP containing `Make App.app` | Complete `.app` bundle | ZIP containing the entire generated `.app` | `macos-15-intel` |
+| macOS ARM64 | ZIP containing `Unsloppable.io.app` | Complete `.app` bundle | ZIP containing the entire generated `.app` | `macos-15` |
+| macOS Intel x64 | ZIP containing `Unsloppable.io.app` | Complete `.app` bundle | ZIP containing the entire generated `.app` | `macos-15-intel` |
 | Linux x64 | `.AppImage` | Executable `.run` | Same executable contents, with executable permission | `ubuntu-24.04` |
 | Linux ARM64 | `.AppImage` | Executable `.run` | Same executable contents, with executable permission | `ubuntu-24.04-arm` |
 
@@ -39,7 +39,7 @@ Static web output is a separate folder format for existing built public assets. 
 
 ## Project compatibility
 
-Recognition means Make App can infer some project structure. It does not prove that every framework variant can be packaged or run on every target.
+Recognition means Unsloppable.io can infer some project structure. It does not prove that every framework variant can be packaged or run on every target.
 
 | Adapter / input | Detection and preparation | Standalone boundary |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Common exclusions include `.git`, `.env*`, common private-key/credential files, 
 
 ## Coding-tool contract
 
-The same local service powers the stdio MCP server and JSON CLI. The independent Codex plugin also supplies a `run-project` skill. No Make App relay or public execution endpoint is required.
+The same local service powers the stdio MCP server and JSON CLI. The independent Codex plugin also supplies a `run-project` skill. No Unsloppable.io relay or public execution endpoint is required.
 
 | MCP tool | Required input | Optional input | Purpose |
 | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ The published 0.23 coding-tool archive has some legacy tool/help wording about s
 | Source development | Node.js 24 recommended and used in CI; root package minimum 22.12.0. Rust and host native build dependencies are needed for helper/package builds |
 | Runtime SDKs | Selected from the project's requirements and host OS/CPU; exact archives/checksums are resolved by the managed toolchain code |
 
-Lockfiles and release CycloneDX SBOMs are the dependency inventory. The small native runner's package version is independent of the Make App product version. There is no React web framework, cloud backend or external model API needed for the converter's core workflow. [Development guide](DEVELOPMENT.md) · [Notices](../THIRD_PARTY_NOTICES.md).
+Lockfiles and release CycloneDX SBOMs are the dependency inventory. The small native runner's package version is independent of the Unsloppable.io product version. There is no React web framework, cloud backend or external model API needed for the converter's core workflow. [Development guide](DEVELOPMENT.md) · [Notices](../THIRD_PARTY_NOTICES.md).
 
 ## Security, lifecycle and evidence
 

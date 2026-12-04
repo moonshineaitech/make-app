@@ -1,4 +1,4 @@
-# Make App documentation
+# Unsloppable.io documentation
 
 Start with the guide for the task you want to do. Published desktop downloads are in the [main README](../README.md#download-make-app).
 

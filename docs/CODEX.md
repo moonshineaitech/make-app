@@ -1,6 +1,6 @@
-# Make App for Codex
+# Unsloppable.io for Codex
 
-The independent local plugin turns a selected project into a desktop app or exports an existing static web build. It does not require an OpenAI API key or a Make App account. It is not an approved OpenAI Plugin Directory listing.
+The independent local plugin turns a selected project into a desktop app or exports an existing static web build. It does not require an OpenAI API key or a Unsloppable.io account. It is not an approved OpenAI Plugin Directory listing.
 
 ## Download the complete bundle
 
@@ -12,7 +12,7 @@ The independent local plugin turns a selected project into a desktop app or expo
 | Linux x64 | [Download x64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-x64.tar.gz) |
 | Linux ARM64 | [Download ARM64 archive](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-arm64.tar.gz) |
 
-The archives contain Node, Make App and the local integration. Choose the computer where your project will be built. [First-use guide](GETTING_STARTED.md).
+The archives contain Node, Unsloppable.io and the local integration. Choose the computer where your project will be built. [First-use guide](GETTING_STARTED.md).
 
 ## Install
 
@@ -28,7 +28,7 @@ The archives contain Node, Make App and the local integration. Choose the comput
 
 Codex must already be installed. Node and the converter are included. The installer validates the bundle's integrity inventory, finds Codex, registers the local marketplace and installs `make-app@make-app`. It uses supported plugin CLI commands without editing configuration files manually or changing your execution policy. When installed, open a new chat.
 
-The plugin includes a `run-project` skill. Ask naturally or explicitly invoke `$run-project`; only the project root is needed for creation. Make App chooses a fresh name in the sibling **Make App Outputs** directory. An explicit output path remains available when you want it.
+The plugin includes a `run-project` skill. Ask naturally or explicitly invoke `$run-project`; only the project root is needed for creation. Unsloppable.io chooses a fresh name in the sibling **Make App Outputs** directory. An explicit output path remains available when you want it.
 
 > Make a desktop app for this project.
 

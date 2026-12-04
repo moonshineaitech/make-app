@@ -8,7 +8,7 @@ async function read(file){
   const s=await fs.lstat(config);if(!s.isFile()||s.isSymbolicLink()||s.size>1048576)throw Error('The app settings are invalid.');body=await fs.readFile(config);if(body.length>1048576)throw Error('The app settings are too large.');
  }else if(stat.isFile()){
   const handle=await fs.open(file,'r');try{
-   if(stat.size<96)throw unsupported('This file does not contain supported Make App export settings.');const footer=Buffer.alloc(96),tail=await handle.read(footer,0,96,stat.size-96);if(tail.bytesRead!==96||footer.subarray(80).toString()!=='APPDOCKEXE000001')throw unsupported('This file does not contain supported Make App export settings.');
+   if(stat.size<96)throw unsupported('This file does not contain supported Unsloppable.io export settings.');const footer=Buffer.alloc(96),tail=await handle.read(footer,0,96,stat.size-96);if(tail.bytesRead!==96||footer.subarray(80).toString()!=='APPDOCKEXE000001')throw unsupported('This file does not contain supported Unsloppable.io export settings.');
    const length=Number(footer.readBigUInt64LE(8));if(!Number.isSafeInteger(length)||length<2||length>1048576||length>stat.size-96)throw Error('The standalone app settings are damaged.');body=Buffer.alloc(length);const result=await handle.read(body,0,length,stat.size-96-length);if(result.bytesRead!==length)throw Error('The standalone app settings are incomplete.');expected=footer.subarray(48,80);
   }finally{await handle.close();}
  }else throw unsupported('Choose a standalone desktop export.');

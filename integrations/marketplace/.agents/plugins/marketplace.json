@@ -1,7 +1,7 @@
 {
   "name": "make-app",
   "interface": {
-    "displayName": "Make App"
+    "displayName": "Unsloppable.io"
   },
   "plugins": [
     {

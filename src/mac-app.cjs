@@ -3,7 +3,7 @@ const {execFile}=require('node:child_process'),{promisify}=require('node:util');
 const execute=promisify(execFile);
 async function makeBundle(template,destination,spec,{signal,onLog=()=>{},signBundle,bundleFile}={}){
  destination=await require('./output-path.cjs').resolveOutput(destination);const relative=path.relative(await fs.realpath(template),destination);if(relative===''||(!relative.startsWith('..'+path.sep)&&relative!=='..'&&!path.isAbsolute(relative)))throw new Error('Save the new app outside the converter bundle.');
- if(!(await fs.stat(path.join(template,'Contents/MacOS/Make App')).catch(()=>null))?.isFile())throw new Error('Use the complete Make App.app converter to create a macOS application.');
+ if(!(await fs.stat(path.join(template,'Contents/MacOS/Make App')).catch(()=>null))?.isFile())throw new Error('Use the complete Unsloppable.io.app converter to create a macOS application.');
  if(await fs.lstat(destination).then(()=>true,()=>false))throw new Error('Output already exists. Choose a new app name.');
  await fs.mkdir(path.dirname(destination),{recursive:true});const holder=await fs.mkdtemp(path.join(path.dirname(destination),'.make-app-')),pending=path.join(holder,path.basename(destination));
  try{

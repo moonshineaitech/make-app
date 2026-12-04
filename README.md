@@ -1,27 +1,31 @@
-# Make App
+# Unsloppable.io
+
+Formerly **Make App**. Same local packaging tool, now with a new glass U identity. The repository, plugin ID (`make-app`), existing save locations and export formats stay compatible. Version 0.26 introduces the rebrand; older published downloads still display Make App.
 
 **Turn a supported project folder into a desktop app you can open and share.**
 
-Choose your project. Make App detects its setup, prepares supported dependencies and saves a standalone desktop app. Click **Download app** to get your finished file, then upload it yourself to Gumroad, your website or another download host. Recipients do not need Make App or the original project folder.
+Choose your project. Unsloppable.io detects its setup, prepares supported dependencies and saves a standalone desktop app. Click **Download app** to get your finished file, then upload it yourself to Gumroad, your website or another download host. Recipients do not need Unsloppable.io or the original project folder.
 
-**Free · MIT licensed · Local execution · No Make App account or API key**
+**Free · MIT licensed · Local execution · No Unsloppable.io account or API key**
 
-Already made a small app or game with Codex or another coding tool? Make App packages that existing project into a finished file: an EXE on Windows, an app bundle on Mac, or an executable on Linux. You can try the included [Glass Notes starter](docs/GETTING_STARTED.md#try-a-starter-first) before using your own project.
+Already made a small app or game with Codex or another coding tool? Unsloppable.io packages that existing project into a finished file: an EXE on Windows, an app bundle on Mac, or an executable on Linux. You can try the included [Glass Notes starter](docs/GETTING_STARTED.md#try-a-starter-first) before using your own project.
 
-**Make App** is the packaging tool. **Your exported app** is the separate file you create. The optional **Creator Kit** is a prepared Windows examples-and-guides bundle; it does not unlock paid software features. Make App does not write a new game from a text prompt or host an online store.
+**Unsloppable.io** is the packaging tool. **Your exported app** is the separate file you create. The optional **Creator Kit** is a prepared Windows examples-and-guides bundle; it does not unlock paid software features. Unsloppable.io does not write a new game from a text prompt or host an online store.
 
 [Quick start](docs/GETTING_STARTED.md) · [Technical specifications](docs/TECHNICAL_SPECIFICATIONS.md) · [Codex](docs/CODEX.md) · [Other coding tools](docs/HARNESSES.md) · [All documentation](docs/README.md)
 
-![Make App 0.23 desktop creator with the Glass Notes starter selected](docs/assets/make-app-0.23.png)
+![Make App 0.23 desktop creator, before the Unsloppable.io rebrand](docs/assets/make-app-0.23.png)
 
 <a id="direct-downloads"></a>
 <a id="choose-your-download"></a>
 
-## Download Make App
+<a id="download-make-app"></a>
+
+## Download Unsloppable.io
 
 **Current release: [0.23.0](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0), public preview.** Builds are unsigned; Mac builds are not Apple notarized. Native acceptance passed for all five targets below. [Evidence and remaining gates](docs/VALIDATION.md).
 
-**Source development: 0.25.** The [locally qualified Windows candidate](qa/local-validation-0.25.json) adds a read-only build review: project-file measurements, free-space information, named settings and Godot tool guidance before creation. Early checks reject known runtime/source-copy disk shortfalls. It retains the [locally verified 0.24.1 window-fit improvements](qa/local-validation-0.24.1.json). The preceding 0.24 source adds an Examples chooser, corrective error guidance, redacted reports, packing improvements and patched build dependencies; its source/interface checks and all five native targets passed and its release remains a verified draft. These changes are not included in the public 0.23 downloads below. [0.24 draft qualification](qa/release-validation-0.24.json) · [Changes and open gates](docs/IMPROVEMENT_PROGRESS.md).
+**Source development: 0.26, Unsloppable.io rebrand.** Windows, macOS and Linux packaging now use the new product name and native icon assets. New branding alone does not certify new platform binaries: the public downloads below remain the qualified 0.23 Make App preview. The [locally qualified 0.25 Windows candidate](qa/local-validation-0.25.json) introduced a read-only build review, free-space information, named settings and Godot tool guidance. Version 0.26 retains those changes and the [0.24.1 window-fit improvements](qa/local-validation-0.24.1.json). [0.24 draft qualification](qa/release-validation-0.24.json) · [Changes and open gates](docs/IMPROVEMENT_PROGRESS.md).
 
 | Your computer | Download the app | Optional Codex / CLI / MCP bundle |
 | --- | --- | --- |
@@ -31,19 +35,19 @@ Already made a small app or game with Codex or another coding tool? Make App pac
 | Linux · Intel / AMD x64 | [AppImage · 152.9 MB](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Linux-x64.AppImage) | [Linux x64 bundle](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-x64.tar.gz) |
 | Linux · ARM64 | [AppImage · 154.2 MB](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Linux-arm64.AppImage) | [Linux ARM64 bundle](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Linux-arm64.tar.gz) |
 
-No GitHub account is needed. Choose the build matching your OS and processor. On Mac, extract the ZIP and open **Make App.app**. On Linux, allow the AppImage to run as a program. **Code → Download ZIP** contains source for developers; use the release downloads above to run the app. [Opening instructions and checksum verification](docs/GETTING_STARTED.md).
+No GitHub account is needed. Choose the build matching your OS and processor. On Mac, extract the ZIP and open **Unsloppable.io.app**. On Linux, allow the AppImage to run as a program. **Code → Download ZIP** contains source for developers; use the release downloads above to run the app. [Opening instructions and checksum verification](docs/GETTING_STARTED.md).
 
 <a id="start-here"></a>
 
 ## Create your first app
 
-1. **Open Make App** and choose a project folder, a supported entry file, or a saved Codex project.
-2. **Review the detected setup.** If several runnable targets exist, choose the app you want. Most supported projects need no Make App configuration.
-3. **Click Create app.** Make App prepares a temporary snapshot and saves a fresh app on your Desktop. Build/dependency scripts may run during this step; your source folder is preserved.
+1. **Open Unsloppable.io** and choose a project folder, a supported entry file, or a saved Codex project.
+2. **Review the detected setup.** If several runnable targets exist, choose the app you want. Most supported projects need no Unsloppable.io configuration.
+3. **Click Create app.** Unsloppable.io prepares a temporary snapshot and saves a fresh app on your Desktop. Build/dependency scripts may run during this step; your source folder is preserved.
 4. **Click Open app** to use it. For an optional startup check, use **Export → Check launch**; it opens and stops its own temporary test instance.
 5. **Click Download app** to save a shareable copy in Downloads. Upload that file manually wherever you distribute your app.
 
-Generated apps stay local and private. Make App does not create a Gumroad listing, upload a project, or publish a generated app automatically. Each recipient keeps their own application data. Review included source/assets and test your app before sharing.
+Generated apps stay local and private. Unsloppable.io does not create a Gumroad listing, upload a project, or publish a generated app automatically. Each recipient keeps their own application data. Review included source/assets and test your app before sharing.
 
 | Built on | Saved desktop app | File to distribute |
 | --- | --- | --- |
@@ -52,7 +56,7 @@ Generated apps stay local and private. Make App does not create a Gumroad listin
 | Linux x64 or ARM64 | `Your App.run` | The executable from **Download app** |
 | Static web output | A new folder of built public assets | Upload the folder to an HTTPS host |
 
-Build desktop apps on the matching OS and processor. Make App does not cross-compile arbitrary projects. Phones/tablets can use compatible hosted static web exports; native Android APK and iOS IPA export are not included.
+Build desktop apps on the matching OS and processor. Unsloppable.io does not cross-compile arbitrary projects. Phones/tablets can use compatible hosted static web exports; native Android APK and iOS IPA export are not included.
 
 <a id="languages-and-setup"></a>
 
@@ -74,7 +78,7 @@ Detection and standalone packaging are separate capabilities. The table describe
 | Godot 4 source | Temporary-copy export with a matching editor and templates; Windows headless evidence is recorded. Mac source packaging remains unqualified |
 | Ruby, Docker, Unity editor source | Detection does not establish standalone support: Ruby/Docker standalone packaging is unavailable; Unity needs a completed engine export |
 
-No Make App account or API key is required. Your project may still need its own credentials, servers, databases, OS libraries, GPU or hardware. Packaging and generated apps run under your account; use trusted projects. [Security](SECURITY.md) · [Privacy](PRIVACY.md).
+No Unsloppable.io account or API key is required. Your project may still need its own credentials, servers, databases, OS libraries, GPU or hardware. Packaging and generated apps run under your account; use trusted projects. [Security](SECURITY.md) · [Privacy](PRIVACY.md).
 
 ## Use it from Codex or another coding tool
 
@@ -88,8 +92,8 @@ For Claude Code, Cursor, VS Code/Copilot, Gemini CLI, OpenCode or a single Codex
 
 ```powershell
 # From the extracted Windows coding-tool bundle:
-& '.\Make App.cmd' inspect 'C:\Projects\My App'
-& '.\Make App.cmd' make 'C:\Projects\My App'
+& '.\Unsloppable.io.cmd' inspect 'C:\Projects\My App'
+& '.\Unsloppable.io.cmd' make 'C:\Projects\My App'
 ```
 
 CLI creation returns JSON with `downloadFile`. Without `--output`, it uses a fresh filename in the sibling **Make App Outputs** folder. It prepares the app without opening the finished application or publishing it. [Tool inputs, results and source entry points](docs/TECHNICAL_SPECIFICATIONS.md#coding-tool-contract).
@@ -120,7 +124,7 @@ Publisher signing, Apple notarization, broader clean-machine/library testing and
 
 ## Creator Kit and launch materials
 
-The app and starter source are free. The optional Windows Creator Kit organizes two runnable examples, three editable starters and practical guides. Its Gumroad listing is still a draft; no checkout URL is published here. Use the [free downloads above](#download-make-app) to get Make App now.
+The app and starter source are free. The optional Windows Creator Kit organizes two runnable examples, three editable starters and practical guides. Its Gumroad listing is still a draft; no checkout URL is published here. Use the [free downloads above](#download-make-app) to get Unsloppable.io now.
 
 The repository includes the latest [first-time buyer guide](marketing/QUICKSTART.md), [buyer FAQ](marketing/BUYER-FAQ.md), [draft listing](marketing/GUMROAD-LISTING.md), [launch copy](marketing/LAUNCH-COPY.md) and [campaign images with editable layouts](marketing/README.md). Private project exports and customer data are not included.
 

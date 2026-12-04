@@ -1,6 +1,9 @@
 /* Photographic skins use the source's artwork and blank control materials.
    Text, values, selected state and actions are native HTML. */
 .scene-art,.scene-dragbar,.scene-label,.scene-control,.scene-caption,.scene-brand-word{display:none}
+.scene-brand-icon{display:none}
+.scene-brand-icon[hidden]{display:none!important}
+:root[data-photo] .scene-brand-icon{display:block;position:absolute;object-fit:contain;padding:5px;border-radius:12px;background:var(--solid);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 #ffffff40}
 .detection{border:0;background:transparent;text-align:left;padding:0;font:inherit;cursor:pointer}
 .detection #detected{font-size:14px;line-height:1.6}
 .project-information{width:min(660px,calc(100% - 32px));max-height:calc(100dvh - 40px);padding:26px;border:1px solid var(--glass-border);border-radius:20px;background:var(--solid);color:var(--ink);box-shadow:0 20px 80px #0005}

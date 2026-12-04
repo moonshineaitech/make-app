@@ -1,4 +1,4 @@
-# Get started with Make App
+# Get started with Unsloppable.io
 
 [Download for your computer](../README.md#download-make-app) · [Technical specifications](TECHNICAL_SPECIFICATIONS.md) · [All documentation](README.md)
 
@@ -6,14 +6,14 @@
 
 Choose the converter for the computer doing the packaging. The optional coding-tool archive is for Codex, MCP and CLI use; it contains Node and the converter together. GitHub's source ZIP is for development.
 
-| Computer | Open Make App |
+| Computer | Open Unsloppable.io |
 | --- | --- |
-| Windows Intel/AMD x64 | Download and open `Make-App-Windows-x64.exe`. No Make App installer is required. |
-| Apple Silicon Mac | Extract `Make-App-macOS-arm64.zip`, then open `Make App.app`. Keep its complete bundle. |
-| Intel Mac | Extract `Make-App-macOS-x64.zip`, then open `Make App.app`. |
+| Windows Intel/AMD x64 | Download and open `Make-App-Windows-x64.exe`. No Unsloppable.io installer is required. |
+| Apple Silicon Mac | Extract `Make-App-macOS-arm64.zip`, then open `Unsloppable.io.app`. Keep its complete bundle. |
+| Intel Mac | Extract `Make-App-macOS-x64.zip`, then open `Unsloppable.io.app`. |
 | Linux x64 or ARM64 | Download the matching AppImage, allow it to execute as a program, then open it in a desktop session. |
 
-These are unsigned previews; macOS distribution is not Apple notarized. Follow your OS's normal approval flow only for a download you have verified and trust. On a managed computer, administrator policy may prevent opening it. Make App does not need you to disable OS protection globally.
+These are unsigned previews; macOS distribution is not Apple notarized. Follow your OS's normal approval flow only for a download you have verified and trust. On a managed computer, administrator policy may prevent opening it. Unsloppable.io does not need you to disable OS protection globally.
 
 To allow the Linux converter to execute, run the command matching the file you downloaded, then open that file:
 
@@ -28,25 +28,25 @@ The published Linux converter can also be invoked with `APPIMAGE_EXTRACT_AND_RUN
 
 ## Try a starter first
 
-In the **0.24 source/local preview**, click **Examples** in the shared toolbar, then **Start with Notes**. Make App creates and selects an editable copy in **Documents → Make App Starter Projects**. Click **Create app**, then **Open app**. Selecting that example again reopens your existing copy and keeps your edits. CSV Summary and Orbital Garden are also available; the game source needs Godot 4 and matching templates. This workflow does not upload anything.
+In the **0.24 source/local preview**, click **Examples** in the shared toolbar, then **Start with Notes**. Unsloppable.io creates and selects an editable copy in **Documents → Make App Starter Projects**. Click **Create app**, then **Open app**. Selecting that example again reopens your existing copy and keeps your edits. CSV Summary and Orbital Garden are also available; the game source needs Godot 4 and matching templates. This workflow does not upload anything.
 
 In the **0.25 source/local candidate**, open **Export** after choosing a project to see measured project files, available save/temp space and settings to review. A partial scan is labeled **at least**; it is not a prediction of the finished app's size. Values from settings files are not shown. Godot editor guidance appears here too. Creation checks known minimum storage needs before large preparation work; builds can require additional space for dependencies and outputs.
 
 The published **0.23 downloads** use the manual starter walkthrough below. Version 0.24 passed native qualification and remains a verified draft; its new chooser is not yet in these public downloads:
 
-New to packaging apps? Try Glass Notes before choosing your own project. It is a small notes app with text export; no Codex integration or Make App configuration file is required.
+New to packaging apps? Try Glass Notes before choosing your own project. It is a small notes app with text export; no Codex integration or Unsloppable.io configuration file is required.
 
-1. Download and open Make App for your computer using the app downloads above.
+1. Download and open Unsloppable.io for your computer using the app downloads above.
 2. On the repository page, choose **Code → Download ZIP**, then extract it. This separate ZIP supplies the example source, not the converter.
-3. In Make App, choose the extracted `examples/creator-kit/glass-notes` folder. Keep this source folder somewhere stable if you plan to rebuild it.
+3. In Unsloppable.io, choose the extracted `examples/creator-kit/glass-notes` folder. Keep this source folder somewhere stable if you plan to rebuild it.
 4. Click **Create app** and wait for the completion screen. Click **Open app**, write a note, then close the notes window.
-5. Click **Download app** to get your sharing file in Downloads. Open that file directly to use Notes again; you can close Make App.
+5. Click **Download app** to get your sharing file in Downloads. Open that file directly to use Notes again; you can close Unsloppable.io.
 
-**Expected result:** a separate notes app that can open without Make App or the original project folder. Saved notes stay in that computer's app storage; sharing the app file does not share your notes. Internet access may be needed while preparing the runtime.
+**Expected result:** a separate notes app that can open without Unsloppable.io or the original project folder. Saved notes stay in that computer's app storage; sharing the app file does not share your notes. Internet access may be needed while preparing the runtime.
 
 **Which action should I use?** Create app makes the file; Open app runs it normally; Download app saves a sharing copy. Check launch is an optional temporary test that deliberately closes its own instance.
 
-For the prepared Windows Creator Kit, extract the main kit ZIP and open `START-HERE.html`. Glass Notes is also supplied as a separate ready-to-run EXE. Its full Make App source ZIP is optional developer material. [Kit guide](../marketing/QUICKSTART.md).
+For the prepared Windows Creator Kit, extract the main kit ZIP and open `START-HERE.html`. Glass Notes is also supplied as a separate ready-to-run EXE. Its full Unsloppable.io source ZIP is optional developer material. [Kit guide](../marketing/QUICKSTART.md).
 
 ## 2. Choose your project
 
@@ -54,7 +54,7 @@ Use **Browse folder**, a saved Codex project, or **Projects → Choose file**. F
 
 For a browser game, choose its folder or a named HTML entry. For a completed native game, choose the executable with its neighbouring data. Use a dedicated folder: selecting one entry does not mean that only that file is bundled.
 
-Make App reads the setup first. Detection does not install dependencies or run the project. A library without an executable entry is not automatically an application. Most supported projects need no Make App config file; unusual entry points or unsupported frameworks may need a different project folder or build.
+Unsloppable.io reads the setup first. Detection does not install dependencies or run the project. A library without an executable entry is not automatically an application. Most supported projects need no Unsloppable.io config file; unusual entry points or unsupported frameworks may need a different project folder or build.
 
 ## 3. Create the desktop app
 
@@ -68,22 +68,22 @@ For Godot 4 source, install the matching editor and export templates. Installed 
 
 | Action | What happens |
 | --- | --- |
-| **Open app** | Starts the finished app normally. You can close Make App. |
+| **Open app** | Starts the finished app normally. You can close Unsloppable.io. |
 | **Check launch** | Starts its own temporary test instance, checks initial startup and stops that instance. It does not certify full functionality or gameplay. |
 | **Download app** | Saves your finished EXE, complete Mac app ZIP or Linux executable in Downloads. It uploads nothing. |
 | **Show saved app** | Reveals the original created output. The downloaded sharing copy is in Downloads. |
 
 The first normal launch verifies and extracts a writable copy into local app storage. It can take longer than later launches. Runtime and project files travel with supported exports; external services, credentials, OS libraries and hardware remain project requirements.
 
-You can also download an earlier export from **Views → Recent apps**. An unchanged saved download is reused. If a different file already has that name, Make App preserves it and uses a fresh name. Cancellation removes the partial copy and retains the original app.
+You can also download an earlier export from **Views → Recent apps**. An unchanged saved download is reused. If a different file already has that name, Unsloppable.io preserves it and uses a fresh name. Cancellation removes the partial copy and retains the original app.
 
 ## 5. Share your own app
 
-Use the file from **Download app**. Windows recipients get the EXE, Mac recipients extract the complete app ZIP, and Linux recipients get the executable `.run`. They need a compatible OS/processor, but do not need Make App, the plugin or your original project folder.
+Use the file from **Download app**. Windows recipients get the EXE, Mac recipients extract the complete app ZIP, and Linux recipients get the executable `.run`. They need a compatible OS/processor, but do not need Unsloppable.io, the plugin or your original project folder.
 
 Upload the finished file manually to Gumroad, your website or another host. Include the OS/CPU, your app's version, opening instructions and any external service/hardware requirements. Review the included code/assets and applicable licenses before distribution. Generated files include a project snapshot that recipients can extract; they are not source-code encryption.
 
-Make App does not upload your project, create a store listing, set a price or send your saved sessions with the app. Native signing, store packaging and your application's update mechanism remain separate tasks. [Distribution details](DISTRIBUTION.md).
+Unsloppable.io does not upload your project, create a store listing, set a price or send your saved sessions with the app. Native signing, store packaging and your application's update mechanism remain separate tasks. [Distribution details](DISTRIBUTION.md).
 
 ## Keep saves when rebuilding
 
@@ -95,7 +95,7 @@ For desktop-runtime exports, **Recent apps → App data** can open the profile, 
 
 ## Use a different design
 
-Click the Make App wordmark or press **Alt+T** to open the theme chooser. The twenty Original/Studio designs retain the same creation and download actions. Classic includes system, light and dark modes. Change spacing and motion under **Views → Preferences**; system reduced motion takes precedence.
+Click the Unsloppable.io wordmark or press **Alt+T** to open the theme chooser. The twenty Original/Studio designs retain the same creation and download actions. Classic includes system, light and dark modes. Change spacing and motion under **Views → Preferences**; system reduced motion takes precedence.
 
 **Alt+E** opens Export. **Alt+G** opens Views. **Ctrl/Cmd+K** opens project search. [Complete interface guide](INTERFACE.md).
 
@@ -112,14 +112,14 @@ The 0.24 source/local preview classifies creation errors and offers a relevant n
 | Finished app opens then closes | Distinguish normal **Open app** from the temporary **Check launch**. Check launch deliberately stops its own instance. For a normal launch failure, retain its error/log and report the project type. |
 | A saved app was moved | Open the app from its new location. In Recent apps use **Find moved app** to reconnect its receipt; choose the same export. No source-folder restoration is needed for current standalone exports. |
 | An old launcher needs the source folder | Regenerate it with the current converter; older source-linked launchers are not retroactively made standalone. |
-| A shared app needs an account/API/database | Supply the app's external requirements. Make App does not provide service accounts or bundle remote services. |
+| A shared app needs an account/API/database | Supply the app's external requirements. Unsloppable.io does not provide service accounts or bundle remote services. |
 | An export exceeds the Windows size limit | Reduce generated archives/unneeded project content or choose a smaller runnable folder. The single-file limit is 2 GiB. |
 | Web output is unavailable | Build the static frontend first, then choose the folder containing its built `index.html`. Host backend services separately. |
 | A web export will not install offline | Serve it over HTTPS; first load and service-worker setup need connectivity. Native files and arbitrary backends do not become phone apps. |
 | Coding-tool install fails | Extract the complete matching bundle, keep it in place, ensure Codex is installed for the global plugin route, and use the matching installer. [Codex help](CODEX.md). |
 | Linux app cannot open | Check execute permission, desktop session and Electron/project system-library errors. An AppImage/`.run` is not a promise that every Linux distribution is qualified. |
 
-When reporting a bug, include Make App version, OS and CPU, project/framework type, the action used, expected behavior and redacted error details. Do not attach private source, data backups, tokens or personal filesystem paths. [Open a bug report](https://github.com/moonshineaitech/make-app/issues/new?template=bug.yml).
+When reporting a bug, include Unsloppable.io version, OS and CPU, project/framework type, the action used, expected behavior and redacted error details. Do not attach private source, data backups, tokens or personal filesystem paths. [Open a bug report](https://github.com/moonshineaitech/make-app/issues/new?template=bug.yml).
 
 ## Verify a GitHub download
 

@@ -1,6 +1,6 @@
 ---
 name: run-project
-description: Create a native desktop app from a local software project, inspect its launch requirements, or export an existing static web build for phones and browsers using Make App.
+description: Create a native desktop app from a local software project, inspect its launch requirements, or export an existing static web build for phones and browsers using Unsloppable.io.
 ---
 
 Use `inspect_project` on the actual project root. If several executable targets exist, use the target clearly specified by the request; otherwise ask which program to launch. Libraries need a real executable consumer.
@@ -15,4 +15,4 @@ The complete plugin archive for the current OS includes the builder and Node. If
 
 ## Deliver the app file
 
-After desktop creation, return a clickable absolute-file link to downloadFile when supplied, otherwise executable. This is the user’s generated application, not the Make App converter. Windows/Linux files can be shared directly; the desktop builder supplies a ZIP of a complete Mac app for this route. Explain that recipients use a matching OS/CPU without the original project folder or Make App installation. Keep generated apps local and private. The user can manually upload their file to Gumroad or their own site; do not publish it or create a storefront unless specifically asked.
+After desktop creation, return a clickable absolute-file link to downloadFile when supplied, otherwise executable. This is the user’s generated application, not the Unsloppable.io converter. Windows/Linux files can be shared directly; the desktop builder supplies a ZIP of a complete Mac app for this route. Explain that recipients use a matching OS/CPU without the original project folder or Unsloppable.io installation. Keep generated apps local and private. The user can manually upload their file to Gumroad or their own site; do not publish it or create a storefront unless specifically asked.

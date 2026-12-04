@@ -24,12 +24,12 @@ function trustedDownload(asset) {
  try { const url = new URL(asset?.browser_download_url); return url.protocol === 'https:' && url.hostname === 'github.com' && url.pathname.startsWith('/moonshineaitech/make-app/releases/download/') ? url.href : null; } catch { return null; }
 }
 function renderDownloads(error = releaseError) {
- installInstruction.textContent=selectedBuild()==='windows-x64'?'Windows: open the EXE. Choose your project and save its app.':selectedBuild().startsWith('mac-')?'Mac: extract the ZIP and open Make App.app. Choose the build for your processor.':'Linux: make the AppImage executable, then open it. Choose x64 or ARM64 for your processor.';
+ installInstruction.textContent=selectedBuild()==='windows-x64'?'Windows: open the EXE. Choose your project and save its app.':selectedBuild().startsWith('mac-')?'Mac: extract the ZIP and open Unsloppable.io.app. Choose the build for your processor.':'Linux: make the AppImage executable, then open it. Choose x64 or ARM64 for your processor.';
  const native = document.getElementById('download-native'), plugin = document.getElementById('download-plugin'), status = document.getElementById('release-status');
  native.hidden = true; plugin.hidden = true;
  if (!releases) { status.textContent = error ? 'Public downloads could not be checked. Open GitHub releases for the latest available builds.' : 'Checking public releases…'; return; }
- const release = releases.find(item => !item.draft && !item.prerelease && item.assets?.some(asset => asset.name === builds[selectedBuild()].app)) || releases.find(item => !item.draft && item.assets?.some(asset => asset.name === builds[selectedBuild()].app));
- const appAsset = release?.assets.find(asset => asset.name === builds[selectedBuild()].app), pluginAsset = release?.assets.find(asset => asset.name === builds[selectedBuild()].plugin);
+ const release = releases.find(item => !item.draft && !item.prerelease && item.assets?.some(asset => [builds[selectedBuild()].app,builds[selectedBuild()].app.replace('Make-App-','Unsloppable-')].includes(asset.name))) || releases.find(item => !item.draft && item.assets?.some(asset => [builds[selectedBuild()].app,builds[selectedBuild()].app.replace('Make-App-','Unsloppable-')].includes(asset.name)));
+ const appAsset = release?.assets.find(asset => [builds[selectedBuild()].app,builds[selectedBuild()].app.replace('Make-App-','Unsloppable-')].includes(asset.name)), pluginAsset = release?.assets.find(asset => [builds[selectedBuild()].plugin,builds[selectedBuild()].plugin.replace('Make-App-','Unsloppable-')].includes(asset.name));
  const appUrl = trustedDownload(appAsset), pluginUrl = trustedDownload(pluginAsset);
  if (!appUrl) { status.textContent = 'The current preview is in maintainer review. Downloads will appear here when a build is published. You can explore the source now.'; return; }
  status.textContent = `${release.tag_name} · unsigned preview. Choose the converter, or the complete bundle for your coding tool.`;
@@ -68,7 +68,7 @@ window.addEventListener('message', event => {
  }
 });
 const agents = {
- codex:{context:'In your Codex chat',detail:'Plugin + run-project skill',note:'Install the Codex plugin, then open a new chat. Make App uses the current project.'},
+ codex:{context:'In your Codex chat',detail:'Plugin + run-project skill',note:'Install the Codex plugin, then open a new chat. Unsloppable.io uses the current project.'},
  claude:{context:'In your Claude Code chat',detail:'Project-scoped MCP connection',note:'Open Connect Coding Tool, choose Claude Code and select your project folder. No config to write.'},
  cursor:{context:'In your Cursor chat',detail:'Project-scoped MCP connection',note:'Open Connect Coding Tool, choose Cursor and select your project folder. Your existing settings stay in place.'},
  others:{context:'In your coding tool',detail:'Copilot · Gemini CLI · OpenCode',note:'Use the setup wizard for supported tools. Other local harnesses can use the generic MCP configuration or JSON CLI.'}

@@ -1,12 +1,12 @@
-# Distributing Make App
+# Distributing Unsloppable.io
 
-Make App is free, MIT-licensed desktop software. A website introduces the product; a file host or storefront delivers the downloads. The desktop converter runs locally and does not require a hosted Make App service.
+Unsloppable.io is free, MIT-licensed desktop software. A website introduces the product; a file host or storefront delivers the downloads. The desktop converter runs locally and does not require a hosted Unsloppable.io service.
 
 ## Your generated app: download, then upload manually
 
-Create your app and click **Download app**. That gives its owner a private EXE, complete Mac app ZIP or Linux executable. Upload that file yourself to Gumroad or your own host, with the supported OS/CPU, version, opening instructions and external requirements. Each buyer/recipient keeps their own app data. Make App does not publish generated apps, connect a seller account, set a price or manage customer payments.
+Create your app and click **Download app**. That gives its owner a private EXE, complete Mac app ZIP or Linux executable. Upload that file yourself to Gumroad or your own host, with the supported OS/CPU, version, opening instructions and external requirements. Each buyer/recipient keeps their own app data. Unsloppable.io does not publish generated apps, connect a seller account, set a price or manage customer payments.
 
-Distribution of Make App itself is separate: its public release assets contain the converter and original public fixtures, never private user projects. Keep private data backups off public download pages.
+Distribution of Unsloppable.io itself is separate: its public release assets contain the converter and original public fixtures, never private user projects. Keep private data backups off public download pages.
 
 ## Recommended launch
 
@@ -32,11 +32,11 @@ For Whop, use a digital-download/software product with the platform-specific arc
 
 ## Describe the product accurately
 
-Make App detects supported local project setups and creates standalone desktop apps containing their project snapshot, dependencies and required managed runtime or compiled artifact. Recipients do not need the original project folder or Make App. Share the single Windows EXE or Linux run file, or a ZIP of the complete macOS app bundle, for the matching OS and architecture. Windows single-file output is limited to 2 GB. Older source-linked launchers must be regenerated.
+Unsloppable.io detects supported local project setups and creates standalone desktop apps containing their project snapshot, dependencies and required managed runtime or compiled artifact. Recipients do not need the original project folder or Unsloppable.io. Share the single Windows EXE or Linux run file, or a ZIP of the complete macOS app bundle, for the matching OS and architecture. Windows single-file output is limited to 2 GB. Older source-linked launchers must be regenerated.
 
 Packaging may execute dependency/build scripts in a temporary snapshot. Dot-env and private key files are excluded. External services, credentials, hardware and OS libraries remain application requirements. Unsupported self-contained runtime combinations are refused; not every repository is supported. Static web export needs an existing static build and HTTPS hosting. Hosted-only coding tools need a local bridge or worker.
 
-State the unsigned preview status before download. Signing, macOS notarization, clean-machine testing and manual accessibility acceptance are separate release gates. Do not imply that passing CI is publisher certification or an OpenAI endorsement. No accounts, analytics, remote fonts or Make App API key are required by the application. Opening website downloads contacts GitHub's public release API.
+State the unsigned preview status before download. Signing, macOS notarization, clean-machine testing and manual accessibility acceptance are separate release gates. Do not imply that passing CI is publisher certification or an OpenAI endorsement. No accounts, analytics, remote fonts or Unsloppable.io API key are required by the application. Opening website downloads contacts GitHub's public release API.
 
 ## Other channels
 

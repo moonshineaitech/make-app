@@ -1,6 +1,6 @@
 # Platforms and output formats
 
-Make App separates the computer that builds/launches a desktop project from devices that consume a hosted web export.
+Unsloppable.io separates the computer that builds/launches a desktop project from devices that consume a hosted web export.
 
 | Target | Converter | Generated desktop output | Verification target |
 | --- | --- | --- | --- |
@@ -11,11 +11,11 @@ Make App separates the computer that builds/launches a desktop project from devi
 | Linux ARM64 | AppImage | Executable `.run` | Native matrix runner |
 | iOS / iPadOS / Android / ChromeOS / other browser devices | Desktop converter not available | Hosted static web exports | Chromium responsive and offline checks passed; physical devices not certified |
 
-Desktop output includes the project snapshot, dependencies and a managed runtime or compiled build. It does not require the original folder or Make App on the recipient computer. The recipient must use a compatible OS and architecture. **Download app** prepares a ZIP of the complete macOS .app bundle; Windows .exe and Linux .run outputs travel as individual files. Generated apps remain private local files until their owner uploads or shares them. External APIs, credentials, OS libraries, services and hardware remain application requirements.
+Desktop output includes the project snapshot, dependencies and a managed runtime or compiled build. It does not require the original folder or Unsloppable.io on the recipient computer. The recipient must use a compatible OS and architecture. **Download app** prepares a ZIP of the complete macOS .app bundle; Windows .exe and Linux .run outputs travel as individual files. Generated apps remain private local files until their owner uploads or shares them. External APIs, credentials, OS libraries, services and hardware remain application requirements.
 
 ## Web exports
 
-Choose a folder with an existing static build. Make App looks for `index.html` in the chosen folder and common output directories. It exports public asset file types, adds web-app installation metadata and icons, and registers a service worker scoped to that deployment. The cache is isolated by the registration scope. Only preselected static assets are cached; private API responses are not added to the offline cache.
+Choose a folder with an existing static build. Unsloppable.io looks for `index.html` in the chosen folder and common output directories. It exports public asset file types, adds web-app installation metadata and icons, and registers a service worker scoped to that deployment. The cache is isolated by the registration scope. Only preselected static assets are cached; private API responses are not added to the offline cache.
 
 Upload the folder to an HTTPS static host. On compatible browsers, install it using the browser menu or home-screen action. First load and external services need network access. Offline reload is available after installation of the service worker. Opening files with `file://` is not an install/deployment method. Browser installation details are described by [MDN](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable).
 

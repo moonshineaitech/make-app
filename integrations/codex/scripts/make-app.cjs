@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 const path = require('node:path');
-const help = `Make App — local apps from any coding tool
+const help = `Unsloppable.io — local apps from any coding tool
 
   make-app inspect [project] [--target NAME]
   make-app make [project] [--format desktop|web] [--output PATH] [--target NAME]
@@ -38,7 +38,7 @@ async function wizard() {
   const { adapters } = require('./harnesses.cjs'), ids = Object.keys(adapters);
   const terminal = require('node:readline/promises').createInterface({ input: process.stdin, output: process.stdout });
   try {
-    process.stdout.write('Connect Make App to a coding tool\n\n' + ids.map((id, i) => `${i + 1}. ${adapters[id].name}`).join('\n') + '\n\n');
+    process.stdout.write('Connect Unsloppable.io to a coding tool\n\n' + ids.map((id, i) => `${i + 1}. ${adapters[id].name}`).join('\n') + '\n\n');
     const id = ids[Number((await terminal.question('Coding tool number: ')).trim()) - 1];
     if (!id) throw new Error('Choose a listed coding tool.');
     const project = (await terminal.question('Project folder (absolute path): ')).trim().replace(/^"(.*)"$/, '$1');

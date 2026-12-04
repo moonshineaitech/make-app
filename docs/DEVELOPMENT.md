@@ -4,7 +4,7 @@
 
 ## Choose source or a finished download
 
-Use [release downloads](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0) to run Make App. GitHub's **Code → Download ZIP** is source and does not contain the finished converter or complete plugin runtime. Native binaries belong in Releases, not commits.
+Use [release downloads](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0) to run Unsloppable.io. GitHub's **Code → Download ZIP** is source and does not contain the finished converter or complete plugin runtime. Native binaries belong in Releases, not commits.
 
 For development, use Node.js 24 and the checked-in npm lockfiles. The root package declares Node >=22.12.0; CI uses 24. Rust is required for native helpers. Windows build scripts can prepare a private Rust toolchain; Unix scripts use installed `rustc`. Host build tools, and Python/C++ prerequisites for native terminal components where applicable, may also be required. Linux graphical acceptance needs a desktop session or Xvfb.
 
@@ -80,7 +80,7 @@ The browser preview uses clearly labeled sample projects. It cannot package real
 | `.github/` | Pinned workflows, issue forms and contribution template |
 | `PUBLIC_SOURCE_MANIFEST.json` | Source-file size/hash inventory, excluding itself; not a signing certificate |
 
-The package name and some internal paths still use **AppDock**, the earlier implementation name. The public product is **Make App**; do not rename persistent app-data paths casually.
+The package name and some internal paths still use **AppDock**, the earlier implementation name. The public product is **Unsloppable.io**; do not rename persistent app-data paths casually.
 
 ## Integration development
 

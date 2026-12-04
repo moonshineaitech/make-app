@@ -1,6 +1,6 @@
 {
   "name": "appdock",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "description": "Create desktop apps and installable web exports from local projects",
   "author": "GoldRock AI",
   "license": "MIT",
@@ -46,7 +46,7 @@
   },
   "build": {
     "appId": "ai.goldrock.makeapp",
-    "productName": "Make App",
+    "productName": "Unsloppable.io",
     "directories": {
       "output": "release"
     },
@@ -74,11 +74,11 @@
     },
     "portable": {
       "unpackDirName": true,
-      "artifactName": "Make-App-${version}-Windows.exe"
+      "artifactName": "Unsloppable-${version}-Windows.exe"
     },
     "compression": "normal",
     "nsis": {
-      "artifactName": "Make-App-${version}-Setup.exe",
+      "artifactName": "Unsloppable-${version}-Setup.exe",
       "oneClick": false,
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
@@ -91,14 +91,16 @@
         "dmg",
         "zip"
       ],
-      "category": "public.app-category.developer-tools"
+      "category": "public.app-category.developer-tools",
+      "icon": "src/brand/unsloppable.icns"
     },
     "linux": {
       "target": [
         "AppImage",
         "deb"
       ],
-      "category": "Development"
+      "category": "Development",
+      "icon": "src/pwa-icons/icon-512.png"
     },
     "extraResources": [
       {
@@ -132,7 +134,8 @@
     "npmRebuild": false,
     "asarUnpack": [
       "node_modules/node-pty/**"
-    ]
+    ],
+    "executableName": "Make App"
   },
   "dependencies": {
     "@xterm/addon-fit": "0.11.0",
