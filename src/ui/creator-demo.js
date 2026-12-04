@@ -18,6 +18,7 @@
     async capabilities(){return{name,extension,platform,arch:'x64',supported:true,version:'0.22.0 preview',targets,crossCompilation:false};},
     async checkOutput(){await delay(300);return{status:'preview',detail:'No local app was run. Use the desktop converter to check an actual export.'};},onCheckProgress(){},async outputs(){return[];},async clearOutputs(){},
     async guide(section){if(section==='downloads'){if(parent!==window)parent.postMessage({type:'make-app:download'},location.origin);else location.href='../#download';return;}window.open('https://github.com/moonshineaitech/make-app','_blank','noopener,noreferrer');},
+    async starters(){return [{id:"glass-notes",name:"Glass Notes",description:"A small local notes app with text export.",requirements:"Recommended first app. No project dependencies."},{id:"csv-summary",name:"CSV Summary",description:"A Python report from a sample CSV.",requirements:"Creation may prepare a Python runtime."},{id:"orbital-garden",name:"Orbital Garden",description:"A small game with a saved best score.",requirements:"Source creation needs Godot 4 and matching export templates."}];},
     async projects(){return samples.map(sample=>({name:sample.name,path:sample.path}));},
     async initial(){return samples[0].path;},
     async choose(kind){if(kind==='file')return samples[0].path+'/game.html';return samples[(samples.findIndex(sample=>sample.path===document.getElementById('source').value)+1)%samples.length].path;},

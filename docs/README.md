@@ -17,6 +17,7 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 | Build from source or find the relevant module | [Development and repository map](DEVELOPMENT.md) |
 | Verify the current binaries and remaining gates | [Validation evidence](VALIDATION.md), [release hashes](../qa/release-validation-0.23.json), [quality gates](QUALITY_GATES.md) |
 | Read changes by version | [Release notes](RELEASE_NOTES.md) |
+| Track dependability improvements and remaining acceptance gaps | [Implementation and evidence ledger](IMPROVEMENT_PROGRESS.md) |
 | Produce an independently qualified binary release | [Releasing](RELEASING.md) |
 | Share/sell files or mirror the converter | [Distribution](DISTRIBUTION.md) |
 | Review privacy, security or licensing | [Privacy](../PRIVACY.md), [security](../SECURITY.md), [notices](../THIRD_PARTY_NOTICES.md), [MIT license](../LICENSE) |

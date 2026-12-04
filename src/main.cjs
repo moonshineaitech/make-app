@@ -186,6 +186,9 @@ ipcMain.handle('creator',async(event,method,payload)=>{
  if(method==='export-tools')return require('./export-tools.cjs').read(exportToolsRoot);
  if(method==='choose-export-tool'){if(creatorBusy)throw Error('Finish or cancel the current operation first.');if(!['godotEditor','godotTemplate'].includes(payload?.key))throw Error('Choose a supported export tool.');const result=await dialog.showOpenDialog(creator,{title:payload.key==='godotEditor'?'Choose the Godot 4 editor executable':'Choose the matching Godot release export template',properties:['openFile']});if(result.canceled)return{cancelled:true};return{tools:await require('./export-tools.cjs').choose(exportToolsRoot,payload.key,result.filePaths[0])};}
  if(method==='capabilities')return require('./platform.cjs').capabilities();
+ if(method==='starters')return require('./starter-projects.cjs').list();
+ if(method==='explain-failure')return require('./creator-diagnostics.cjs').explain({...payload,version:app.getVersion()});
+ if(method==='create-starter'){if(creatorBusy)throw Error('Finish or cancel the current operation first.');creatorBusy=true;creatorController=new AbortController();try{creatorPendingOperation=require('./starter-projects.cjs').create(payload?.id,{destinationRoot:path.join(app.getPath('documents'),'Make App Starter Projects'),signal:creatorController.signal});return await creatorPendingOperation;}finally{creatorPendingOperation=null;creatorBusy=false;creatorController=null;}}
  if(method==='cancel'){creatorController?.abort(new Error('Creation cancelled.'));return;}
  if(method==='initial')return pendingProject;
  if(method==='projects')return managed.codexProjects();

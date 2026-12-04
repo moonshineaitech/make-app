@@ -28,6 +28,10 @@ The published Linux converter can also be invoked with `APPIMAGE_EXTRACT_AND_RUN
 
 ## Try a starter first
 
+In the **0.24 source/local preview**, click **Examples** in the shared toolbar, then **Start with Notes**. Make App creates and selects an editable copy in **Documents → Make App Starter Projects**. Click **Create app**, then **Open app**. Selecting that example again reopens your existing copy and keeps your edits. CSV Summary and Orbital Garden are also available; the game source needs Godot 4 and matching templates. This workflow does not upload anything.
+
+The published **0.23 downloads** use the manual starter walkthrough below until a newer native release is qualified:
+
 New to packaging apps? Try Glass Notes before choosing your own project. It is a small notes app with text export; no Codex integration or Make App configuration file is required.
 
 1. Download and open Make App for your computer using the app downloads above.
@@ -94,6 +98,8 @@ Click the Make App wordmark or press **Alt+T** to open the theme chooser. The tw
 **Alt+E** opens Export. **Alt+G** opens Views. **Ctrl/Cmd+K** opens project search. [Complete interface guide](INTERFACE.md).
 
 ## Troubleshooting
+
+The 0.24 source/local preview classifies creation errors and offers a relevant next action. **Copy redacted report** copies a bounded support report with known environment secrets and local paths removed; review it before sharing because arbitrary application output can contain other sensitive information. Choosing Godot settings opens the existing Export controls; it does not install or execute the editor automatically.
 
 | Problem | Next action |
 | --- | --- |

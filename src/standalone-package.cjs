@@ -1,9 +1,9 @@
 const fs=require('node:fs/promises'),path=require('node:path'),os=require('node:os'),crypto=require('node:crypto');
 const archive=require('./bundle-archive.cjs');
 const skipped=new Set(['.git','.hg','.svn','.cache','.turbo','.vercel','.wrangler','.pnpm-store','.data','.appdock','.tools','.agents','.codex','.claude','.cursor','.canvas','.godot','__pycache__','.venv','venv','coverage','test-results','playwright-report']);
-function support(record){
+function support(record,{platform=process.platform}={}){
  const requirements=record.plan?.requirements||[],node=!!record.nodeMajor||requirements.some(r=>['node','npm','pnpm','yarn'].includes(r)),compiled=['rust','go','c','cpp','cmake','dotnet','java'].includes(record.adapter),python=record.adapter==='python'||requirements.includes('python');
- if(record.adapter==='godot')return{supported:true,reason:'Godot source is exported in a temporary copy before packaging its desktop build.'};
+ if(record.adapter==='godot')return platform==='darwin'?{supported:false,reason:'Godot source export for macOS is not qualified. Choose a completed .app game build instead.'}:{supported:true,reason:'Godot source is exported in a temporary copy before packaging its desktop build.'};
  if(record.kind==='url')return{supported:false,reason:'Choose the website’s local project folder to include its files.'};
  if(requirements.includes('docker'))return{supported:false,reason:'This project needs a Docker engine. A standalone desktop export cannot include that external service.'};
  if(requirements.includes('Unity'))return{supported:false,reason:'This is a game editor project. Export a desktop build from '+(requirements.includes('godot')?'Godot':'Unity')+', then choose the exported game folder in Make App. Its executable and neighbouring game data will be included. Editor projects do not yet have a standalone build adapter.'};

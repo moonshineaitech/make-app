@@ -2,6 +2,7 @@
 (function(scope){
  function explain(s){
   if(s.failure?.operation==='choose')return{title:'The file picker could not open.',copy:s.failure.message,label:'Choose a game or app file',action:'file'};
+  if(s.failure?.recovery){const r=s.failure.recovery;return{title:r.title,copy:r.message+'\n\n'+r.nextAction,label:r.label,action:r.action};}
   if(s.failure)return{title:s.failure.operation==='open'?'The saved app could not open.':'Your app could not be created.',copy:s.failure.message,label:s.failure.operation==='open'?'Create a fresh app':'Try again',action:'recreate'};
   if(!s.source?.trim())return{copy:'Choose the folder containing your project or game files, or choose its HTML file, script or exported game executable.',label:'Choose a project folder',action:'choose'};
   if(!s.platform)return{copy:'Make App is still checking this computer. Try again in a moment.',label:'Check again',action:'retry'};

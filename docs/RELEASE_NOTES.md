@@ -1,3 +1,17 @@
+# Make App 0.24 — local candidate: easier first use and recovery
+
+Public downloads remain the independently qualified 0.23 preview until a new release passes its own native gates. This source/local candidate adds:
+
+- **Examples:** choose Glass Notes, CSV Summary or Orbital Garden inside the app. An editable project is created in Documents, selected automatically and reused without overwriting edits.
+- **Useful failure recovery:** specific explanations for missing Godot tools, dependency conflicts, network/access/disk problems, unsupported exports and oversized files, with relevant corrective actions.
+- **Copy redacted report:** bounded diagnostics remove known environment secrets and local paths; users still review before sharing.
+- **Small-file packing:** bounded buffered reads preserve the archive format and integrity/change checks. A scoped 4,000-module fixture was about 11% faster at the median on one Windows host; output bytes were identical.
+- **Earlier compatibility guidance:** unsupported Mac Godot source is refused before export starts. Completed native builds keep their supported path.
+
+The approved twenty Aero designs and Classic remain intact. The new chooser passed 42 layouts; final native and real-project results retain their exact Windows/binary scope. See the [implementation ledger](IMPROVEMENT_PROGRESS.md) and [validation record](VALIDATION.md). Signing, other-target qualification, independent users/security review and manual accessibility remain open.
+
+---
+
 # Make App 0.23 — your app, ready to download
 
 Generated apps are private local files. Nothing is automatically published.

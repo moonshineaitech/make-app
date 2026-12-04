@@ -1,0 +1,32 @@
+# Dependability work
+
+This is an implementation and evidence ledger, not a claim of a perfect product. The objective is a dependable local project-to-app tool. Published 0.23 downloads retain their own qualification; 0.24 is a local Windows candidate until its separate release gates pass.
+
+## 0.24 changes
+
+| Area | Change | Evidence / remaining work |
+| --- | --- | --- |
+| First use | Examples opens three included starters; choosing one creates an editable project in Documents / Make App Starter Projects and selects it. Reopening preserves edits and reuses its folder. | Native creator acceptance passed on the first 0.24 build; final candidate qualification is recorded separately. |
+| Recovery | Classified build failures explain the cause and offer relevant actions, including Godot SDK settings, output options or a different project. | Regression coverage and native Godot corrective-action acceptance. |
+| Private support reports | Copy redacted report removes known environment secrets and local source/home/temp paths. Reports include bounded output and a reminder to review before sharing. | Secret, credential, path-variant and request-bound tests. Redaction is not a guarantee that arbitrary application output is safe. |
+| Packing | Bounded reads replace per-file streams for files up to 256 KiB; larger assets remain streamed. File-change checks and archive format are preserved. | Six alternating fixture runs produced byte-identical archives. A 4,000-small-module fixture on one Windows host had median 2,885 ms before and 2,558 ms after; about 11% less time. A real-project test ran concurrently. This is not a whole-app speed claim. |
+| Compatibility | macOS Godot source is rejected during support inspection, before an expensive source export. Completed builds retain their supported path. | Host-specific unit coverage. Native Mac source packaging is still unqualified. |
+| Continued opening | Optional native test observation can watch a web app remain usable before stopping that test's own instance. | Bounded real-project acceptance; full workflows, gameplay and authenticated services remain separate. |
+
+The current 0.24 source passed 150 regression tests with one platform-specific skip and all 20 integration tests. The first packaged candidate separately passed native creator acceptance. Shared controls passed twenty themes; the new chooser passed 42 layouts across twenty Aero designs plus Classic, with no automated accessibility violations. Final binary hashes and qualification belong in the versioned validation record, not inferred from source tests.
+
+An existing TypeScript web/server project was exported with the first candidate and its page/local storage worked in an isolated receiving profile with bundled Node and runtime downloads blocked. The source fingerprint remained unchanged. This does not validate molecular workflows, cloud authentication or every app feature.
+
+## Gates still open
+
+- Observe independent first-time users completing creation and sharing without assistance.
+- Publisher signing, Apple notarization and OS trust acceptance.
+- Native qualification of each new binary on its claimed target; one local Windows run does not certify other OSes.
+- A wider real-project corpus with explicit framework/OS success rates and actionable prerequisite checks.
+- Smaller desktop-runtime exports and broader low-spec performance measurements.
+- Crash, disk-pressure and interrupted-operation recovery coverage.
+- Manual screen-reader, high-DPI and physical-device acceptance.
+- Independent security review and a maintained dependency-response process.
+- A defined seller support policy and validated customer demand.
+
+The [quality gates](QUALITY_GATES.md) remain the full checklist. A successful automated run does not close unrelated gates.
