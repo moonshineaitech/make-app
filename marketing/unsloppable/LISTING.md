@@ -8,7 +8,7 @@ Your desktop export includes a project snapshot and its supported runtime, depen
 
 ## What you receive
 
-- **Unsloppable.io 0.26 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
+- **Unsloppable.io 0.27 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
 - **Three editable starter projects:** Glass Notes, Orbital Garden and CSV Summary. These are source projects you can select in the converter, learn from and change. They are not promised as separate prebuilt game EXEs in this kit.
 - **Full source archive:** the same MIT-licensed tool source, including documentation and dependency notices. Dependencies retain their own licenses.
 - **A beginner walkthrough:** start with a supplied project, create an app, find the saved file and try it from another folder.
@@ -34,7 +34,7 @@ Use the desktop app by itself. Optional independent CLI/MCP and coding-tool inte
 
 ## Compatibility and limits
 
-**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. New 0.26 Mac/Linux binaries are not qualified or included in this Windows kit. Earlier qualified public downloads retain the Make App name.
+**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. New 0.27 Mac/Linux binaries are not qualified or included in this Windows kit. Earlier qualified public downloads retain the Make App name.
 
 Recognized packaging paths include JavaScript/TypeScript, Python, Rust, Go, Java, .NET, supported C/C++ workflows, local browser assets and completed native game builds. Recognition is not a guarantee for every framework, native extension or SDK combination. Libraries need a runnable entry point. Ruby and Docker are not standalone export paths.
 

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "compiledRustGUIFixture": true,
+  "nativeWindowObserved": true,
+  "sourceHiddenBeforeLaunch": true,
+  "exportRelocated": true,
+  "compilerAbsentFromRecipientPath": true,
+  "literalArgumentPreserved": true,
+  "appDataWritable": true,
+  "cleanExit": true,
+  "sourceUnchanged": true,
+  "identityReused": true,
+  "nativeBytes": 1655765,
+  "fullRuntimeBytes": 158199303,
+  "savedBytes": 156543538,
+  "runnerKind": "native",
+  "scope": "Purpose-built Windows API GUI fixture, not a user Rust project or broad framework qualification."
+}

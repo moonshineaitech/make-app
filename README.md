@@ -25,6 +25,8 @@ Already made a small app or game with Codex or another coding tool? Unsloppable.
 
 **Current release: [0.23.0](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0), public preview.** Builds are unsigned; Mac builds are not Apple notarized. Native acceptance passed for all five targets below. [Evidence and remaining gates](docs/VALIDATION.md).
 
+**Windows native-export fix in 0.27:** small-runner GUI/game exports produced by versions 0.22–0.26 could close immediately during a normal launch. Their short startup probe did not cover the failing wait path. Rebuild affected app files with the corrected 0.27 converter; updating the converter alone cannot change an EXE already shared. This issue concerns the small native runner, not every Electron-based export. [Fix and qualification scope](docs/NATIVE_EXPORTS.md).
+
 **Source development: 0.26, Unsloppable.io rebrand.** The [local Windows qualification](qa/local-validation-0.26.json) passed creation, downloading, standalone opening, launch checks, recent apps and window controls; all 401 packaged runtime/template/assets matched source. Windows, macOS and Linux packaging use the new name and native icon assets. New branding alone does not certify new Mac/Linux binaries: the public downloads below remain the qualified 0.23 Make App preview. Version 0.26 retains the [0.25 build review](qa/local-validation-0.25.json) and [0.24.1 window-fit improvements](qa/local-validation-0.24.1.json). [Rebrand compatibility](docs/REBRAND.md) · [Gumroad drafts](marketing/unsloppable/README.md) · [0.24 draft qualification](qa/release-validation-0.24.json).
 
 | Your computer | Download the app | Optional Codex / CLI / MCP bundle |

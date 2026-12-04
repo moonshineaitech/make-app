@@ -1,3 +1,14 @@
+# Unsloppable.io 0.27 — native app lifetime and smaller compiled exports
+
+- Fixed normal Windows native-export launches closing immediately: the process-supervisor control pipe now remains open until the actual application exits. Existing affected app files require rebuilding.
+- Select the small runner after compilation, allowing eligible compiled GUI projects to omit the converter runtime. Retain the desktop runtime for console output, terminals, settings, environment, services, limits and hooks.
+- Unsupported small-runner launch plans fall back to the desktop runtime; source development also finds the renamed Unsloppable executable template.
+- Added a regression for normal launch and natural exit without startup-test flags, plus explicit runtime-selection coverage. Native test receipts recognize both old and new brand prefixes.
+
+This remains an unsigned Windows preview. New macOS/Linux binaries, signed release and broad framework qualification remain separate gates. [Details](NATIVE_EXPORTS.md).
+
+---
+
 # Unsloppable.io 0.26 — identity and Creator Kit draft
 
 - Make App is now Unsloppable.io, with a new glass U logo and Windows, macOS, Linux, web and coding-tool icon assets.
