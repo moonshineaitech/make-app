@@ -33,3 +33,5 @@ Encrypted updates use a temporary private file and atomic replacement. A corrupt
 Configured status and setting names can be displayed; stored values are not read back into form inputs. The native menu and the local settings document have scoped IPC. Project pages and unrelated windows cannot use that settings channel. Entered values are redacted from supported controller logs and support reports; this is not a guarantee against arbitrary app code displaying or transmitting its own credentials.
 
 [Identity and data](APP_DATA.md) · [Build/source checks](SOURCE_REVIEW.md) · [Quality gates](QUALITY_GATES.md)
+
+The native menu uses the macOS application-menu API and retains Edit/Window roles there; Windows and Linux use their window menu. Dock activation can reopen a closed standalone window. Platform dispatch is source-tested; new native Mac/Linux binaries are not qualified by Windows checks. [Electron menu API](https://www.electronjs.org/docs/latest/api/menu).
