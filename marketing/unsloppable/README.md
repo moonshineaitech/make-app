@@ -4,6 +4,7 @@ Current branding and Gumroad drafts live here. Earlier Make App campaign materia
 
 - [Editable image studio](campaign.html): eight 1280 × 720 covers and a 1000 × 1000 thumbnail. Render with Electron using `render.cjs`; source captures are labeled sample-project interface previews.
 - [Listing](LISTING.md), [Gumroad fields and launch copy](GUMROAD-FIELDS.md), [buyer welcome](WELCOME.md).
+- [Buyer FAQ](BUYER-FAQ.md) and [ready-to-post launch copy](LAUNCH-COPY.md).
 - `images/`: upload-ready carousel and thumbnail.
 - `assets/`: original generated lagoon artwork and current interface captures.
 - `RENDER-VERIFICATION.json`: image dimensions, image loading, text bounds and brand layout checks.

@@ -780,9 +780,19 @@
       "sha256": "3c95824a15a62d14ed2895479814a476b4c3c24a7e08a59d55ab243891d2faea"
     },
     {
+      "path": "marketing/unsloppable/BUYER-FAQ.md",
+      "bytes": 2842,
+      "sha256": "5595c8df68a459d9f0cfea15135e9a9d907c8634d0affac08778c056e93fdbb2"
+    },
+    {
       "path": "marketing/unsloppable/GUMROAD-FIELDS.md",
       "bytes": 3232,
       "sha256": "295d20b5325d92c7716802c1ece54bedd8e0892a2ba106e7a9188f7384504aac"
+    },
+    {
+      "path": "marketing/unsloppable/LAUNCH-COPY.md",
+      "bytes": 2234,
+      "sha256": "3ac8b05f3150f9496a4e320e4e66dbe90599ddc44011156f01dba836942e857e"
     },
     {
       "path": "marketing/unsloppable/LISTING.md",
@@ -791,8 +801,8 @@
     },
     {
       "path": "marketing/unsloppable/README.md",
-      "bytes": 2252,
-      "sha256": "f139a07d4642dec1f1eaf20d09db3d69e23c8bedd11d684c94fc6232725aa84a"
+      "bytes": 2329,
+      "sha256": "4dafcbd21193a5dea9325acd554da1471cdd7fad3bf863c98b83216445f6b11d"
     },
     {
       "path": "marketing/unsloppable/RENDER-VERIFICATION.json",
@@ -1076,8 +1086,8 @@
     },
     {
       "path": "scripts/build-site.cjs",
-      "bytes": 1909,
-      "sha256": "3e89b9bd8d1c7ee98ed4b53b46b279f0a3a79c426d2bc38414bedc3fd6a589b3"
+      "bytes": 2016,
+      "sha256": "23a47dd6bcad839e1777eb6511929d23847473d7ac050e4eaf59fac66e25e404"
     },
     {
       "path": "scripts/check-public-source.cjs",
