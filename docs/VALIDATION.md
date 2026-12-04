@@ -1,3 +1,13 @@
+# Unsloppable.io 0.30 compact receiver qualification
+
+The [local Windows EXE](../qa/local-validation-0.30.json) passed creator creation/rebuild/download/open checks, stable identity, saved data and window controls; 418 packaged runtime/template/assets matched source. The source suite passed 207 tests with one POSIX skip, and all 20 integration tests passed. The earlier sandbox attempt could not create junctions or complete a native process probe; the authoritative rerun used native Windows access.
+
+The [controlled size comparison](../qa/compact-exports-0.30.json) used identical project data and identity: 140.4 MB full-runtime Notes export versus 114.6 MB receiver export, an 18.4% reduction. The creator is larger once because it contains both runtimes. The packed receiver excludes creator art/views/examples, retains controls/fonts and passed [four light/dark settings layouts](../qa/receiver-settings-0.30.json) plus native encryption, recovery and IPC-scope checks. The full creator UI inherits the unchanged 0.29.2 branding/theme layout evidence.
+
+The [source-unavailable credential fixture](../qa/recipient-export-0.30.json) passed three recipient launches, real menu restarts, saved-data retention, encrypted reuse and session expiration with runtime downloads blocked. Its [intentional failed launch](../qa/recipient-failure-0.30.json) confirmed redaction of synthetic values in visible and persisted diagnostics.
+
+[Real-project checks](../qa/real-projects-0.30.json) cover a TypeScript/server app page, local storage, settings, bounded continued opening and a warm full-runtime-to-receiver profile update; a real Godot source export passed headless startup with the small runner. Both source fingerprints stayed unchanged during creation. Provider authentication, complete application workflows, gameplay, clean physical devices, manual accessibility, signing and new Mac/Linux qualification remain open. No public binary release, website or Gumroad listing was published; no GitHub Actions were dispatched for this change.
+
 # Unsloppable.io 0.29.1 local Windows hardening
 
 The [0.29.1 Windows qualification](../qa/local-validation-0.29.1.json) matched all 413 packaged runtime/template/assets and passed creation, rebuild, download, opening and saved-data retention. Its [standalone receiver](../qa/recipient-export-0.29.1.json) passed three launches with original source unavailable: required setup, real menu restarts, encrypted reuse and session expiration. An [intentional failed launch](../qa/recipient-failure-0.29.1.json) confirmed redaction in the returned error, saved library error and run receipt. The source suite passed 200 tests with one POSIX skip; all 20 integration tests passed.

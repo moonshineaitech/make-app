@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "version": "0.30.0",
+  "converter": {
+    "bytes": 241878324,
+    "sha256": "b174f96e25de1b162dbe9412fad2eb12cfb8fa035e4964676f594969e62a03be",
+    "sourceCommit": "0f60a5f03f70423fd6808681a44732918e4f9c77"
+  },
+  "projects": [
+    {
+      "type": "Real TypeScript/server application",
+      "bytes": 471482542,
+      "runtimeVariant": "receiver",
+      "sourceUnchanged": true,
+      "priorIdentityRetained": true,
+      "pageStorageAndSettingsPassed": true,
+      "observedOpenMilliseconds": 15000,
+      "warmFullRuntimeToReceiverDataRetained": true,
+      "scope": "Real application page and local storage in an isolated receiving profile, with bundled runtime; not molecular-workflow or authenticated-service validation."
+    },
+    {
+      "type": "Real Godot source project",
+      "bytes": 130425844,
+      "runtimeVariant": "native",
+      "sourceUnchanged": true,
+      "priorIdentityRetained": true,
+      "headlessStartup": "passed",
+      "scope": "Real Godot source export and headless process startup/shutdown; not a gameplay playtest."
+    }
+  ],
+  "privateAppsPublished": false,
+  "fullWorkflowsOrGameplayQualified": false,
+  "currentMacLinuxQualified": false
+}

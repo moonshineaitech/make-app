@@ -2,6 +2,7 @@ const fs=require('node:fs/promises'),path=require('node:path'),{randomUUID}=requ
 const root=path.resolve(__dirname,'..'),pkg=require('../package.json'),receiver=require('../src/receiver-template.cjs');
 function plan(args=[],platform=process.platform,arch=process.arch){
  const hostArch=arch;if(args.includes('--universal'))throw Error('Build each supported CPU separately.');
+ if(new Set(args.filter(a=>['--x64','--arm64'].includes(a))).size>1||new Set(args.filter(a=>['--win','--mac','--linux'].includes(a))).size>1)throw Error('Choose one matching OS and CPU per build.');
  const index=args.findIndex(a=>['--x64','--arm64'].includes(a));if(index>=0)arch=args[index].slice(2);
  const chosen=args.includes('--mac')?'darwin':args.includes('--win')?'win32':args.includes('--linux')?'linux':platform;
  if(chosen!==platform||!['win32','darwin','linux'].includes(platform)||!['x64','arm64'].includes(arch)||platform==='win32'&&arch!=='x64')throw Error('Build on the matching supported OS and CPU.');

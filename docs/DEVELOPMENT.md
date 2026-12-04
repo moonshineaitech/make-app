@@ -27,6 +27,8 @@ Regression tests exercise real builder extraction and node-gyp header downloads 
 
 ## Build and verify on the current host
 
+The 0.30 build script creates the dedicated receiver first, validates its manifest and embeds it in the creator. Build on the matching native OS and CPU. Repeat builds replace only recognized receiver output. [Receiver and repair details](COMPACT_EXPORTS.md).
+
 ```sh
 npm run public:check
 npm run build:supervisor

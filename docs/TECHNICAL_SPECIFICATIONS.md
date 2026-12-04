@@ -2,7 +2,7 @@
 
 [Quick start](GETTING_STARTED.md) · [README](../README.md) · [Architecture narrative](HOW_IT_WORKS.md) · [Release evidence](../qa/release-validation-0.23.json)
 
-This specification describes the implemented Unsloppable.io 0.23 workflow. The published binaries were built from [`d00c28dadfb9f490488ae973f62c5b5cfc695c25`](https://github.com/moonshineaitech/make-app/tree/d00c28dadfb9f490488ae973f62c5b5cfc695c25). Later documentation or help-text commits on `main` do not change those binary assets.
+This specification describes the implemented Unsloppable.io 0.30 source workflow. [The dedicated receiver](COMPACT_EXPORTS.md) reduces the per-app desktop runtime; the full creator retains every design. Current 0.30 native evidence is Windows-only. The published binaries were built from [`d00c28dadfb9f490488ae973f62c5b5cfc695c25`](https://github.com/moonshineaitech/make-app/tree/d00c28dadfb9f490488ae973f62c5b5cfc695c25). Later documentation or help-text commits on `main` do not change those binary assets.
 
 ## Product contract
 
@@ -21,7 +21,7 @@ This specification describes the implemented Unsloppable.io 0.23 workflow. The p
 | Publishing | Local creation/download never uploads a generated app or creates a store listing |
 | License | Unsloppable.io source is MIT; bundled dependencies retain their licenses. Project assets/dependencies retain their own terms |
 
-A desktop-runtime export includes a runtime derived from Unsloppable.io, but opens the user's application directly. It does not require recipients to install the converter. A hosted-only coding session cannot access a laptop folder without a configured local bridge or worker.
+A desktop-runtime export includes its own app receiver derived from Unsloppable.io and opens the user's application directly. It does not require recipients to install the converter. A hosted-only coding session cannot access a laptop folder without a configured local bridge or worker.
 
 ## Desktop targets and formats
 

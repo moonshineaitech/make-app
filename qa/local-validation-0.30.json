@@ -1,0 +1,58 @@
+{
+  "version": "0.30.0",
+  "product": "Unsloppable.io",
+  "sourceCommit": "0f60a5f03f70423fd6808681a44732918e4f9c77",
+  "bytes": 241878324,
+  "sha256": "b174f96e25de1b162dbe9412fad2eb12cfb8fa035e4964676f594969e62a03be",
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 418,
+  "nativeCreator": true,
+  "sourceReviewPersisted": true,
+  "rebuildLatest": true,
+  "rebuildIdentityRetained": true,
+  "recipientDataRetained": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "preflightReview": true,
+  "compactExportFits": true,
+  "unitTests": {
+    "passed": 207,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 20,
+    "skipped": 0,
+    "failed": 0
+  },
+  "inheritedSourceNoticeLayouts": {
+    "version": "0.28.0",
+    "passed": 42
+  },
+  "githubActionsDispatched": false,
+  "currentMacLinuxQualified": false,
+  "privateProjectsIncluded": false,
+  "publishedToGumroad": false,
+  "creatorThemeBrandLayouts": {
+    "version": "0.29.2",
+    "inherited": true,
+    "layouts": 42,
+    "creatorUiAndArtworkUnchanged": true
+  },
+  "receiverSettingsLayouts": {
+    "layouts": 4,
+    "lightDark": true,
+    "native": true
+  },
+  "receiver": {
+    "bytes": 113664736,
+    "creatorViewsExcluded": true,
+    "creatorArtworkExcluded": true,
+    "standaloneSettingsAndTerminalAssetsPresent": true
+  }
+}

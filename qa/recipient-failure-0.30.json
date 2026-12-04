@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "version": "0.30.0",
+  "deliberateLaunchFailureObserved": true,
+  "returnedErrorRedacted": true,
+  "savedLibraryErrorRedacted": true,
+  "runReceiptRedacted": true,
+  "encryptedSettingsNotPlaintext": true,
+  "ownedFixture": true,
+  "externalAccountUsed": false
+}

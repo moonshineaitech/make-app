@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "version": "0.30.0",
+  "fixture": "Public Glass Notes starter",
+  "samePayloadSha256": "92fa3e88856bf2cb699f3f9ede5a68de01f980f4ffe7a0bacc073fe62e9c736a",
+  "sameAppIdentity": true,
+  "fullRuntimeVersion": "0.29.2",
+  "fullExportBytes": 140375252,
+  "receiverExportBytes": 114565850,
+  "savedBytes": 25809402,
+  "savedPercent": 18.386005818176553,
+  "originalSourceUnavailable": true,
+  "staticAppOpened": true,
+  "notesAndNativeDownloadChecked": true,
+  "offlineRuntime": true,
+  "converter": {
+    "bytes": 241878324,
+    "sha256": "b174f96e25de1b162dbe9412fad2eb12cfb8fa035e4964676f594969e62a03be",
+    "sourceCommit": "0f60a5f03f70423fd6808681a44732918e4f9c77"
+  },
+  "receiver": {
+    "bytes": 113664736,
+    "creatorViewsExcluded": true,
+    "creatorArtExcluded": true,
+    "controlsAndFontsPresent": true
+  },
+  "creatorDownloadLarger": true,
+  "projectDependenciesNotReduced": true,
+  "currentMacLinuxQualified": false
+}

@@ -31,6 +31,7 @@ test('receiver UI staging keeps controls and fonts without creator scene imports
 test('desktop build plans receiver before creator and rejects cross-host or cross-CPU assumptions',()=>{
  const {plan}=require('../scripts/build-desktop.cjs');for(const host of[['win32','x64'],['darwin','arm64'],['linux','x64'],['linux','arm64']]){const p=plan([], ...host);assert.ok(p.receiverArgs.includes('electron-builder.receiver.cjs'));assert.ok(p.creatorArgs.includes('electron-builder.config.cjs'));}
  assert.throws(()=>plan(['--mac'],'win32','x64'));assert.throws(()=>plan(['--arm64'],'linux','x64'));assert.throws(()=>plan(['--universal'],'darwin','arm64'));
+ assert.throws(()=>plan(['--x64','--arm64'],'darwin','x64'));assert.throws(()=>plan(['--win','--linux'],'win32','x64'));
  const production=plan(['--win','portable','--config','electron-builder.production.cjs'],'win32','x64');assert.ok(production.receiverArgs.includes('--config.forceCodeSigning=true'));assert.ok(production.receiverArgs.includes('--config.win.signExecutable=true'));
 });
 

@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "version": "0.30.0",
+  "runtimeVariant": "receiver",
+  "realPackagedConverter": true,
+  "originalSourceUnavailableDuringRuns": true,
+  "recipientRuns": [
+    {
+      "passed": true,
+      "mode": "initial",
+      "firstRunRequiredSettings": true,
+      "warmSettingsReused": false,
+      "menuRestart": true,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": true,
+      "sessionOnlyNotPersisted": false,
+      "version": "0.30.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    },
+    {
+      "passed": true,
+      "mode": "warm",
+      "firstRunRequiredSettings": false,
+      "warmSettingsReused": true,
+      "menuRestart": true,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": false,
+      "sessionOnlyNotPersisted": true,
+      "version": "0.30.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    },
+    {
+      "passed": true,
+      "mode": "session-ended",
+      "firstRunRequiredSettings": true,
+      "warmSettingsReused": false,
+      "menuRestart": false,
+      "savedDataRetained": true,
+      "appReceivedSettings": true,
+      "logsRedacted": true,
+      "plaintextValuesAbsent": true,
+      "persistedFile": false,
+      "sessionOnlyNotPersisted": true,
+      "version": "0.30.0",
+      "scope": "Controlled Node web-app fixture with real encrypted storage and native IPC; no external account or API validation."
+    }
+  ],
+  "authorSecretNotInDescriptor": true,
+  "bundledRuntimeOffline": true,
+  "scope": "Owned Node fixture; required setup, real menu/restart, warm encryption reuse, session expiration and retained data. Not provider authentication."
+}

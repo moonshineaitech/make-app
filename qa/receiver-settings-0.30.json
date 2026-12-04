@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "nativeEncryption": true,
+  "partialRequiredSave": true,
+  "foreignWindowIPCRejected": true,
+  "secretValuesNotReturned": true,
+  "protectedVariableRejected": true,
+  "cancelPreservedFile": true,
+  "corruptSettingsRecovery": true,
+  "resetConfirmationStubbedForFixture": true,
+  "layoutCount": 4,
+  "lightDarkCompactLayouts": true,
+  "automatedAccessibilityViolations": 0
+}
