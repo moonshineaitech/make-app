@@ -1,393 +1,49 @@
 {
   "passed": true,
-  "method": "Electron offscreen captures; sample-project interface explicitly labeled",
+  "version": "0.30.1",
+  "method": "Offline Electron image loading, text bounds and exact dimensions; existing sample-project interface captures",
   "checks": [
     {
-      "kind": "theme",
-      "theme": "midnight_tide",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "botanical_canopy",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "stratosphere",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "pearl_current",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "citrus_circuit",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "cobalt_hydro",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "aurora_lake",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sunset_estuary",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "glacial_quartz",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "meadow_os",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sapphire_reef",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sakura_glass",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "solar_atelier",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "jade_observatory",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "lunar_archive",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "rainforest_lab",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "lavender_signal",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "pacific_terminal",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "champagne_orbit",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "arctic_iris",
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": null,
-      "width": 1240,
-      "height": 900,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "midnight_tide",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "botanical_canopy",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "stratosphere",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "pearl_current",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "citrus_circuit",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "cobalt_hydro",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "aurora_lake",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sunset_estuary",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "glacial_quartz",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "meadow_os",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sapphire_reef",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "sakura_glass",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "solar_atelier",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "jade_observatory",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "lunar_archive",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "rainforest_lab",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "lavender_signal",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "pacific_terminal",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "champagne_orbit",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": "arctic_iris",
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "theme",
-      "theme": null,
-      "width": 540,
-      "height": 560,
-      "brand": "Unsloppable.io",
-      "brandFits": true
-    },
-    {
-      "kind": "panel",
       "panel": "cover",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "workflow",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "share",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "designs",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "included",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "coding",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "requirements",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "identity",
       "missing": [],
       "overflow": []
     },
     {
-      "kind": "panel",
       "panel": "thumbnail",
       "missing": [],
       "overflow": []

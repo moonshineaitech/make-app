@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "version": "0.30.1",
+  "binaryAndSourceCommit": "f93e48b8b3ebd3ca35740e83bc56ad906e28529b",
+  "converterPlatform": "Windows x64",
+  "allFiveHostedPlatformsPassed": true,
+  "images": {
+    "covers": 8,
+    "coverSize": [
+      1280,
+      720
+    ],
+    "thumbnail": [
+      1000,
+      1000
+    ],
+    "loadingAndTextBoundsPassed": true
+  },
+  "pages": {
+    "layouts": 5,
+    "missingLinks": 0,
+    "missingImages": 0,
+    "horizontalOverflow": false
+  },
+  "source": {
+    "publicFilesVerified": 735,
+    "allContentHashesMatched": true
+  },
+  "customerArchive": {
+    "file": "Unsloppable-Creator-Kit-Windows-x64.zip",
+    "bytes": 304947415,
+    "sha256": "80fadf31e095acb14eba9178dcd1ae0b478d1d45d3418db897901270b6c4f37b",
+    "filesVerified": 20,
+    "allContentHashesMatched": true,
+    "crcPassed": true
+  },
+  "sourceAlsoFree": true,
+  "license": "MIT; dependencies retain their notices",
+  "suggestedPriceUSD": 19,
+  "priceApproved": false,
+  "gumroadPublished": false,
+  "websitePublished": false,
+  "privateProjectsIncluded": false
+}

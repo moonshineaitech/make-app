@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "version": "0.30.1",
+  "sourceCommit": "f93e48b8b3ebd3ca35740e83bc56ad906e28529b",
+  "scope": "Hosted native OS/CPU acceptance and Windows source/interface qualification; physical devices, signing and manual real-app workflows remain separate",
+  "nativeWorkflow": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992",
+  "sourceWorkflow": "https://github.com/moonshineaitech/make-app/actions/runs/47326427323",
+  "platformJobs": [
+    {
+      "name": "desktop (macos-15)",
+      "id": 145018590700,
+      "url": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992/job/145018590700",
+      "conclusion": "success"
+    },
+    {
+      "name": "desktop (macos-15-intel)",
+      "id": 145018591047,
+      "url": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992/job/145018591047",
+      "conclusion": "success"
+    },
+    {
+      "name": "desktop (ubuntu-24.04)",
+      "id": 145018591148,
+      "url": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992/job/145018591148",
+      "conclusion": "success"
+    },
+    {
+      "name": "desktop (windows-latest)",
+      "id": 145018591199,
+      "url": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992/job/145018591199",
+      "conclusion": "success"
+    },
+    {
+      "name": "desktop (ubuntu-24.04-arm)",
+      "id": 145018591249,
+      "url": "https://github.com/moonshineaitech/make-app/actions/runs/47326410992/job/145018591249",
+      "conclusion": "success"
+    }
+  ],
+  "acceptance": {
+    "createDownloadOpen": true,
+    "sourceRemovedBeforeLaunch": true,
+    "outputRelocated": true,
+    "freshReceivingProfile": true,
+    "bundledRuntime": true,
+    "runtimeDownloadsBlocked": true,
+    "simultaneousGeneratedApps": true,
+    "shutdown": true,
+    "nodeElectronReceiverDigest": true
+  },
+  "windows": {
+    "bytes": 241198885,
+    "sha256": "a2a4af4eee5706f8281a0b974df0949e47c51237c477fd05ee51a3d2d733d7db",
+    "packagedSourceAndAssetsVerified": 418
+  },
+  "releaseState": "draft-prerelease",
+  "signed": false,
+  "macNotarized": false,
+  "productionReady": false,
+  "privateProjectsIncluded": false
+}

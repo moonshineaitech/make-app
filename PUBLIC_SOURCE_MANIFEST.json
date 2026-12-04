@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17166,
-      "sha256": "a9147e0653d4a746cbb1c8752f9574557befbd849959862f9ec2a9c2e13f8c89"
+      "bytes": 17485,
+      "sha256": "7f14d5055fda5535087c9d9aef45fb293b84c2ee8bdad262d087fb5e0113fba4"
     },
     {
       "path": "SECURITY.md",
@@ -186,8 +186,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 41706,
-      "sha256": "29533f8d2847acfe209723864670b0eaaf379d74b06ca852b40f09fd3b0d451a"
+      "bytes": 42756,
+      "sha256": "193106b7ac237dc07d6c881127a18ba9a943d2c1a30acc5927908f6107ad2a73"
     },
     {
       "path": "docs/RELEASE_NOTES_0.28.1.md",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES_0.30.1.md",
-      "bytes": 2778,
-      "sha256": "b0daaa3e0128f121a60a21e76bea1b9006c0e1cfbb62b5b0d8b3abb0a81e6aba"
+      "bytes": 3828,
+      "sha256": "3b466c643df030eb328fc23c6c962a5f449a1b6c659b6e534a2441332b32e276"
     },
     {
       "path": "docs/RELEASE_NOTES_0.30.md",
@@ -836,18 +836,18 @@
     },
     {
       "path": "marketing/unsloppable/LISTING.md",
-      "bytes": 5657,
-      "sha256": "b9547e7403f6c606e6326d49ea616010b7dca09900dd2f288d22c52ab0731aa0"
+      "bytes": 5984,
+      "sha256": "e531d44687431935667838530729cb7b1e5b5730a83c52738927e45f221f613d"
     },
     {
       "path": "marketing/unsloppable/README.md",
-      "bytes": 2329,
-      "sha256": "3b331789726cab0766380c102dcf179f30cf118ad71e739e23a4d75a1a61c087"
+      "bytes": 2416,
+      "sha256": "a2e823a354f0aace5ee84e7b7818e43c0517bd9b3aa51e565eb625485cbc25b0"
     },
     {
       "path": "marketing/unsloppable/RENDER-VERIFICATION.json",
-      "bytes": 8051,
-      "sha256": "d60ce596e9b3471dbc6091b56c2f438d721f8830443f121fb9f41acfe1227be7"
+      "bytes": 920,
+      "sha256": "0e8a26250e6635315deb50a32952e750519c9523ca9bad136510d445725475eb"
     },
     {
       "path": "marketing/unsloppable/WELCOME.md",
@@ -871,8 +871,8 @@
     },
     {
       "path": "marketing/unsloppable/campaign.html",
-      "bytes": 10806,
-      "sha256": "98edae113ff3b967d219c5f8583a8c7409306ad89a3f75d8bec50a00bb05e57d"
+      "bytes": 10827,
+      "sha256": "2a26711c2cbf141fcbf27b716b47c0ce465b07bca9a5fb48543ddd07b6ac6ec6"
     },
     {
       "path": "marketing/unsloppable/images/01-cover.png",
@@ -896,8 +896,8 @@
     },
     {
       "path": "marketing/unsloppable/images/05-whats-included.png",
-      "bytes": 225216,
-      "sha256": "0356b513c6dcdd245dc3d2ca6a99813d723baeee1d8f6f60ae4350a105ff319d"
+      "bytes": 225028,
+      "sha256": "f8fb8f4c30b98abcb06fd38a72b1ccf77813e166b00b4f7214fd3d382af952ca"
     },
     {
       "path": "marketing/unsloppable/images/06-coding-tools.png",
@@ -906,8 +906,8 @@
     },
     {
       "path": "marketing/unsloppable/images/07-before-buying.png",
-      "bytes": 221300,
-      "sha256": "1519bb63a954a66e0bac3a5ce92b9370aa191b148ac37b50d456212583a45c0c"
+      "bytes": 224236,
+      "sha256": "36df0b79c76461174fc8f700fda9c2b7c961dc8eef6e62016fc3b5053b34412a"
     },
     {
       "path": "marketing/unsloppable/images/08-new-identity.png",
@@ -998,6 +998,11 @@
       "path": "qa/fingerprint-performance-0.8.json",
       "bytes": 312,
       "sha256": "5af12ae395044bb2b0581b3744cc577b0c6b2d1f4132905f315597e7ed3c7b7f"
+    },
+    {
+      "path": "qa/gumroad-kit-0.30.1.json",
+      "bytes": 1068,
+      "sha256": "2fec3bd39ac54da1db9e6845a3f86ea36ff34ef2d2f93db8f643590d43b05f69"
     },
     {
       "path": "qa/integrations-0.8.1.json",
@@ -1093,6 +1098,11 @@
       "path": "qa/native-fixture-0.27.json",
       "bytes": 553,
       "sha256": "6a4053fbd455ae860d1253436c68672ff2d7c33e76fb562b59d76dbaed0a5e05"
+    },
+    {
+      "path": "qa/native-qualification-0.30.1.json",
+      "bytes": 2195,
+      "sha256": "c9bd2498c6fb50a7f62dc4f403ae07158e7f1a06293109fb159a8bc87c6720a0"
     },
     {
       "path": "qa/originals-smoke.json",

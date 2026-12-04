@@ -6,11 +6,13 @@ Unsloppable.io, formerly Make App, is a local desktop packaging tool. Choose an 
 
 Your desktop export includes a project snapshot and its supported runtime, dependencies or compiled build. The recipient does not need your original project folder or an installation of Unsloppable.io. External accounts, credentials, databases, hardware and system libraries can still be requirements of your app.
 
+Compatible desktop-runtime exports now use a dedicated receiver that omits the creator views and artwork. Project dependencies still affect file size. Rebuild an existing app to receive these changes.
+
 This version includes recipient setup for required runtime settings, creation-time source notices and one-click Rebuild latest. Recipients can save supported settings locally with OS encryption or use them for one session. It also fixes small native exports closing immediately during normal launch and chooses the smaller runner after compiling eligible desktop projects. Apps that need the desktop runtime's console, settings or service management keep it. Rebuild affected small-runner exports made with older versions; updating the converter alone cannot patch an existing exported EXE.
 
 ## What you receive
 
-- **Unsloppable.io 0.29.2 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
+- **Unsloppable.io 0.30.1 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
 - **Three editable starter projects:** Glass Notes, Orbital Garden and CSV Summary. These are source projects you can select in the converter, learn from and change. They are not promised as separate prebuilt game EXEs in this kit.
 - **Full source archive:** the same MIT-licensed tool source, including documentation and dependency notices. Dependencies retain their own licenses.
 - **A beginner walkthrough:** start with a supplied project, create an app, find the saved file and try it from another folder.
@@ -36,7 +38,7 @@ Use the desktop app by itself. Optional independent CLI/MCP and coding-tool inte
 
 ## Compatibility and limits
 
-**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. New 0.29.2 Mac/Linux binaries are not qualified or included in this Windows kit. Earlier qualified public downloads retain the Make App name.
+**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. Mac/Linux builds passed hosted native checks and remain separate unsigned preview downloads in the GitHub draft. This kit includes Windows x64. Earlier qualified public downloads retain the Make App name.
 
 Recognized packaging paths include JavaScript/TypeScript, Python, Rust, Go, Java, .NET, supported C/C++ workflows, local browser assets and completed native game builds. Recognition is not a guarantee for every framework, native extension or SDK combination. Libraries need a runnable entry point. Ruby and Docker are not standalone export paths.
 
@@ -44,7 +46,7 @@ Godot 4 source projects need the matching editor and export templates. Unity pro
 
 Phones can use suitable web exports after HTTPS hosting and browser installation where supported. This kit does not create native Android APKs or iOS IPAs, host your backend, or publish your store listing.
 
-The converter is an **unsigned preview**, and its new Windows build was checked locally. Publisher signing, clean-machine acceptance and broader manual accessibility checks remain release gates. Review project contents and third-party rights before sharing an app; exports include code and assets. Run only projects you trust.
+The converter is an **unsigned preview**, and its Windows build passed hosted native acceptance and its downloaded source/assets were checked locally. Publisher signing, clean-machine acceptance and broader manual accessibility checks remain release gates. Review project contents and third-party rights before sharing an app; exports include code and assets. Run only projects you trust.
 
 ## Why pay if it is free?
 
