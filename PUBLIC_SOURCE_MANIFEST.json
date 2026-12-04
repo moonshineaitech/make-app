@@ -181,8 +181,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 16479,
-      "sha256": "1ade0609e943edb2ef1371385d232e981adc231464b7514df619abb41b5ca1ea"
+      "bytes": 18475,
+      "sha256": "af86b7d2609058d21623f6d7b8888496e569d638831b1680541f82d6d4e853b1"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -848,6 +848,11 @@
       "path": "qa/local-validation-0.23.json",
       "bytes": 1596,
       "sha256": "f4450b568bd1dee41915d34fb1fbf720ce70d48986e0f062952d37be32d85232"
+    },
+    {
+      "path": "qa/local-validation-0.24.json",
+      "bytes": 3148,
+      "sha256": "ecae8ad8a61dec5f74dee5f9ed3e256d8516c34b8c9615644701e8badf6a4936"
     },
     {
       "path": "qa/local-validation-0.8.json",

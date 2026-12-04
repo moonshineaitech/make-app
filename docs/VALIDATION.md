@@ -1,5 +1,16 @@
 # Validation and open gates
 
+## 0.24 local Windows candidate
+
+The local Windows candidate includes editable starter selection, classified creation failures and redacted support reports. It passed actual native create, private download/reuse, opening, recent apps, startup/cancellation and the corrective Godot-settings flow. Existing starter edits were preserved. Source tests passed 150 regressions with one platform-specific skip; all 20 integration tests passed. Twenty shared-theme checks and 42 example-chooser layouts across the twenty Aero designs plus Classic passed without automated accessibility violations.
+
+An app built from the native-created Notes starter edited/exported text while its source folder was temporarily unavailable; that owned test source was restored. An existing TypeScript/server project opened its actual page, used local storage and stayed usable for a fifteen-second observation with bundled Node and runtime downloads blocked. Its app identity was retained and original source fingerprint was unchanged. An existing Godot source project exported through the final converter, used the native runner and passed headless startup/shutdown with unchanged source. These are not complete application, cloud-service or gameplay checks.
+
+A scoped 4,000-small-module packing benchmark had median 2,885 ms before and 2,558 ms after, with byte-identical archives across six runs. It describes one Windows fixture under the recorded conditions, not whole-project or launch performance. Small-file growth and cancellation preserve bounded reads, handle closure and partial-output cleanup.
+
+[Sanitized local evidence](../qa/local-validation-0.24.json) identifies the exact candidate hash and runtime source commit. Packaged runtime source/templates and binary assets were compared with the checkout; text line endings were normalized. Public downloads remain the separately qualified 0.23 preview. No Actions run, new public binary release, website deployment or private-app publication was performed.
+
+
 ## 0.23 native desktop release
 
 The published 0.23 prerelease passed native build and the complete create, private download, repeat-download reuse, persisted receipt, open, fresh receiving-profile, source-removal/relocation, CLI download-file and simultaneous-app launch acceptance on Windows x64, Apple Silicon Mac, Intel Mac, Linux x64 and Linux ARM64. Source/interface verification passed for the same commit. Mac app ZIPs were tested as complete archives on both Mac architectures.

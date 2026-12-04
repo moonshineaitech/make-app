@@ -1,0 +1,93 @@
+{
+  "version": "0.24.0",
+  "runtimeSourceCommit": "8ce992def621ce5bae5eea3c3e1e0712937eaca7",
+  "windowsSha256": "fdce067c31806f0a598ccd313d4cb78ff62228cc204ebdd0ba3fb482a9a1e631",
+  "windowsBytes": 137932489,
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "sourceMatchesPackagedRuntime": {
+    "passed": true,
+    "version": "0.24.0",
+    "sourceFilesVerified": 125,
+    "binaryAssetsVerified": 270,
+    "textLineEndingsNormalized": true,
+    "scope": "Packaged runtime source, starter templates and assets; Windows ASAR paths normalized with the host path API"
+  },
+  "unitTests": {
+    "total": 151,
+    "passed": 150,
+    "failed": 0,
+    "skipped": 1
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "interface": {
+    "approvedAeroThemes": 20,
+    "firstUseThemesIncludingClassic": 21,
+    "firstUseLayouts": 42,
+    "automatedAccessibilityViolations": 0
+  },
+  "nativeCreator": {
+    "nativeStarterSelection": true,
+    "editableCopy": true,
+    "existingEditsPreserved": true,
+    "stableStarterRoot": true,
+    "invalidStarterRejected": true,
+    "structuredFailure": true,
+    "redactedReport": true,
+    "godotCorrectiveAction": true,
+    "createdThroughDesktopUI": true,
+    "privateAppDownload": true,
+    "downloadReused": true,
+    "downloadReceiptSaved": true,
+    "openFromCreator": true,
+    "openFromRecentApps": true,
+    "startupCheckPassed": true,
+    "startupCancellation": true
+  },
+  "firstNotesApp": {
+    "createdFromNativeStarter": true,
+    "sourceAbsentDuringRun": true,
+    "sourceRestored": true,
+    "noteEdited": true,
+    "nativeTextExport": true,
+    "runtimeDownloadsBlocked": true,
+    "ownInstanceStopped": true
+  },
+  "actualWebProject": {
+    "projectType": "TypeScript web/server",
+    "createdWithFinalPackagedConverter": true,
+    "sourceFingerprintUnchanged": true,
+    "stableAppIdentity": true,
+    "stableBrowserOrigin": true,
+    "realPageAndLocalStorage": true,
+    "observedOpenMs": 15237,
+    "bundledNode": true,
+    "runtimeDownloadsBlocked": true,
+    "ownInstanceStopped": true
+  },
+  "actualGodotSource": {
+    "createdWithFinalPackagedConverter": true,
+    "sourceFingerprintUnchanged": true,
+    "runnerKind": "native",
+    "startupCheck": "passed",
+    "temporaryProfileRemoved": true,
+    "scope": "Headless process startup/shutdown, not complete gameplay."
+  },
+  "packingBenchmark": {
+    "fixtureSmallModules": 4000,
+    "fixtureLargeAssetBytes": 2097152,
+    "roundsPerVariant": 3,
+    "beforeMedianMs": 2885,
+    "afterMedianMs": 2558,
+    "identicalArchiveBytes": true,
+    "scope": "4000 small source modules plus a 2 MiB binary on this Windows host; not whole-app launch or large-project speed. A separate large-project check may run concurrently."
+  },
+  "githubActionsDispatched": false,
+  "websitePublished": false,
+  "binaryReleasePublished": false,
+  "privateAppsPublished": false,
+  "scope": "Local Windows evidence only. This does not establish other-OS 0.24 qualification, publisher signing, clean-machine coverage, full private-app workflows/gameplay, authenticated cloud services, independent user acceptance or manual accessibility."
+}
