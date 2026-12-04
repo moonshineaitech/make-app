@@ -9,7 +9,16 @@ select option:disabled{color:#596b7a!important;-webkit-text-fill-color:#596b7a!i
 .workflow-tools button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #export-target-badge{font-size:13px;color:var(--secondary);font-weight:450}
 .workflow-tools .icon{width:18px;height:18px}
-body{padding-bottom:86px}
+body{padding-bottom:var(--workflow-reserve,86px)}
+.workflow-tools{width:max-content;flex-wrap:wrap;justify-content:center}
+:root:not([data-photo]) .creation-bar{bottom:calc(var(--workflow-reserve,86px) + 12px)}
+.native-caption{display:none}
+:root:not([data-photo]) body.native-window .native-caption{display:flex;position:sticky;top:0;z-index:50;height:42px;align-items:center;justify-content:space-between;padding-left:16px;background:var(--solid);color:var(--ink);border-bottom:1px solid var(--line);font:500 13px Geist,'Segoe UI',sans-serif;-webkit-app-region:drag}
+.native-caption>div{display:flex;height:100%;-webkit-app-region:no-drag}
+.native-caption button{display:grid;place-items:center;width:46px;min-height:42px;padding:0;border:0;border-radius:0;background:transparent;color:inherit;font:20px 'Segoe UI',sans-serif;-webkit-app-region:no-drag}
+.native-caption button:hover{background:var(--subtle)}
+.native-caption button:last-child:hover{background:#c42b1c;color:white}
+.native-caption button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
 .export-settings{width:min(700px,calc(100vw - 28px));max-height:calc(100dvh - 28px);padding:28px;border:1px solid var(--glass-border);border-radius:24px;background:var(--solid);color:var(--ink);font:16px/1.6 Geist,'Segoe UI',sans-serif;overflow:auto;box-shadow:var(--shadow)}
 .export-settings::backdrop{background:#03192e99;backdrop-filter:blur(8px)}
 .export-settings-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}

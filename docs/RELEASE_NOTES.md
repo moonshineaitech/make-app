@@ -1,3 +1,13 @@
+# Make App 0.24.1 — local window-fit update
+
+- Opens as a centered, comfortable window within the display's usable desktop, leaving room around it and respecting taskbars/docks and display scaling.
+- Measures the bottom toolbar so artwork and the sticky Create bar stay above it. The toolbar wraps only when needed.
+- Short windows use the readable responsive layout with native minimize, maximize/restore and close controls. The existing photographic designs remain available at suitable sizes.
+
+Actual native source/preload checks covered all twenty designs and Classic at four delivered viewport sizes (84 layouts). Geometry tests cover taskbar edges, small screens and offset displays. The Windows EXE is a local candidate with its packaged verification recorded separately; the 0.24 five-platform draft and published 0.23 files retain their original evidence. This patch has not been natively qualified on Mac/Linux.
+
+---
+
 # Make App 0.24 — verified draft: easier first use and recovery
 
 Public downloads remain the independently qualified 0.23 preview. Version 0.24 passed its own source/interface and five-target native gates and remains a verified draft. It adds:

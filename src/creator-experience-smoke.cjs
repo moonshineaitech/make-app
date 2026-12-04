@@ -1,6 +1,9 @@
 // Native IPC acceptance for first-use examples and corrective build guidance.
 const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict');
 exports.check=async({app,win,run,until,result})=>{
+ const bounds=win.getBounds(),area=require('electron').screen.getDisplayMatching(bounds).workArea;
+ assert.ok(!win.isMaximized()&&!win.isFullScreen(),'The creator should start as a normal window');
+ assert.ok(bounds.x>=area.x&&bounds.y>=area.y&&bounds.x+bounds.width<=area.x+area.width&&bounds.y+bounds.height<=area.y+area.height,'The creator must fit within the usable desktop above taskbars/docks');
  const documents=app.getPath('documents'),sandbox=path.join(path.dirname(result),'starter-documents');await fs.mkdir(sandbox,{recursive:true});app.setPath('documents',sandbox);
  try{
   assert.ok(await run("makeApp.createStarter('../private').then(()=>false,()=>true)"));
