@@ -216,8 +216,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 24879,
-      "sha256": "29f690068319f0bb41963595a70b5d8941a4eea4a0da0cc3e54658ef95a5eb0e"
+      "bytes": 25151,
+      "sha256": "855c077eca102c0645e6aecee86f6e2f3cc9f0eae24604c6cfc0bce62256c851"
     },
     {
       "path": "docs/assets/creator-kit-notes.png",
@@ -1026,8 +1026,8 @@
     },
     {
       "path": "qa/local-validation-0.29.1.json",
-      "bytes": 1643,
-      "sha256": "2b7302dd27406200480493999fdf70147b18dfe5d59fbe041bedcc798384464b"
+      "bytes": 1755,
+      "sha256": "5e2d27ee6c3fb62f34d907278643fe997c6aefc43b8c919c53806d5cc97213a5"
     },
     {
       "path": "qa/local-validation-0.29.json",
@@ -1058,6 +1058,11 @@
       "path": "qa/real-native-lifetime-0.27.json",
       "bytes": 715,
       "sha256": "b6aa9c791a8145336247d93291f3e217e23a66ade76a7132df924229416671fb"
+    },
+    {
+      "path": "qa/real-projects-0.29.1.json",
+      "bytes": 1073,
+      "sha256": "274280bb120887fa09eb4cd868ce653b62ca8c9b18e30c0dddd8f5d6a8f05d48"
     },
     {
       "path": "qa/real-projects-0.29.json",

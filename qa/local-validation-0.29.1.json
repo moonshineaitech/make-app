@@ -50,9 +50,11 @@
     "uiSourceUnchanged": true
   },
   "realProjectEvidence": {
-    "version": "0.29.0",
-    "record": "qa/real-projects-0.29.json",
-    "scope": "Healthy real-project behavior on the separately pinned baseline; 0.29.1 hardening qualified with controlled receiver and failure cases."
+    "version": "0.29.1",
+    "record": "qa/real-projects-0.29.1.json",
+    "projects": 2,
+    "priorTestIdentitiesRetained": true,
+    "scope": "Exact 0.29.1 converter; scoped healthy local workflows, not external provider authentication, molecular workflows, full gameplay, physical clean machines or native Mac/Linux acceptance."
   },
   "gumroadPreparedKitVersion": "0.28.1",
   "signature": "NotSigned"
