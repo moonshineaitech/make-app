@@ -34,12 +34,14 @@
  function resize(){
   const dock=byId('workflow-tools'),rect=dock?.getBoundingClientRect(),visible=rect&&getComputedStyle(dock).display!=='none';
   const reserve=visible?Math.ceil(rect.height+Math.max(0,innerHeight-rect.bottom)+14):0;
-  document.body.style.setProperty('--workflow-reserve',reserve+'px');
+  if(document.body.style.getPropertyValue('--workflow-reserve')!==reserve+'px')document.body.style.setProperty('--workflow-reserve',reserve+'px');
   if(!active)return;
   const available=Math.max(1,innerHeight-(viewport.getBoundingClientRect().top+scrollY)-reserve);
   const scale=Math.min(innerWidth/1487,window.makeApp?.window?available/1058:1.4,1.4);
-  main.style.transform='scale('+scale+')';viewport.style.height=(1058*scale)+'px';viewport.style.width=(1487*scale)+'px';viewport.style.maxWidth=(1487*1.4)+'px';
+  const values={height:(1058*scale)+'px',width:(1487*scale)+'px',maxWidth:(1487*1.4)+'px'},transform='scale('+scale+')';if(main.style.transform!==transform)main.style.transform=transform;for(const[key,value]of Object.entries(values))if(viewport.style[key]!==value)viewport.style[key]=value;
  }
+ // ResizeObserver callbacks must not synchronously resize their own targets.
+ let resizeFrame=0;function queueResize(){if(resizeFrame)return;resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;resize();});}
  function relative(spec,parent){return {...spec,box:[spec.box[0]-parent[0],spec.box[1]-parent[1],spec.box[2],spec.box[3]],ink:spec.ink?[spec.ink[0]-parent[0],spec.ink[1]-parent[1],spec.ink[2],spec.ink[3]]:undefined};}
  function controlText(node,key,value){const spec=scene.text[key];if(!node||!spec)return;remember(node);const parent=scene.controls[node.id==='browse-label'?'browse':node.id==='make-label'?'make':node.id==='desktop-label'?'desktop':'web'];text(node,relative(spec,parent),value);}
  function field(node,id,key){
@@ -110,10 +112,10 @@
  document.querySelector('.scene-dragbar').addEventListener('dblclick',()=>window.makeApp?.window?.('maximize'));
  document.addEventListener('keydown',event=>{if(event.altKey&&event.key.toLowerCase()==='t'){event.preventDefault();byId('appearance').click();}});
  window.addEventListener('make-app:appearance',apply);window.addEventListener('make-app:render',reflect);
- photoMedia.addEventListener('change',apply);forced.addEventListener('change',apply);window.addEventListener('resize',resize);
- const dock=byId('workflow-tools');if(dock)new ResizeObserver(resize).observe(dock);
- new ResizeObserver(resize).observe(root);
- window.visualViewport?.addEventListener('resize',resize);
+ photoMedia.addEventListener('change',apply);forced.addEventListener('change',apply);window.addEventListener('resize',queueResize);
+ const dock=byId('workflow-tools');if(dock)new ResizeObserver(queueResize).observe(dock);
+ new ResizeObserver(queueResize).observe(root);
+ window.visualViewport?.addEventListener('resize',queueResize);
  new MutationObserver(reflect).observe(document.body,{attributes:true,attributeFilter:['data-phase']});
  apply();
  Promise.all([document.fonts.load('400 30px Geist'),document.fonts.load('700 60px Geist')]).then(apply);
