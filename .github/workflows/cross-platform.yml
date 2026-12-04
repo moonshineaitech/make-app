@@ -1,19 +1,26 @@
 name: Build and exercise desktop apps
+run-name: Desktop ${{ inputs.targets || 'all' }} · ${{ github.sha }}
 on:
   push:
     branches: [feat/cross-platform-0.8]
   workflow_dispatch:
+    inputs:
+      targets:
+        description: Native targets; only all can qualify a release
+        type: choice
+        default: all
+        options: [all, macOS, Linux, Windows, POSIX]
 permissions:
   contents: read
 concurrency:
-  group: desktop-${{ github.ref }}
+  group: desktop-${{ github.ref }}-${{ inputs.targets || 'all' }}
   cancel-in-progress: true
 jobs:
   desktop:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-15, macos-15-intel, ubuntu-24.04, ubuntu-24.04-arm]
+        os: ${{ fromJSON(inputs.targets == 'POSIX' && '["macos-15","macos-15-intel","ubuntu-24.04","ubuntu-24.04-arm"]' || inputs.targets == 'macOS' && '["macos-15","macos-15-intel"]' || inputs.targets == 'Linux' && '["ubuntu-24.04","ubuntu-24.04-arm"]' || inputs.targets == 'Windows' && '["windows-latest"]' || '["windows-latest","macos-15","macos-15-intel","ubuntu-24.04","ubuntu-24.04-arm"]') }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:

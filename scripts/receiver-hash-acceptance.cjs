@@ -9,7 +9,8 @@ async function verify({root,invoke}){
   const asar=require('@electron/asar'),archive=path.join(resources,'app.asar');await asar.createPackageFromFiles(source,archive,[file]);assert.equal(asar.extractFile(archive,'main.cjs').toString(),contents);
   const expected=await require('../src/receiver-template.cjs').digest(bundle);assert.ok(expected.bytes>Buffer.byteLength(contents));await fs.writeFile(path.join(directory,'expected.json'),JSON.stringify(expected));
   const env={ELECTRON_RUN_AS_NODE:undefined};
-  await invoke(require('electron'),[path.join(__dirname,'receiver-hash-probe.cjs'),'--root='+directory],env);
+  const testFlags=process.platform==='linux'&&process.env.CI?['--no-sandbox']:[];
+  await invoke(require('electron'),[...testFlags,path.join(__dirname,'receiver-hash-probe.cjs'),'--root='+directory],env);
   const report=JSON.parse(await fs.readFile(path.join(directory,'result.json'),'utf8'));assert.ok(report.passed);assert.deepEqual(report.actual,expected);
   console.log('Node/Electron receiver integrity passed with a real ASAR bundle.');return{passed:true,rawArchiveBytes:expected.bytes,platform:process.platform,arch:process.arch};
  }finally{await fs.rm(directory,{recursive:true,force:true,maxRetries:5,retryDelay:100});}

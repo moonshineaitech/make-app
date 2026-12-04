@@ -8,6 +8,10 @@ The build script now emits exactly one no-publish policy, including when callers
 
 The [0.30 dedicated receiver](COMPACT_EXPORTS.md), native small runner, app identity, recipient settings and all creator designs are retained. Previously qualified Windows 0.30 local files and their exact evidence remain unchanged. Publisher signing, physical-device acceptance, complete real-app workflows and manual accessibility remain separate release gates.
 
+Mac packaging now follows the actual internal bundle filename, then delivers Unsloppable.io.app and a complete branded ZIP while preserving the Make App internal executable for compatibility. The Linux CI-only archive probe uses the hosted runner's required test launch flags. The website navigation uses a shorter download label so the full brand and action fit at 320 pixels without reducing text size.
+
+Native diagnostics can select OS families. A targeted run cannot satisfy the five-platform release gate; the full matrix and source/interface checks still qualify the same commit before release.
+
 ---
 
 # Unsloppable.io 0.30 — a dedicated app receiver

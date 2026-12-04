@@ -1,4 +1,4 @@
-const fs=require('node:fs/promises'),path=require('node:path'),{randomUUID}=require('node:crypto'),{spawn}=require('node:child_process');
+const fs=require('node:fs/promises'),path=require('node:path'),{randomUUID}=require('node:crypto'),{spawn,execFile}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),pkg=require('../package.json'),receiver=require('../src/receiver-template.cjs');
 function plan(args=[],platform=process.platform,arch=process.arch){
  const hostArch=arch;if(args.includes('--universal'))throw Error('Build each supported CPU separately.');
@@ -42,11 +42,19 @@ async function publishReceiver(source,{buildRoot=root,platform=process.platform,
  finally{if(!installed)await fs.rm(pending,{recursive:true,force:true});}
 }
 async function run(args){await new Promise((resolve,reject)=>{const child=spawn(process.execPath,[path.join(root,'node_modules/electron-builder/out/cli/cli.js'),...args],{cwd:root,env:process.env,stdio:'inherit',windowsHide:true});child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(Error('Desktop packaging failed: '+code)));});}
+async function findMacBundle(directory){const apps=(await fs.readdir(directory,{withFileTypes:true})).filter(entry=>entry.isDirectory()&&entry.name.endsWith('.app'));if(apps.length!==1)throw Error('Expected one complete Mac app in the build output.');return path.join(directory,apps[0].name);}
+async function finalizeMac({buildRoot=root,arch=process.arch,zip=true,archive=async(app,file)=>require('node:util').promisify(execFile)('/usr/bin/ditto',['-c','-k','--sequesterRsrc','--keepParent',app,file],{timeout:180000})}={}){
+ const directory=path.join(buildRoot,'release',arch==='arm64'?'mac-arm64':'mac'),source=await findMacBundle(directory),app=path.join(directory,'Unsloppable.io.app');
+ if(source!==app)await fs.rename(source,app);
+ if(zip){const target=path.join(buildRoot,'release','Unsloppable-'+pkg.version+'-macOS-'+arch+'.zip'),pending=target+'.'+randomUUID()+'.tmp';try{await archive(app,pending);await fs.rename(pending,target);}finally{await fs.unlink(pending).catch(error=>{if(error.code!=='ENOENT')throw error;});}}
+ return app;
+}
 async function build(args=process.argv.slice(2)){
  const selected=plan(args);await require('./receiver-files.cjs').prepare(root);await run(selected.receiverArgs);
- const source=path.join(root,'release/receiver-build',selected.platform==='win32'?'Unsloppable-Receiver-'+pkg.version+'-Windows.exe':selected.platform==='darwin'?(selected.arch==='arm64'?'mac-arm64':'mac')+'/Unsloppable.io.app':'Unsloppable-Receiver-'+pkg.version+'-Linux-'+selected.arch+'.AppImage');
+ const source=selected.platform==='darwin'?await findMacBundle(path.join(root,'release/receiver-build',selected.arch==='arm64'?'mac-arm64':'mac')):path.join(root,'release/receiver-build',selected.platform==='win32'?'Unsloppable-Receiver-'+pkg.version+'-Windows.exe':'Unsloppable-Receiver-'+pkg.version+'-Linux-'+selected.arch+'.AppImage');
  await publishReceiver(source,{platform:selected.platform,arch:selected.arch});
  await run(selected.creatorArgs);
+ if(selected.platform==='darwin')await finalizeMac({arch:selected.arch,zip:!selected.creatorArgs.includes('--dir')});
 }
 if(require.main===module)build().catch(error=>{console.error(error.message);process.exitCode=1});
-module.exports={plan,build,publishReceiver};
+module.exports={plan,build,publishReceiver,findMacBundle,finalizeMac};

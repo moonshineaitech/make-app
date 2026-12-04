@@ -40,3 +40,12 @@ jobs:
       - run: npm run test:plugin
       - run: npm audit --audit-level=moderate
       - run: npm audit --prefix integrations/codex --audit-level=moderate
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: failure()
+        with:
+          name: source-interface-diagnostics
+          path: |
+            qa/**/verification.json
+            qa/design/*.png
+          if-no-files-found: ignore
+          retention-days: 1

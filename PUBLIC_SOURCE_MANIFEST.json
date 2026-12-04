@@ -41,13 +41,13 @@
     },
     {
       "path": ".github/workflows/cross-platform.yml",
-      "bytes": 2328,
-      "sha256": "e673b5cce93a5986d1779f251bb0fe7cdc0aed51bbd865857756701a9f2edc69"
+      "bytes": 2931,
+      "sha256": "887ddf932bd2015a6b18ff55263aaa28b6e90ea63e9db77124d13ecd497abad2"
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 1295,
-      "sha256": "8c889a81c87cd1573716391f3d0763008818a63ba154628eea33046df50517f7"
+      "bytes": 1601,
+      "sha256": "a83de459873953c62e4a10a4014a8da5a1c5f0f0557b7e863813e979501c5f44"
     },
     {
       "path": ".gitignore",
@@ -186,8 +186,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 40430,
-      "sha256": "a9ce714bc61b79d46d4ccc05196a1f464ec3e75696e8c3659800cbbf1ef56eb7"
+      "bytes": 41032,
+      "sha256": "a29b98470ac1b65b656276a25a5579ca198c01f471766a2243bbfcdd52728856"
     },
     {
       "path": "docs/RELEASE_NOTES_0.28.1.md",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES_0.30.1.md",
-      "bytes": 1502,
-      "sha256": "7eaa41940b1665af1c411e4604a84a8b8634f1d86b7c01059adcec597e1af450"
+      "bytes": 2104,
+      "sha256": "06579081d342be735cabf98bd3ccdbc1fe4aa4acf14b4cbf5271a148975eabbc"
     },
     {
       "path": "docs/RELEASE_NOTES_0.30.md",
@@ -291,8 +291,8 @@
     },
     {
       "path": "electron-builder.config.cjs",
-      "bytes": 1251,
-      "sha256": "e6579c911bc9012ce203335433b0fffaf0091b0f78d203fc72f1ab49ceff6c80"
+      "bytes": 1278,
+      "sha256": "1cc9bafd8143e6c539e07b49fbaedc6835febd44db7c0590aa95a6c78f5375b6"
     },
     {
       "path": "electron-builder.production.cjs",
@@ -1122,7 +1122,7 @@
     {
       "path": "qa/receiver-hash-0.30.1.json",
       "bytes": 1215,
-      "sha256": "1183dfb8e2a3ea3550bcb4a5731e27f223e523b4f422c524df6aea285caa9a3f"
+      "sha256": "87fcdf41fe06d44ac1d507042be2e561248e20621cf8720420d0f3c9bbdf5a8b"
     },
     {
       "path": "qa/receiver-settings-0.30.json",
@@ -1196,8 +1196,8 @@
     },
     {
       "path": "scripts/build-desktop.cjs",
-      "bytes": 5194,
-      "sha256": "b20805e5ed4b0ae6bb097d532d8e854ddfc6bec925d639c1980c2b31550401fe"
+      "bytes": 6432,
+      "sha256": "1b5552f11fb451cc353af637860a055cd24291ef8cc19d2ff40fdd74a9247edc"
     },
     {
       "path": "scripts/build-launcher.cjs",
@@ -1276,8 +1276,8 @@
     },
     {
       "path": "scripts/receiver-hash-acceptance.cjs",
-      "bytes": 1727,
-      "sha256": "1e8be7ed21bdc906dc0777d17f3e9681be47141d85919f69501bc53e9c5fb310"
+      "bytes": 1822,
+      "sha256": "282ae1556e4cba407cc23d7f54d3d98b1b61ccae47eead8929221251736e640c"
     },
     {
       "path": "scripts/receiver-hash-probe.cjs",
@@ -1371,8 +1371,8 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 16412,
-      "sha256": "c281a7fe50f553a75e10d7db9532a93ed40cfba4ddac7a9fb44ff7c83f7c5723"
+      "bytes": 16405,
+      "sha256": "28dbcc7ded9148e16ac81c27e2e7a5caf9bed8021f25e523f9acfecf3dbd4821"
     },
     {
       "path": "site/refinement.css",
@@ -3586,8 +3586,8 @@
     },
     {
       "path": "test/receiver-template.test.cjs",
-      "bytes": 6692,
-      "sha256": "29ecc074ee30cc700c54d2bde2542e7b73722177941a23dbc5a1c1d6c305c07c"
+      "bytes": 7818,
+      "sha256": "17a71abb1205f6e80640ceeb82ad72d254911f45e70903ffd956beb9fd672ec2"
     },
     {
       "path": "test/recipient-environment.test.cjs",

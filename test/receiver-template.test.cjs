@@ -44,3 +44,11 @@ test('repeat receiver builds replace recognized output and preserve unknown fold
  assert.deepEqual((await fs.readdir(path.join(root,'release'))),[path.basename(receiver.readyRoot(root))]);
  await fs.writeFile(path.join(receiver.readyRoot(root),'manifest.json'),'{}');await assert.rejects(publishReceiver(source,{buildRoot:root}),/Preserving/);assert.equal(await fs.readFile(ready.template,'utf8'),'second receiver');
 });
+
+test('Mac delivery keeps its internal executable while branding the app and archive',async t=>{
+ const root=await fixture(t),directory=path.join(root,'release/mac-arm64'),original=path.join(directory,'Make App.app'),binary=path.join(original,'Contents/MacOS/Make App');await fs.mkdir(path.dirname(binary),{recursive:true});await fs.writeFile(binary,'native executable');
+ const {finalizeMac,findMacBundle}=require('../scripts/build-desktop.cjs');let archived;
+ const app=await finalizeMac({buildRoot:root,arch:'arm64',archive:async(folder,file)=>{archived=path.basename(folder);await fs.writeFile(file,archived);}});
+ assert.equal(path.basename(app),'Unsloppable.io.app');assert.equal(archived,'Unsloppable.io.app');assert.equal(await fs.readFile(path.join(app,'Contents/MacOS/Make App'),'utf8'),'native executable');assert.equal(await findMacBundle(directory),app);assert.equal(await fs.readFile(path.join(root,'release','Unsloppable-'+version+'-macOS-arm64.zip'),'utf8'),'Unsloppable.io.app');
+ await fs.mkdir(path.join(directory,'Unrelated.app'));await assert.rejects(findMacBundle(directory),/one complete Mac app/);
+});
