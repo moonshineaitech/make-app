@@ -8,7 +8,7 @@ Current branding and Gumroad drafts live here. Earlier Make App campaign materia
 - `assets/`: original generated lagoon artwork and current interface captures.
 - `RENDER-VERIFICATION.json`: image dimensions, image loading, text bounds and brand layout checks.
 
-The free tool and optional prepared paid kit are separate offers. Price and Gumroad publication remain seller decisions; no checkout is live. New 0.27 Mac/Linux binaries are not claimed as qualified by this campaign.
+The free tool and optional prepared paid kit are separate offers. Price and Gumroad publication remain seller decisions; no checkout is live. New 0.28.1 Mac/Linux binaries are not claimed as qualified by this campaign.
 
 Artwork uses the built-in image generation tool; typography, diagrams and screenshot composition are native editable HTML/CSS. The glass U master and its exact generation prompt are in `src/brand/GENERATION.md`.
 

@@ -1,3 +1,5 @@
+> Historical Make App campaign. For the current Unsloppable.io product, use [the current seller materials](unsloppable/README.md).
+
 # Creator Kit and campaign materials
 
 **Current branding:** Make App is now Unsloppable.io. Use the [new Unsloppable.io campaign and Gumroad drafts](unsloppable/README.md) for the 0.26 kit. The materials below describe the historical 0.23 offer and retain their original filenames.

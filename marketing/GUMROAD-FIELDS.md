@@ -1,3 +1,5 @@
+> Historical Make App campaign. For the current Unsloppable.io product, use [the current seller materials](unsloppable/README.md).
+
 # Paste-ready listing fields
 
 These are draft fields for manual Gumroad setup. No listing has been published and no price has been set in an account.

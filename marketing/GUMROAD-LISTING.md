@@ -1,3 +1,5 @@
+> Historical Make App campaign. For the current Unsloppable.io product, use [the current seller materials](unsloppable/README.md).
+
 # Make App Creator Kit — Windows
 
 **Turn a supported project folder into a desktop app you can open and share.**

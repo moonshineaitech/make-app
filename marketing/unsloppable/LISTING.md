@@ -6,11 +6,11 @@ Unsloppable.io, formerly Make App, is a local desktop packaging tool. Choose an 
 
 Your desktop export includes a project snapshot and its supported runtime, dependencies or compiled build. The recipient does not need your original project folder or an installation of Unsloppable.io. External accounts, credentials, databases, hardware and system libraries can still be requirements of your app.
 
-Version 0.27 fixes small native exports closing immediately during normal launch and chooses the smaller runner after compiling eligible desktop projects. Apps that need the desktop runtime's console, settings or service management keep it. Rebuild affected small-runner exports made with older versions; updating the converter alone cannot patch an existing exported EXE.
+This version adds creation-time source notices and one-click Rebuild latest. It also fixes small native exports closing immediately during normal launch and chooses the smaller runner after compiling eligible desktop projects. Apps that need the desktop runtime's console, settings or service management keep it. Rebuild affected small-runner exports made with older versions; updating the converter alone cannot patch an existing exported EXE.
 
 ## What you receive
 
-- **Unsloppable.io 0.27 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
+- **Unsloppable.io 0.28.1 for Windows x64:** the portable, unsigned preview converter with the new glass U identity, twenty Aero designs plus Classic, project detection, export settings, recent exports and launch checks.
 - **Three editable starter projects:** Glass Notes, Orbital Garden and CSV Summary. These are source projects you can select in the converter, learn from and change. They are not promised as separate prebuilt game EXEs in this kit.
 - **Full source archive:** the same MIT-licensed tool source, including documentation and dependency notices. Dependencies retain their own licenses.
 - **A beginner walkthrough:** start with a supplied project, create an app, find the saved file and try it from another folder.
@@ -36,7 +36,7 @@ Use the desktop app by itself. Optional independent CLI/MCP and coding-tool inte
 
 ## Compatibility and limits
 
-**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. New 0.27 Mac/Linux binaries are not qualified or included in this Windows kit. Earlier qualified public downloads retain the Make App name.
+**This prepared kit contains a Windows x64 converter.** The source also supports Mac Apple Silicon, Mac Intel, Linux x64 and Linux ARM64 host builds. New 0.28.1 Mac/Linux binaries are not qualified or included in this Windows kit. Earlier qualified public downloads retain the Make App name.
 
 Recognized packaging paths include JavaScript/TypeScript, Python, Rust, Go, Java, .NET, supported C/C++ workflows, local browser assets and completed native game builds. Recognition is not a guarantee for every framework, native extension or SDK combination. Libraries need a runnable entry point. Ruby and Docker are not standalone export paths.
 

@@ -1,3 +1,5 @@
+> Historical Make App campaign. For the current Unsloppable.io product, use [the current seller materials](unsloppable/README.md).
+
 # Welcome to Make App Creator Kit
 
 Start with **Make-App-Creator-Kit-Windows-x64.zip**. Right-click the ZIP, choose **Extract All**, then open **START-HERE.html** in the extracted folder.

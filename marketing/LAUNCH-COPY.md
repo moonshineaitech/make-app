@@ -1,3 +1,5 @@
+> Historical Make App campaign. For the current Unsloppable.io product, use [the current seller materials](unsloppable/README.md).
+
 # Ready-to-post launch copy
 
 Replace `[GUMROAD-LINK]` with the verified product URL after publishing. These are drafts; no messages or posts have been sent.
