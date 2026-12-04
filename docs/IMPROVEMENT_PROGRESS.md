@@ -1,5 +1,11 @@
 # Dependability work
 
+## Current local Windows preview: 0.31.1
+
+The [current qualification](../qa/export-reliability-0.31.1.json) covers bounded archive read-ahead, private export/download staging, exclusive output preservation and cancellation races. Native creation/rebuild/download/open, two private real projects and same-profile data retention passed. All 419 packaged source/assets matched. Unit tests: 221 passed and one platform skip; integrations: 22 passed. The unchanged 21-design interface retains its separately recorded 0.31 qualification. [Release behavior and measured performance scope](RELEASE_NOTES_0.31.1.md).
+
+The [0.30.1 five-platform qualification](../qa/native-qualification-0.30.1.json) remains a separate frozen draft. The newer patch has no newly qualified Mac/Linux binaries. The earlier ledger below is retained as historical evidence; the open gates remain applicable.
+
 This is an implementation and evidence ledger, not a claim of a perfect product. The objective is a dependable local project-to-app tool. Published 0.23 downloads retain their own qualification. The 0.24 source/interface checks and all five native targets passed at commit `488d4389ac772e0f39efb08feba86ff5bc236eae`; [all 26 draft assets were verified](../qa/release-validation-0.24.json). The release remains a draft.
 
 ## 0.24 changes

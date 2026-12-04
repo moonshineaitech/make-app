@@ -48,3 +48,5 @@ Regression checks compare the decompressed entry stream across all three profile
 The 0.31 Windows preview is checked locally. New 0.31 Mac/Linux binaries, publisher signing, physical devices and complete real-app workflows remain separate qualification gates. The independently frozen 0.30.1 cross-platform release and Gumroad kit are preserved.
 
 The optional Windows coding-tool bundle includes its own Node and matching converter. Its default builder created a fast-compressed app with global Node removed from PATH; that app opened after relocation with its original fixture unavailable. Compact was checked through the source CLI and native creator; balanced was checked on the two private real projects. Bundle manifests, all 1,351 archive members and ZIP CRCs passed. The Connect/Install launchers are prepared for manual use; no host settings were changed by these checks.
+
+Version 0.31.1 also improves [file-reading throughput and output preservation](EXPORT_RELIABILITY.md), independently of the selected compression profile. Its separate evidence records the actual current Windows converter and real-project export timings.

@@ -30,3 +30,5 @@ The complete [previous README](history/README-before-0.23-refresh.md) is preserv
 Generated user apps and private project evidence do not belong in this public repository or its release assets. The static website stays local until its owner chooses to publish it.
 
 - [Export compression](EXPORT_COMPRESSION.md): automatic balanced compression, saved app options, CLI/MCP profiles and scoped measurements.
+
+- [Export speed and file preservation](EXPORT_RELIABILITY.md): bounded read-ahead, exclusive publication, cancellation and timing fields.

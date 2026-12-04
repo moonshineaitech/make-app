@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "version": "0.31.1",
+  "scope": "Local unsigned Windows preview; not a newly qualified all-platform release",
+  "binarySourceCommit": "292fea0d76d3f71814abb718d396ade4f06f81de",
+  "format": "Existing gzip and MAKEAPP-BUNDLE-1 retained",
+  "archiveWriter": {
+    "maxReadConcurrency": 8,
+    "prefetchedSmallFilePayloadLimitBytes": 2097152,
+    "largeFilesStreamed": true,
+    "sortedOrderRetained": true,
+    "newPruning": false
+  },
+  "microbenchmark": {
+    "scope": "Warm local dependency-subtree microbenchmark, not end-to-end export speed",
+    "electron": "45.5.0",
+    "node": "v24.22.3",
+    "order": "optimized,baseline,optimized,baseline",
+    "concurrentOwnedBuild": false,
+    "samples": [
+      {
+        "mode": "optimized",
+        "elapsedMs": 1357.6834999999999
+      },
+      {
+        "mode": "baseline",
+        "elapsedMs": 3120.083
+      },
+      {
+        "mode": "optimized",
+        "elapsedMs": 1234.7287000000006
+      },
+      {
+        "mode": "baseline",
+        "elapsedMs": 2957.0795
+      }
+    ],
+    "baselineMeanMs": 3038.58125,
+    "optimizedMeanMs": 1296.2061000000003,
+    "ratio": 2.3442115030935278,
+    "entries": 7210,
+    "uncompressedBytes": 38230841,
+    "archiveBytes": 7872936,
+    "allArchiveHashesIdentical": true,
+    "archiveSha256": "fbdd2bcd238bf10a3f967332c2a2e803548b6fd42f6decf20793c6537cf8185b",
+    "wholeAppSpeedClaim": false
+  },
+  "safety": {
+    "preexistingArchivePreserved": true,
+    "neighboringTemporaryFilesPreserved": true,
+    "publicationCompetitorPreserved": true,
+    "lateCommittedDownloadPreserved": true,
+    "abortAndErrorReadersDrained": true,
+    "sourceGrowthCorruptionAndLinkTestsPassed": true
+  },
+  "nativeCreator": {
+    "packagedFilesMatched": 419,
+    "createRebuildDownloadOpenPassed": true,
+    "identityAndRecipientDataRetained": true,
+    "profileSelectedThroughUI": "compact"
+  },
+  "renderer": {
+    "changed": false,
+    "previousQualification": "0.31.0",
+    "previousDesigns": 21,
+    "currentNativeWorkflowChecked": true,
+    "allDesignSuiteRepeated": false
+  },
+  "realProjects": [
+    {
+      "type": "TypeScript application",
+      "sourceFingerprintMatched": true,
+      "exportElapsedMs": 137360,
+      "archivePackingMs": 122051,
+      "archiveReadConcurrency": 8,
+      "bytes": 444751274,
+      "runnerKind": "electron",
+      "priorVersionComparison": {
+        "previousVersion": "0.31.0",
+        "samePayloadHash": true,
+        "previousBytes": 444750961,
+        "currentBytes": 444751274,
+        "previousArchiveBytes": 330184549,
+        "currentArchiveBytes": 330184549,
+        "sameFiles": true,
+        "sameUncompressedBytes": true
+      },
+      "scope": "Real application page and local storage in an isolated receiving profile, with bundled runtime; not molecular-workflow or authenticated-service validation.",
+      "creationTimeSourceReview": {
+        "status": "unknown",
+        "complete": false,
+        "checkedFiles": 7911,
+        "reason": "time-limit"
+      }
+    },
+    {
+      "type": "Godot source game",
+      "sourceFingerprintMatched": true,
+      "exportElapsedMs": 53937,
+      "archivePackingMs": 4680,
+      "archiveReadConcurrency": 8,
+      "bytes": 125161606,
+      "runnerKind": "native",
+      "priorVersionComparison": {
+        "previousVersion": "0.31.0",
+        "samePayloadHash": false,
+        "previousBytes": 125161540,
+        "currentBytes": 125161606,
+        "previousArchiveBytes": 124692431,
+        "currentArchiveBytes": 124692460,
+        "sameFiles": true,
+        "sameUncompressedBytes": false
+      },
+      "scope": "Real Godot source export and headless process startup/shutdown; not a gameplay playtest.",
+      "creationTimeSourceReview": {
+        "status": "unchanged",
+        "complete": true,
+        "checkedFiles": 1141
+      }
+    }
+  ],
+  "sameReceivingProfileUpdate": {
+    "sameAppIdentity": true,
+    "savedDataRetained": true,
+    "runs": [
+      {
+        "version": "0.31.0",
+        "passed": true,
+        "storedDataRetained": true,
+        "settingsMenu": true,
+        "observedOpenMilliseconds": 15000
+      },
+      {
+        "version": "0.31.1",
+        "passed": true,
+        "storedDataRetained": true,
+        "settingsMenu": true,
+        "observedOpenMilliseconds": 15000
+      }
+    ]
+  },
+  "codingTools": {
+    "completeWindowsBundle": true,
+    "bundledNode": true,
+    "defaultBuilderVerified": true,
+    "globalNodeAbsentFromPath": true,
+    "sourceFixtureUnavailable": true,
+    "relocatedAppOpened": true,
+    "settingsChanged": false,
+    "archive": {
+      "passed": true,
+      "file": "Unsloppable-Coding-Tools-Windows-x64.zip",
+      "bytes": 283255632,
+      "sha256": "20d075ab4ab68e1793e1d264b33924def79f87be4e5bc7430921526f0a4e4c1c",
+      "filesVerified": 1351,
+      "crcPassed": true,
+      "allContentHashesMatched": true,
+      "privateApplicationsIncluded": false,
+      "settingsChanged": false
+    }
+  },
+  "tests": {
+    "unitPassed": 221,
+    "unitSkipped": 1,
+    "integrationPassed": 22
+  },
+  "currentMacLinuxBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "privateAppsPublished": false,
+  "releasePublished": false,
+  "gumroadPublished": false
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "version": "0.31.1",
+  "sourceCommit": "292fea0d76d3f71814abb718d396ade4f06f81de",
+  "platform": "Windows x64",
+  "bytes": 241928779,
+  "sha256": "769b9625e4ec9fbff8cdcb2160bbcc673f97e91fdbe7c1f4236b07fd4b045508",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 419,
+  "nativeCreator": true,
+  "compressionProfile": "compact",
+  "compressionSelectedThroughUI": true,
+  "rebuildIdentityRetained": true,
+  "recipientDataRetained": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "renderer": {
+    "unchangedSince": "0.31.0",
+    "previousDesigns": 21,
+    "currentNativeCreatorChecked": true
+  },
+  "unitTests": {
+    "passed": 221,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 22,
+    "failed": 0
+  },
+  "macLinuxCurrentBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "privateProjectsIncluded": false,
+  "gumroadPublished": false
+}

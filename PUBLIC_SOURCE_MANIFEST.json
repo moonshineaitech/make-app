@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceVersion": "0.31.0",
+  "sourceVersion": "0.31.1",
   "generatedForReview": true,
   "contentBasis": "Committed Git blob bytes (LF for text), excluding this manifest",
   "files": [
@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18325,
-      "sha256": "94e532ba91ddd5b63b12d2d428df018479d09ed0952b1122cfd5bb19259069bc"
+      "bytes": 18933,
+      "sha256": "6f43f49ecf05d6ebbfd0a9d5d9f91d04dfe3d5b569a18a49a4e6d21d86e2e207"
     },
     {
       "path": "SECURITY.md",
@@ -131,8 +131,13 @@
     },
     {
       "path": "docs/EXPORT_COMPRESSION.md",
-      "bytes": 4556,
-      "sha256": "4f2d2137d09106b5d1284c7eedf5edcfb317b68208291a0b9907133c29a4fe75"
+      "bytes": 4811,
+      "sha256": "c7341b1359a0f05a8f52efecdd732cd2210906cf554b78a54f1301e293f65b26"
+    },
+    {
+      "path": "docs/EXPORT_RELIABILITY.md",
+      "bytes": 3218,
+      "sha256": "dc5a83e6c43e61158b7373ee6006554131be79a141d1537ed942d854e8a48c23"
     },
     {
       "path": "docs/GETTING_STARTED.md",
@@ -151,8 +156,8 @@
     },
     {
       "path": "docs/IMPROVEMENT_PROGRESS.md",
-      "bytes": 5083,
-      "sha256": "141698e0a26aed0524b82bff02a209a4c3c7295b8dd05378c79e3483bc12c8dc"
+      "bytes": 5961,
+      "sha256": "1272f069e1e937b17ae18bf9070410cc1caf823e447b87c84b1e36de97789c8f"
     },
     {
       "path": "docs/INTERFACE.md",
@@ -176,8 +181,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 2947,
-      "sha256": "0982129a63ae2af53004a93b1a8546d9d9164cec75afeeaf820263f82457a5e6"
+      "bytes": 3086,
+      "sha256": "66e9bed66163718c8fae2245242381af28ca26aae6ecccfa61713cba279a6cd8"
     },
     {
       "path": "docs/REBRAND.md",
@@ -191,8 +196,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 45642,
-      "sha256": "1ebf9a708384342d90db252a377980219f4e0b34e6eeab96dd03f1ed67481b70"
+      "bytes": 48639,
+      "sha256": "0471c452ec6bf37164b7b280f7b553fb5aee78d25fb0298816169352238e7147"
     },
     {
       "path": "docs/RELEASE_NOTES_0.28.1.md",
@@ -223,6 +228,11 @@
       "path": "docs/RELEASE_NOTES_0.30.md",
       "bytes": 1856,
       "sha256": "c696271bc730fa607c2c0e8bd8ea0e13fee3b141b439ccf77e78b89ecba89fd9"
+    },
+    {
+      "path": "docs/RELEASE_NOTES_0.31.1.md",
+      "bytes": 2991,
+      "sha256": "7856c19174e46993a83a9275c2a6e2a7777b7aa640dc0d2cb7ca8e054251ff1e"
     },
     {
       "path": "docs/RELEASE_NOTES_0.31.md",
@@ -522,7 +532,7 @@
     {
       "path": "integrations/codex/.codex-plugin/plugin.json",
       "bytes": 1456,
-      "sha256": "f94075e8c41cd1fef8db6371fc958ce025f3b32fc67c791f12ef20dc70284d1b"
+      "sha256": "bf5b932cd48cc66a33bd4517c22031745501e1519ea8ef178329b6bdb0798605"
     },
     {
       "path": "integrations/codex/.mcp.json",
@@ -547,17 +557,17 @@
     {
       "path": "integrations/codex/package-lock.json",
       "bytes": 6780,
-      "sha256": "9f2ec8e2e5634f45a92fcaabf34a8590266991f9812da5485d3c5a0c09a8299e"
+      "sha256": "fad0ef984496ea08c311eb208c4d7ade6cf01a4694627dc5a77d44905b4579af"
     },
     {
       "path": "integrations/codex/package.json",
       "bytes": 486,
-      "sha256": "2abe10a8f97aa8c73adbd5db2d2a9fa83c653ab9b8e35e7a6e3f990273e6ec9f"
+      "sha256": "3ef362600a781274f71a37002a4d68747bd1891389250fc9125756adf902dd75"
     },
     {
       "path": "integrations/codex/plugin.json",
       "bytes": 1835,
-      "sha256": "557445876bba5b9c7014a76a18a4be4247ea184a57856751a9c779ed1f296600"
+      "sha256": "3a0c20b4ba0cdfa691b7f23083db1ecee50c30190778856c256d9ad944284fce"
     },
     {
       "path": "integrations/codex/scripts/harnesses.cjs",
@@ -987,12 +997,12 @@
     {
       "path": "package-lock.json",
       "bytes": 114669,
-      "sha256": "8210c3955ff14302775900277e145ac760ed312c714ffecde113cdf59d5aba9a"
+      "sha256": "31a80d6911d51c678ac342c17a1b9ab3fa99ac77fafd38756e9bd85b0275d8ca"
     },
     {
       "path": "package.json",
       "bytes": 5061,
-      "sha256": "866b9e9ce4a09ee35b3a476851c7ef8517f0c085814dc830e267cb3bbc1c0303"
+      "sha256": "01292c4fed163129009b0eb7d3929410730fdd5474146f2564b0f3ee96fa54f9"
     },
     {
       "path": "qa/README.md",
@@ -1013,6 +1023,11 @@
       "path": "qa/export-compression-0.31.json",
       "bytes": 4230,
       "sha256": "0c35e7fa3f4088e553de3412ed2d9c36d03e372bf12b49e66faf39a79c5a384d"
+    },
+    {
+      "path": "qa/export-reliability-0.31.1.json",
+      "bytes": 5221,
+      "sha256": "ba370476c7613a0f4631cd30073de195773db7ae40377c3de5b2d51735881dc7"
     },
     {
       "path": "qa/fingerprint-performance-0.8.json",
@@ -1103,6 +1118,11 @@
       "path": "qa/local-validation-0.30.json",
       "bytes": 1439,
       "sha256": "c27d67cc73e101742f74f3a16e1cb85aaa7fbc879e99f99d45cd85a3731a5cf2"
+    },
+    {
+      "path": "qa/local-validation-0.31.1.json",
+      "bytes": 1001,
+      "sha256": "7c0901da8c59aa248ff2b103bac6ed4c45db9aa34d0ba1b71699f01f03ab05fb"
     },
     {
       "path": "qa/local-validation-0.31.json",
@@ -1501,8 +1521,8 @@
     },
     {
       "path": "src/bundle-archive.cjs",
-      "bytes": 10837,
-      "sha256": "3dd08b53f3c141d955e73dceffce61e24ec487b74f9f3ee535a5906e88219556"
+      "bytes": 13625,
+      "sha256": "53c4f07555651b2c74bb6a7bebc44bee85906ae591bdb1b589238b6097199c6b"
     },
     {
       "path": "src/cli.cjs",
@@ -1566,8 +1586,8 @@
     },
     {
       "path": "src/download-export.cjs",
-      "bytes": 5847,
-      "sha256": "1c831e70f611fcf2f3e40684f8c864b317b4e6b2e0a2071fce67f0e9b895b5f3"
+      "bytes": 5858,
+      "sha256": "bde08ef3ec8182b5fb1862622d0df9a0b40de8d8eea27d6541a7b92d419bcbdd"
     },
     {
       "path": "src/download-policy.cjs",
@@ -1586,8 +1606,8 @@
     },
     {
       "path": "src/executable.cjs",
-      "bytes": 8669,
-      "sha256": "bc94696a0c6d890946f85a25074566f05c7f98a6e47ec931feefc401fc807cd4"
+      "bytes": 9395,
+      "sha256": "594341b133bea8d17788feaa2b55ca9fce1b3bcee17b63ead1d3c5f7bc510145"
     },
     {
       "path": "src/execution-plan.cjs",
@@ -3613,6 +3633,16 @@
       "path": "test/output-path.test.cjs",
       "bytes": 949,
       "sha256": "88fb4a0af6c724afc60bf813ee9ec8d633c5b87ef0892f8725e5371aff34707f"
+    },
+    {
+      "path": "test/output-safety.test.cjs",
+      "bytes": 3906,
+      "sha256": "a3efb5ecf4eed6b9be4e81f121601982391d4a08367c5a56d5857176dfaf8b6b"
+    },
+    {
+      "path": "test/pack-io.test.cjs",
+      "bytes": 5720,
+      "sha256": "67a28ee2c5c451194d734c2868d26441500a6306942123f6fee038a7cb3f3664"
     },
     {
       "path": "test/package-managers.test.cjs",
