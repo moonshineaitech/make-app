@@ -9,6 +9,7 @@
  function open(){for(const id of ['app-views','theme-picker','project-information'])if($(id).open)$(id).close();draw();if(!dialog.open)dialog.showModal();$('export-settings-title').focus({preventScroll:true});if(state.completed?.executable)(reviewNote.hidden?$('latest-export'):reviewNote).scrollIntoView({block:'center'});}
  function draw(){
   const host=state.platform,target=state.target,web=state.format==='web';for(const id of ['choose-godot-editor','choose-godot-template'])$(id).disabled=!!state.busy;
+  $('export-compression-section').hidden=web;$('export-compression').value=state.compression||'balanced';$('export-compression').disabled=!!state.busy;$('export-compression-hint').textContent={balanced:'Smaller downloads with a balanced creation time. Keeps all project files.',fast:'Create faster; the finished file may be larger. Keeps all project files.',compact:'Spend more time compressing for a potentially smaller download. Keeps all project files.'}[state.compression||'balanced'];
   $('desktop-targets').hidden=web;$('export-desktop').setAttribute('aria-pressed',String(!web));$('export-web').setAttribute('aria-pressed',String(web));
   $('export-save-section').hidden=web||!!window.makeApp.preview;$('export-ask-save').checked=$('ask-save').checked;$('export-ask-save').disabled=!!state.busy;
   $('export-options-button').dataset.ready=String(web||!target||target.buildable);
@@ -30,6 +31,7 @@
   for(const id of ['export-desktop','export-web','show-latest-output','check-latest-output','copy-output','another-app'])$(id).disabled=!!state.busy;
  }
  for(const button of dialog.querySelectorAll('[data-target-platform]'))button.onclick=()=>{const os=button.dataset.targetPlatform,choices=state.platform.targets.filter(t=>t.platform===os),choice=choices.find(t=>t.arch===state.platform.arch)||choices[0];controller.selectTarget(os,choice.arch);};
+ $('export-compression').onchange=()=>controller.setCompression($('export-compression').value);
  $('export-architecture').onchange=()=>controller.selectTarget(state.target.platform,$('export-architecture').value);
  $('export-ask-save').onchange=()=>{$('ask-save').checked=$('export-ask-save').checked;$('ask-save').dispatchEvent(new Event('change'));};
  $('use-this-computer').onclick=()=>controller.selectTarget(state.platform.platform,state.platform.arch);

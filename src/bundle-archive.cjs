@@ -5,7 +5,8 @@ const MAGIC=Buffer.from('MAKEAPP-BUNDLE-1\n'),MAX_BYTES=32*1024**3,MAX_FILES=500
 function safe(value){if(typeof value!=='string'||!value||value.length>4096||/[\\:\x00-\x1f]/.test(value)||value.startsWith('/')||value.split('/').some(p=>!p||p==='.'||p==='..'||/[. ]$/.test(p)||/^(con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(p)))throw Error('Unsafe bundled path: '+String(value).slice(0,100));return value;}
 function within(root,file){const rel=path.relative(root,file);return rel===''||rel!=='..'&&!rel.startsWith('..'+path.sep)&&!path.isAbsolute(rel);}
 async function digest(file,{offset=0,bytes,signal,onProgress=()=>{}}={}){const h=crypto.createHash('sha256');let completed=0,last=0;onProgress({phase:'verify',completedBytes:0,totalBytes:bytes});for await(const b of sync.createReadStream(file,{start:offset,...(bytes!==undefined?{end:offset+bytes-1}:{})})){signal?.throwIfAborted();h.update(b);completed+=b.length;if(Date.now()-last>=200){onProgress({phase:'verify',completedBytes:completed,totalBytes:bytes});last=Date.now();}}signal?.throwIfAborted();onProgress({phase:'verify',completedBytes:completed,totalBytes:bytes});return h.digest('hex');}
-async function pack(roots,destination,{filter=()=>true,onLog=()=>{},signal,resolveLink}={}){
+async function pack(roots,destination,{filter=()=>true,onLog=()=>{},signal,resolveLink,compression}={}){
+ const profile=require("./compression.cjs").select(compression);
  let files=0,total=0,links=0,last=Date.now();const mappings=await Promise.all(roots.map(async r=>({...r,source:await fs.realpath(r.source)})));
  const header=value=>{const json=Buffer.from(JSON.stringify(value));if(json.length>16384)throw Error('Bundle entry header is too large.');const size=Buffer.alloc(4);size.writeUInt32LE(json.length);return Buffer.concat([size,json]);};
  async function* walk(mapping,from,relative){signal?.throwIfAborted();if(!await filter(from,relative,mapping))return;const name=safe(mapping.prefix+(relative?'/'+relative.split(path.sep).join('/') :'')),stat=await fs.lstat(from);if(++files>MAX_FILES)throw Error('Project exceeds the bundle file limit.');
@@ -34,7 +35,7 @@ async function pack(roots,destination,{filter=()=>true,onLog=()=>{},signal,resol
   if(Date.now()-last>3000){onLog('Bundling '+files+' files ('+Math.round(total/1048576)+' MB)…\n');last=Date.now();}
  }
  async function* entries(){yield MAGIC;for(const mapping of mappings)yield* walk(mapping,mapping.source,'');yield Buffer.alloc(4);}
- try{await pipeline(Readable.from(entries()),zlib.createGzip({level:1}),sync.createWriteStream(destination,{flags:'wx',mode:0o600}),{signal});return{bytes:(await fs.stat(destination)).size,sha256:await digest(destination),files,links,uncompressedBytes:total};}catch(e){await fs.rm(destination,{force:true});throw e;}
+ try{await pipeline(Readable.from(entries()),zlib.createGzip({level:profile.level}),sync.createWriteStream(destination,{flags:'wx',mode:0o600}),{signal});return{bytes:(await fs.stat(destination)).size,sha256:await digest(destination),files,links,uncompressedBytes:total,compressionProfile:profile.profile,compressionLevel:profile.level};}catch(e){await fs.rm(destination,{force:true});throw e;}
 }
 async function unpack(file,destination,{offset=0,bytes,sha256,signal,linkRoot=destination,onProgress=()=>{},uncompressedBytes,files}={}){
  if(!Number.isSafeInteger(offset)||offset<0||!Number.isSafeInteger(bytes)||bytes<=0||!Number.isSafeInteger(offset+bytes)||!/^[a-f0-9]{64}$/.test(sha256||''))throw Error('Invalid bundled project descriptor.');if(await digest(file,{offset,bytes,signal,onProgress})!==sha256)throw Error('Bundled project failed its integrity check.');

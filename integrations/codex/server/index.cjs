@@ -19,7 +19,7 @@ server.registerTool('inspect_project', {
 server.registerTool('make_executable', {
   title: 'Make an app for this project',
   description: 'Create a native app for this host or export an existing static build with format web. Only path is required. Output defaults to a fresh name in the sibling Make App Outputs folder. Packaging may run dependency/build scripts in a temporary snapshot. The finished app is not automatically opened. Standalone desktop apps include their project and supported runtime; the original source folder and Unsloppable.io are not required on the receiving computer. Returns a private local downloadFile for manual sharing. Web exports need HTTPS hosting.',
-  inputSchema: z.object({ path: z.string().min(1), output: z.string().min(1).optional(), target: z.string().optional(), format: z.enum(['desktop', 'web']).optional() }),
+  inputSchema: z.object({ path: z.string().min(1), output: z.string().min(1).optional(), target: z.string().optional(), format: z.enum(['desktop', 'web']).optional(), compression: z.enum(['balanced','fast','compact']).optional() }),
   annotations: { ...localWrite, openWorldHint: true }
 }, guarded(service.make));
 server.registerTool('list_projects', {

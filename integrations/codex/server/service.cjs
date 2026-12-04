@@ -42,7 +42,8 @@ async function defaultOutput(root, format) {
   throw new Error('Choose an output path; too many apps with this name already exist.');
 }
 
-async function make({ path: source, output, target, format = 'desktop' }) {
+async function make({ path: source, output, target, format = 'desktop', compression }) {
+  const compressionProfile=require('./runtime/compression.cjs').select(compression).profile;
   if (!['desktop', 'web'].includes(format)) throw new Error('Choose desktop or web output.');
   const root = await projectPath(source);
   output ||= await defaultOutput(root, format);
@@ -57,7 +58,7 @@ async function make({ path: source, output, target, format = 'desktop' }) {
   try {
     await new Promise((resolve, reject) => {
       const invocation = platform.builderCommand(executable, ['--make-executable', root, '--downloadable', '--output=' + output,
-        '--result-file=' + resultFile, ...(target ? ['--target=' + target] : [])]);
+        '--result-file=' + resultFile, '--compression=' + compressionProfile, ...(target ? ['--target=' + target] : [])]);
       const child = spawn(invocation.command, invocation.args, {
         env: { ...process.env, ...(process.platform === 'linux' ? { APPIMAGE_EXTRACT_AND_RUN: '1' } : {}) },
         shell: false, windowsHide: true, stdio: 'ignore'
