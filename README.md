@@ -14,7 +14,7 @@ Already made a small app or game with Codex or another coding tool? Unsloppable.
 
 [Quick start](docs/GETTING_STARTED.md) · [Technical specifications](docs/TECHNICAL_SPECIFICATIONS.md) · [Codex](docs/CODEX.md) · [Other coding tools](docs/HARNESSES.md) · [All documentation](docs/README.md)
 
-![Make App 0.23 desktop creator, before the Unsloppable.io rebrand](docs/assets/make-app-0.23.png)
+![Unsloppable.io creator interface preview with sample projects](marketing/unsloppable/assets/creator-midnight.png)
 
 <a id="direct-downloads"></a>
 <a id="choose-your-download"></a>
@@ -25,7 +25,7 @@ Already made a small app or game with Codex or another coding tool? Unsloppable.
 
 **Current release: [0.23.0](https://github.com/moonshineaitech/make-app/releases/tag/v0.23.0), public preview.** Builds are unsigned; Mac builds are not Apple notarized. Native acceptance passed for all five targets below. [Evidence and remaining gates](docs/VALIDATION.md).
 
-**Source development: 0.26, Unsloppable.io rebrand.** Windows, macOS and Linux packaging now use the new product name and native icon assets. New branding alone does not certify new platform binaries: the public downloads below remain the qualified 0.23 Make App preview. The [locally qualified 0.25 Windows candidate](qa/local-validation-0.25.json) introduced a read-only build review, free-space information, named settings and Godot tool guidance. Version 0.26 retains those changes and the [0.24.1 window-fit improvements](qa/local-validation-0.24.1.json). [0.24 draft qualification](qa/release-validation-0.24.json) · [Changes and open gates](docs/IMPROVEMENT_PROGRESS.md).
+**Source development: 0.26, Unsloppable.io rebrand.** The [local Windows qualification](qa/local-validation-0.26.json) passed creation, downloading, standalone opening, launch checks, recent apps and window controls; all 401 packaged runtime/template/assets matched source. Windows, macOS and Linux packaging use the new name and native icon assets. New branding alone does not certify new Mac/Linux binaries: the public downloads below remain the qualified 0.23 Make App preview. Version 0.26 retains the [0.25 build review](qa/local-validation-0.25.json) and [0.24.1 window-fit improvements](qa/local-validation-0.24.1.json). [Rebrand compatibility](docs/REBRAND.md) · [Gumroad drafts](marketing/unsloppable/README.md) · [0.24 draft qualification](qa/release-validation-0.24.json).
 
 | Your computer | Download the app | Optional Codex / CLI / MCP bundle |
 | --- | --- | --- |

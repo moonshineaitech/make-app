@@ -1,0 +1,34 @@
+{
+  "version": "0.26.0",
+  "product": "Unsloppable.io",
+  "sourceCommit": "0c0b8e34d027468793ce24dfcb56dc275178845f",
+  "bytes": 156768970,
+  "sha256": "47802c71df584ad3df5225708eddbc24fa40455d612c479c29a633f13fd02396",
+  "platform": "Windows x64",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 401,
+  "nativeCreator": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "preflightReview": true,
+  "compactExportFits": true,
+  "unitTests": {
+    "passed": 163,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "themeLayouts": 42,
+  "campaignImages": 9,
+  "githubActionsDispatched": false,
+  "macLinux026Qualified": false,
+  "privateProjectsIncluded": false,
+  "publishedToGumroad": false
+}
