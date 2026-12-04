@@ -1010,6 +1010,11 @@
       "sha256": "b6aa9c791a8145336247d93291f3e217e23a66ade76a7132df924229416671fb"
     },
     {
+      "path": "qa/real-source-review-0.28.json",
+      "bytes": 869,
+      "sha256": "dfcb4e0e61a7fd85b924eac81b8d8d12b41ab4a5ff408bc2bd9f50b43f3dd5f5"
+    },
+    {
       "path": "qa/release-validation-0.22.json",
       "bytes": 9704,
       "sha256": "bd85045d666bf365e8b8c5e43b8413d55ade8479f827e8b8e44b1376d65f3fa7"
@@ -1306,13 +1311,13 @@
     },
     {
       "path": "src/creator-smoke.cjs",
-      "bytes": 14246,
-      "sha256": "ea6c42d95432e9371829f734d7c85c822243e96b401a80b1ab5f6ced0afc4914"
+      "bytes": 14367,
+      "sha256": "90b012c84f83a4ddc28ec065f74013b0202e56053da184b1e6d81ecabedeac91"
     },
     {
       "path": "src/creator-source-review-smoke.cjs",
-      "bytes": 2559,
-      "sha256": "2b2a1c55c26deefdf7393936821697b30995d66a26f184599533bbe21947c5aa"
+      "bytes": 2806,
+      "sha256": "67d720db9b1ba93fdaa13bce1376ee071d5c7233fb52ccd5b7a621ebb56f7e10"
     },
     {
       "path": "src/diagnostics.cjs",

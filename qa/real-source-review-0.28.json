@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "version": "0.28.0",
+  "realGodotSource": true,
+  "sourceReview": {
+    "schemaVersion": 1,
+    "status": "changed",
+    "method": "file-metadata",
+    "complete": true,
+    "checkedFiles": 1141,
+    "changedFiles": 6,
+    "capturedAt": 1796366791653,
+    "checkedAt": 1796366841880
+  },
+  "descriptorReviewMatches": true,
+  "runnerKind": "native",
+  "bytes": 130425955,
+  "sourceFingerprintStableAcrossBuild": false,
+  "headlessStartupPassed": true,
+  "scope": "Real source-review metadata, standalone export and bounded headless startup; not gameplay or content-level source certification.",
+  "testedConverterSourceCommit": "b6fede9",
+  "testedConverterSha256": "f7b8241195eb7759ff30ff027596d7a3134238892a5d1b6e39936ef457326c2a",
+  "productionSourcesEquivalentAfterTestHarnessReordering": true,
+  "productionSourceAndAssetFilesCompared": 403
+}
