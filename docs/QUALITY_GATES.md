@@ -15,7 +15,7 @@ The objective is a dependable local converter. These gates are evidence requirem
 | Updates and recovery | Rebuild retains identity; closed-app backup/restore retains previous profile | Arbitrary app schema migration and executable-version rollback |
 | Export size | Eligible Windows native apps use a small Rust runner; editor histories/caches omitted | Smaller browser runtime and dependency-level pruning with compatibility proof |
 | Performance | Streamed compression/extraction, cached preparation and visible progress | Cold/warm benchmarks on representative low-spec devices |
-| Services and credentials | External requirements remain explicit; common secret files excluded | Per-project setup diagnostics and secret handling review for unusual formats |
+| Services and credentials | Required recipient settings screen, native settings menu, encrypted or session-only values and reset recovery; common secret files excluded | Unusual configuration formats, actual provider authentication and independent secret-handling review |
 | Failure recovery | Actionable Create guidance, cancellation, moved-export reconnect and bounded launch checks | Crash/power-loss and disk-pressure fault matrix |
 | Security | Sandboxed renderers, scoped IPC, checked archives, safe paths and gesture/origin-gated file export | Independent review and maintained dependency response process |
 | Publisher trust | Hashes, source provenance and third-party notices | Publisher signing, Apple notarization and OS trust acceptance |

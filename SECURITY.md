@@ -1,6 +1,6 @@
 # Security
 
-Use Make App with trusted projects. The generated executable can run setup scripts, builds and application code with the user's account permissions. Windows Job Objects and macOS/Linux process groups manage process lifetime; they do not isolate files, credentials or the network.
+Use Unsloppable.io with trusted projects. The generated executable can run setup scripts, builds and application code with the user's account permissions. Windows Job Objects and macOS/Linux process groups manage process lifetime; they do not isolate files, credentials or the network.
 
 The desktop preview is unsigned and macOS distribution is not notarized. Release SHA-256 checksums detect corruption and allow comparison with the published release; they do not replace Authenticode signing. GitHub artifact attestations apply only when the corresponding hosted build has produced them.
 

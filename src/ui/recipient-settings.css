@@ -1,0 +1,27 @@
+.recipient-settings{height:100vh;overflow:hidden}
+.recipient-settings main{box-sizing:border-box;margin:0 auto;max-width:650px;width:100%;height:100vh;padding:24px;display:flex;flex-direction:column;overflow:hidden}
+.recipient-settings main>.eyebrow,.recipient-settings main>h1,.recipient-settings main>p{flex:none}
+.recipient-settings h1{max-height:20vh;overflow:auto}
+#settings-form{display:flex;flex-direction:column;flex:1;min-height:0}
+#settings-scroll{flex:1;min-height:0;overflow-y:auto;padding:4px;scroll-padding:10px}
+#settings-locked{min-height:0;overflow:auto}
+.recipient-settings .actions,#settings-status{flex:none}
+.recipient-settings .actions{margin:8px 0 0}
+@media(max-height:480px){.recipient-settings main{padding:12px 20px}.recipient-settings main>p{font-size:14px;line-height:1.4;margin:6px 0}.recipient-settings h1{font-size:22px;margin:5px 0}}
+.recipient-settings h1{font-size:28px;overflow-wrap:anywhere}
+.recipient-settings label.setting{display:block;margin:22px 0;color:var(--ink);font-size:15px}
+.setting-name{display:block;font-family:var(--mono);font-size:14px;overflow-wrap:anywhere;margin-bottom:7px}
+.setting-hint{font:13px/1.5 var(--font);color:var(--secondary);display:block;margin:6px 0}
+.setting-row{display:flex;gap:8px;align-items:stretch}
+.setting-row input{flex:1;min-width:0;font-family:var(--font)}
+.setting-row button{background:var(--solid);color:var(--ink);border:1px solid var(--line);padding:8px 12px;font-size:13px;min-width:60px}
+.recipient-settings .remove,.recipient-settings .remember{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink);line-height:1.6}
+.recipient-settings input[type=checkbox]{width:20px;min-width:20px;min-height:20px;height:20px;padding:0;accent-color:var(--accent);margin:2px 0}
+.recipient-settings .remove{margin-top:9px;font-size:13px}
+.remember small{display:block;color:var(--secondary);font-size:13px}
+#settings-status{min-height:24px;overflow-wrap:anywhere}
+#settings-status[data-error=true]{color:var(--danger)}
+.recipient-settings .foot{font-size:13px;line-height:1.65}
+.recipient-settings [hidden]{display:none!important}
+.recipient-settings button:focus-visible,.recipient-settings input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.recipient-settings #cancel{background:var(--solid);color:var(--ink);border:1px solid var(--line)}

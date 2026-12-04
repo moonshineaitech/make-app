@@ -24,6 +24,7 @@ async function prepare(record,{signal,onLog=()=>{},toolCache,prepareRuntime=true
  const relative=(prefix,base,file)=>prefix+(file===base?'':'/'+path.relative(base,file).split(path.sep).join('/'));
  try{
   sourceBaseline=await sourceReview.capture(record,{signal});
+  const recipientSettingNames=require('./recipient-environment.cjs').names({...record,recipientSettingNames:await require('./build-preflight.cjs').exampleSettings(record.root)});
   const excludedRoots=await ignoredOutputs(record),projectFilter=(file,relative,mapping)=>mapping.prefix==='project'&&excludedRoots.has(relative.split(path.sep)[0])?false:filter(file,relative,mapping);if(excludedRoots.size)onLog('Excluding ignored generated folders: '+[...excludedRoots].join(', ')+'.\n');
   if(record.kind==='url')throw Error('A website URL cannot be made into an offline standalone app. Choose its local project instead.');
   let linked=0;const resolveLink=node?({relative,mapping,target})=>(mapping.prefix==='project'&&relative.split(path.sep).includes('node_modules')||mapping.role==='dependency')?{source:target,prefix:'dependencies/linked-'+(++linked),role:'dependency'}:null:undefined;
@@ -40,7 +41,7 @@ async function prepare(record,{signal,onLog=()=>{},toolCache,prepareRuntime=true
   if((compiled||python)&&prepareRuntime){await writable();const ready=await require('./portable-languages.cjs').prepare(current,cache,{signal,onLog});current=ready.record;root=current.root;Object.assign(environment,ready.environment);roots.push(...ready.roots);}
   else if(record.adapter!=='godot'&&!node&&prepareRuntime&&requirements.some(r=>!['sh','bash','powershell','pwsh'].includes(r))&&!['static','tool'].includes(record.kind))throw Error('This project requires '+requirements.join(', ')+'. A standalone packaging adapter is needed for that runtime.');
   if(includeProcessBroker){roots.push({source:require('./process-broker.cjs').location(),prefix:'tools/process.exe'});const notices=process.resourcesPath&&path.join(process.resourcesPath,'native-licenses');roots.push({source:notices&&require('node:fs').existsSync(notices)?notices:path.join(__dirname,'../native/lean/licenses'),prefix:'licenses/make-app-runtime'});}
-  roots.unshift({source:root,prefix:'project'});const exported=clean(current);if(prepared){exported.plan={...exported.plan,setup:[]};}
+  roots.unshift({source:root,prefix:'project'});const exported=clean(current);if(exported.plan&&recipientSettingNames.length)exported.recipientSettingNames=recipientSettingNames;if(prepared){exported.plan={...exported.plan,setup:[]};}
   const packed=await archive.pack(roots,bundleFile,{filter:projectFilter,onLog,signal,resolveLink});
   const latest=await sourceReview.capture(record,{signal}),review=prepared?sourceReview.compare(sourceBaseline,latest):sourceReview.assertStable(sourceBaseline,latest);
   if(review.status==='changed')onLog('Your source changed after its snapshot was captured. This app is ready; rebuild to include newer edits.\n');else if(review.status==='unknown')onLog('Source-file comparison was incomplete. The app contains the files captured during creation.\n');

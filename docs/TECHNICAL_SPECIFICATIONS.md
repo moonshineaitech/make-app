@@ -186,3 +186,7 @@ Project code runs with account permissions. Renderer sandboxing, scoped IPC, saf
 **Check launch** runs a temporary receiving instance under the account, validates initial page/process/tool startup and stops its instance. It is bounded and cancellable, but can contact the app's services. It does not prove full business functionality, gameplay, credential access, GPU behavior or every SDK/framework combination.
 
 The 0.23 release has five successful native target jobs and source/interface verification for the exact binary source SHA. `BUILD-VERIFICATION.json` is a verification receipt, not a reproducible-build or publisher-attestation certification. Signing/notarization, broader clean-machine coverage, physical mobile testing and manual screen-reader/high-DPI acceptance remain separate gates. [Validation](VALIDATION.md) · [Security](../SECURITY.md) · [Privacy](../PRIVACY.md) · [Release process](RELEASING.md).
+
+## Recipient runtime settings
+
+Version 0.29 exports can carry validated setting names from requiredEnv and bounded example files. A trusted native settings document provides masked input, encrypted or session-only storage, explicit reset recovery and restart. Values are not added to export metadata. This applies to runtime environment variables, not browser build-time substitution or API-account provisioning. [Full behavior and limits](RECIPIENT_SETTINGS.md).

@@ -19,3 +19,7 @@ For desktop-runtime exports, Recent apps → App data opens the managed profile,
 Restoration validates the backup identity and payload checksum, refuses redirected files, prepares the copy before replacing the profile, and retains the previous profile beside it. Cached code is extracted again on the next launch. The prior profile is a recovery copy, not an automatic application-version rollback. Schema compatibility still belongs to the project. Native games can keep their saves outside this profile; use their framework’s backup instructions. Older runtimes did not hold the new lease, so close all versions before backup.
 
 On Windows, extracted desktop-runtime payloads use a shorter app-specific cache below LOCALAPPDATA/MakeApp/apps. A 128-bit filename prefix is only a cache key; reuse still requires the complete SHA-256 completion marker and verified extraction. This avoids native-tool spawn failures caused by long profile paths. Browser storage and MAKE_APP_DATA_DIR retain their stable profile location. This cache is regenerable and is not included in data backups.
+
+## Recipient connection settings
+
+Desktop-runtime exports from 0.29 can ask for missing declared values before opening and expose App settings in their native menu. Remembered values are encrypted in the private profile; session-only entries disappear when the process exits. Reset retains the previous credentials file and keeps saved work intact. [Setup, recovery and limits](RECIPIENT_SETTINGS.md).

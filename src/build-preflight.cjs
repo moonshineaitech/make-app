@@ -110,6 +110,7 @@ async function review(record, { destinationDirectory, temporaryDirectory, tools 
   if (record.nodeMajor || record.toolchains?.length || record.plan?.setup?.length) checks.push({ id: 'preparation', status: 'info', message: 'First creation may download runtime or build packages. Setup runs in a temporary project copy.' });
   if (requiredSettings.length) checks.push({ id: 'required-settings', status: 'notice', message: 'Required settings: ' + requiredSettings.join(', ') + '. Each recipient needs their own values or account; Unsloppable.io does not supply them.' });
   if (suggestedSettings.length) checks.push({ id: 'example-settings', status: 'info', message: 'Settings named in example files: ' + suggestedSettings.join(', ') + '. Review which your app actually needs. Values are not included in this report.' });
+  if (record.plan && (requiredSettings.length || suggestedSettings.length)) checks.push({ id: 'recipient-settings', status: 'info', message: 'Recipients can enter supported runtime settings in the exported app. Browser build-time settings still belong to your project build.' });
   if (record.plan?.services?.length) checks.push({ id: 'services', status: 'info', message: 'This project starts multiple services. Local services need their supported runtimes; external APIs and databases still need to be available.' });
   if (record.adapter === 'godot') {
     const found = await require('./godot-export.cjs').editor(record.root, tools.godotEditor).then(() => true, () => false);
@@ -123,4 +124,4 @@ async function review(record, { destinationDirectory, temporaryDirectory, tools 
   return { executionStarted: false, networkRequested: false, source, summary, requiredSettings, suggestedSettings, checks };
 }
 
-module.exports = { footprint, capacity, assertSpace, review, sizeLabel };
+module.exports = { footprint, capacity, assertSpace, review, sizeLabel, exampleSettings };

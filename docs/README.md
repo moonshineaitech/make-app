@@ -5,13 +5,14 @@ Start with the guide for the task you want to do. Published desktop downloads ar
 | I want to… | Read |
 | --- | --- |
 | Try the small Notes starter before using my own project | [Beginner walkthrough](GETTING_STARTED.md#try-a-starter-first) |
-| Understand the optional kit, its downloads and campaign assets | [Creator Kit guide](../marketing/README.md) |
+| Understand the optional kit, its downloads and campaign assets | [Creator Kit guide](../marketing/unsloppable/README.md) |
 | Pick a project, create an app and download my file | [Getting started](GETTING_STARTED.md) |
 | Understand exactly what is bundled, supported and required | [Technical specifications](TECHNICAL_SPECIFICATIONS.md) |
 | Install/use the independent local Codex plugin | [Codex guide](CODEX.md) |
 | Connect another harness, use MCP or call the CLI | [Coding tools and commands](HARNESSES.md) |
 | Compare desktop/phone formats and target limits | [Platform support](CROSS_PLATFORM.md) |
 | Preserve saves, identity or managed profile backups | [Identity and app data](APP_DATA.md) |
+| Enter an exported app's own API keys or runtime settings | [Recipient settings](RECIPIENT_SETTINGS.md) |
 | Change a theme, motion or local website | [Interface and website](INTERFACE.md) |
 | Understand packaging and launch internals | [How it works](HOW_IT_WORKS.md) |
 | Build from source or find the relevant module | [Development and repository map](DEVELOPMENT.md) |

@@ -2,7 +2,7 @@
 const archive=require('./bundle-archive.cjs');
 function compatible(record){
  const p=record.plan;
- return !!p&&p.mode==='native'&&!p.terminal&&!p.services?.length&&!p.limits&&!p.verify?.length&&!p.stop?.length&&!p.requiredEnv?.length&&!record.requiredEnv?.length&&!Object.keys(p.run?.env||{}).length;
+ return !!p&&p.mode==='native'&&!p.terminal&&!p.services?.length&&!p.limits&&!p.verify?.length&&!p.stop?.length&&!p.requiredEnv?.length&&!record.requiredEnv?.length&&!record.recipientSettingNames?.length&&!Object.keys(p.run?.env||{}).length;
 }
 function describe(record,descriptor){
  if(!compatible(record)||descriptor?.links||record.plan.requirements?.length||record.plan.setup?.length||record.plan.build?.length||Object.keys(record.bundledEnvironment||{}).length||Object.keys(descriptor?.environment||{}).length)return null;

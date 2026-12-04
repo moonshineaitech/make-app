@@ -1,0 +1,435 @@
+{
+  "passed": true,
+  "nativeEncryption": true,
+  "partialRequiredSave": true,
+  "secretValuesNotReturned": true,
+  "secretValuesNotPlaintext": true,
+  "foreignWindowIPCRejected": true,
+  "protectedVariableRejected": true,
+  "sessionOverrideRemovedStoredValue": true,
+  "cancelPreservedFile": true,
+  "corruptSettingsRecovery": true,
+  "resetConfirmationStubbedForFixture": true,
+  "layouts": [
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "midnight_tide",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "botanical_canopy",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "stratosphere",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "pearl_current",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "citrus_circuit",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "cobalt_hydro",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "aurora_lake",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "sunset_estuary",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "glacial_quartz",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "meadow_os",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "sapphire_reef",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "sakura_glass",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "solar_atelier",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "jade_observatory",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "lunar_archive",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "rainforest_lab",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "lavender_signal",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "pacific_terminal",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "champagne_orbit",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "arctic_iris",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 620,
+      "height": 670,
+      "theme": "classic",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "midnight_tide",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "botanical_canopy",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "stratosphere",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "pearl_current",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "citrus_circuit",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "cobalt_hydro",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "aurora_lake",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "sunset_estuary",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "glacial_quartz",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "meadow_os",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "sapphire_reef",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "sakura_glass",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "solar_atelier",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "jade_observatory",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "lunar_archive",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "rainforest_lab",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "lavender_signal",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "pacific_terminal",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "champagne_orbit",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "arctic_iris",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 620,
+      "theme": "classic",
+      "overflowX": false,
+      "fields": true,
+      "actionsVisible": true,
+      "masked": true,
+      "accessibility": []
+    }
+  ]
+}

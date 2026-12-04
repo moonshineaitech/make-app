@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>App settings</title>
+<link rel="stylesheet" href="standalone.css"><link rel="stylesheet" href="studio-themes.css">
+<link rel="stylesheet" href="recipient-settings.css"><link rel="stylesheet" href="motion.css">
+<script src="motion.js" defer></script>
+</head><body class="recipient-settings"><main>
+<div class="eyebrow">APP SETTINGS · THIS COMPUTER</div>
+<h1 id="name">Set up your app</h1>
+<p id="intro">This app uses the settings below. Enter your own values; they are not supplied by Unsloppable.io.</p>
+<section id="settings-locked" hidden><p>Saved settings could not be unlocked. Enable this operating system’s secure credential storage, or reset the settings and enter your values again. The previous file is retained for recovery.</p><button id="reset" type="button">Reset saved settings</button><button id="locked-cancel" type="button">Close</button><p id="locked-status" role="status"></p></section>
+<form id="settings-form">
+<div id="settings-scroll">
+<div id="settings-fields"></div>
+<p id="empty" hidden>No editable settings were declared by this app.</p>
+<label class="remember"><input type="checkbox" id="remember"><span>Remember on this computer <small>Encrypted with this operating system’s credential storage.</small></span></label>
+<p id="storage-note" class="foot"></p>
+<p class="foot">Leave an existing value blank to keep it. Removing a saved value does not remove variables supplied by your launch environment. These settings are not added to your EXE or shared with other recipients.</p>
+</div>
+<p id="settings-status" role="status" aria-live="polite"></p>
+<div class="actions"><button id="save" type="submit" disabled>Save and open app</button><button id="cancel" type="button">Cancel</button></div>
+</form></main><script src="recipient-settings.js"></script><script src="studio-themes.js"></script><script src="appearance.js"></script></body></html>
