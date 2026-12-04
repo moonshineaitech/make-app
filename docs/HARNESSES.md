@@ -87,3 +87,7 @@ Formats checked against current first-party documentation:
 - [OpenCode MCP servers](https://opencode.ai/docs/mcp-servers/)
 
 For source development, install dependencies and run `npm run build:plugin`, then use `node integrations/codex/scripts/make-app.cjs`. Set `APPDOCK_BUILDER` to a compatible converter for native creation; complete release bundles already include it.
+
+## Update an existing app after moving its project
+
+Pass `--previous-app PATH` to the complete bundle’s `make` command, or `previousApp` to MCP `make_executable`. The selected previous identity is required; a matching builder confirms it. This reads metadata without running the earlier app. Recipient data stays local. [Workflow, errors and limits](APP_UPDATES.md).

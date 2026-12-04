@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "version": "0.32.1",
+  "sourceCommit": "1f70786bbb5a41998b96d4f7416eff8c2b52e5a4",
+  "platform": "Windows x64",
+  "bytes": 241935222,
+  "sha256": "42b5e446dd76f2f1af54e80d99895c8c4d757fd94c03726078f459207154f4df",
+  "unsignedPreview": true,
+  "packagedSourceAndAssetsVerified": 421,
+  "nativeCreator": true,
+  "previousIdentityTransfer": {
+    "passed": true,
+    "selectedThroughNativePicker": true,
+    "pickerCancelPreservedSelection": true,
+    "unsupportedAppRejected": true,
+    "incompatibleProjectTypeRejected": true,
+    "clearedTokenRejected": true,
+    "movedSource": true,
+    "existingDifferentBindingReplaced": true,
+    "previousIdentityApplied": true,
+    "sameAppIdentity": true,
+    "savedLocalStorageRetained": true,
+    "realNotesValueRetained": true,
+    "nativeNoteDownloadPassed": true,
+    "newVersionContentVisible": true,
+    "oldExportUnchanged": true,
+    "sourceFingerprintMatched": true,
+    "futureDefaultRebuildKeepsIdentity": true,
+    "ownTestAppsStopped": true
+  },
+  "rebuildIdentityRetained": true,
+  "recipientDataRetained": true,
+  "windowControls": {
+    "api": true,
+    "invalidRejected": true,
+    "maximizeRestore": true,
+    "minimize": true
+  },
+  "renderer": {
+    "designs": 21,
+    "previousAppControls": true,
+    "sharedRendererQualificationVersion": "0.32.0",
+    "longMetadataAndNarrowDialogs": true,
+    "classicDarkPassed": true,
+    "errors": []
+  },
+  "unitTests": {
+    "passed": 233,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "macLinuxCurrentBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "privateProjectsIncluded": false,
+  "gumroadPublished": false
+}

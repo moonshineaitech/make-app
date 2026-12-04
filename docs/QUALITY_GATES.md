@@ -11,7 +11,7 @@ The objective is a dependable local converter. These gates are evidence requirem
 | Portability | Embedded payload, relocation and source-deletion acceptance | Fresh-machine GPU/library acceptance |
 | Actual functionality | Public notes/edit/export and game save/read examples, plus real-project startup checks | Full private-app workflows and game playtests |
 | Platform coverage | Explicit Windows/macOS/Linux architecture choices, matching-host builds | Broader clean-device/distro coverage and physical mobile web review; 0.23 has five passing native targets |
-| Identity and saves | Persistent local UUID, stable browser partition/origin, writable data contract | Deliberate source-folder/computer identity transfer UX |
+| Identity and saves | Persistent local UUID, stable browser partition/origin, writable data contract | Cross-platform native acceptance of explicit identity transfer and application-specific schema migration |
 | Updates and recovery | Rebuild retains identity; closed-app backup/restore retains previous profile | Arbitrary app schema migration and executable-version rollback |
 | Export size | Eligible Windows native apps use a small Rust runner; editor histories/caches omitted | Smaller browser runtime and dependency-level pruning with compatibility proof |
 | Performance | Streamed compression/extraction, cached preparation and visible progress | Cold/warm benchmarks on representative low-spec devices |

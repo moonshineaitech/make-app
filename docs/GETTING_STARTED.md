@@ -89,7 +89,7 @@ Unsloppable.io does not upload your project, create a store listing, set a price
 
 Rebuilding the same local project/target keeps its app identity. Stable browser storage and supported data directories can survive a rebuild. Close the running version before opening a replacement with the same identity.
 
-Applications should write mutable data to their framework's save location or `MAKE_APP_DATA_DIR` / `APPDOCK_APP_DATA`. Arbitrary files inside the versioned extracted project are not automatically migrated. Moving the source root or changing computers can create a new identity. [Full data contract](APP_DATA.md).
+Applications should write mutable data to their framework's save location or `MAKE_APP_DATA_DIR` / `APPDOCK_APP_DATA`. Arbitrary files inside the versioned extracted project are not automatically migrated. When moving the source root or changing authoring computers, use **Export → Keep saves when updating → Choose previous app**, then create the new version. The selected earlier export supplies its identity; recipient saves stay on their own computers. [Update instructions](APP_UPDATES.md). [Full data contract](APP_DATA.md).
 
 For desktop-runtime exports, **Recent apps → App data** can open the profile, back it up or restore it. Close the app first. A backup may contain credentials and signed-in sessions, so keep it private. Restoration retains the previous profile. Small native game exports can use framework save locations outside this backup.
 

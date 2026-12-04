@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "version": "0.32.1",
+  "scope": "Local unsigned Windows preview; new Mac/Linux binaries and physical devices remain separate",
+  "binarySourceCommit": "1f70786bbb5a41998b96d4f7416eff8c2b52e5a4",
+  "selection": {
+    "projectKindBoundaryTested": true,
+    "nativePicker": true,
+    "projectAndTargetScoped": true,
+    "readonlyPreviousMetadata": true,
+    "noPreviousAppExecutionDuringSelection": true,
+    "changedOrIncompatibleSelectionRejected": true,
+    "explicitSelectionReplacesDifferentLocalBinding": true,
+    "noSilentFallbackForExplicitUpdates": true,
+    "previousOutputPreserved": true,
+    "sourceChangesClearRendererSelection": true
+  },
+  "nativeCreator": {
+    "passed": true,
+    "selectedThroughNativePicker": true,
+    "pickerCancelPreservedSelection": true,
+    "unsupportedAppRejected": true,
+    "incompatibleProjectTypeRejected": true,
+    "clearedTokenRejected": true,
+    "movedSource": true,
+    "existingDifferentBindingReplaced": true,
+    "previousIdentityApplied": true,
+    "sameAppIdentity": true,
+    "savedLocalStorageRetained": true,
+    "realNotesValueRetained": true,
+    "nativeNoteDownloadPassed": true,
+    "newVersionContentVisible": true,
+    "oldExportUnchanged": true,
+    "sourceFingerprintMatched": true,
+    "futureDefaultRebuildKeepsIdentity": true,
+    "ownTestAppsStopped": true
+  },
+  "renderer": {
+    "qualificationVersion": "0.32.0",
+    "controlsUnchangedFor0321": true,
+    "designs": 21,
+    "allNewControls": true,
+    "allLongMetadataChecks": true,
+    "widths": [
+      1487,
+      390,
+      320
+    ],
+    "classicDarkPassed": true,
+    "automatedAccessibilityViolations": [],
+    "errors": [],
+    "minimumMenuContrast": 11.916496660712188
+  },
+  "realProjects": [
+    {
+      "type": "TypeScript application",
+      "sourceFingerprintMatched": true,
+      "explicitPreviousIdentityApplied": true,
+      "previousLocalBindingDifferent": true,
+      "bytes": 444754866,
+      "archivePackingMs": 136473,
+      "exportElapsedMs": 151913,
+      "priorVersionComparison": {
+        "previousVersion": "0.31.1",
+        "samePayloadHash": true,
+        "previousBytes": 444751274,
+        "currentBytes": 444754866,
+        "previousArchiveBytes": 330184549,
+        "currentArchiveBytes": 330184549,
+        "sameFiles": true,
+        "sameUncompressedBytes": true
+      },
+      "creationTimeSourceReview": {
+        "status": "unknown",
+        "complete": false,
+        "reason": "time-limit"
+      },
+      "savedValueFromPreviousExportRetained": true,
+      "scope": "Real application page and local storage in an isolated receiving profile, with bundled runtime; not molecular-workflow or authenticated-service validation."
+    },
+    {
+      "type": "Godot source game",
+      "sourceFingerprintMatched": true,
+      "explicitPreviousIdentityApplied": true,
+      "previousLocalBindingDifferent": true,
+      "bytes": 125161591,
+      "archivePackingMs": 4905,
+      "exportElapsedMs": 56460,
+      "priorVersionComparison": {
+        "previousVersion": "0.31.1",
+        "samePayloadHash": false,
+        "previousBytes": 125161606,
+        "currentBytes": 125161591,
+        "previousArchiveBytes": 124692460,
+        "currentArchiveBytes": 124692428,
+        "sameFiles": true,
+        "sameUncompressedBytes": false
+      },
+      "creationTimeSourceReview": {
+        "status": "unchanged",
+        "complete": true
+      },
+      "savedValueFromPreviousExportRetained": false,
+      "scope": "Real Godot source export and headless process startup/shutdown; not a gameplay playtest."
+    }
+  ],
+  "codingTools": {
+    "passed": true,
+    "version": "0.32.1",
+    "realBundledCliInvoked": true,
+    "bundledNode": true,
+    "globalNodeAbsentFromPath": true,
+    "defaultBuilder": true,
+    "builderEnvironmentOverrideRemoved": true,
+    "movedSource": true,
+    "previousIdentityApplied": true,
+    "existingDifferentBindingReplaced": true,
+    "sameAppIdentity": true,
+    "sourceFixtureUnavailable": true,
+    "relocatedAppOpened": true,
+    "oldExportPreserved": true,
+    "compressionProfile": "fast",
+    "settingsChanged": false,
+    "published": false,
+    "scope": "Actual complete Windows bundle and its default builder updated a controlled Notes starter after source relocation; manual host installations remain separate",
+    "archive": {
+      "passed": true,
+      "file": "Unsloppable-Coding-Tools-Windows-x64.zip",
+      "bytes": 283267210,
+      "sha256": "f440e0ccbdfab922870fa171ce8320b5bd6ab4dfa6b2206419317fcd758591f6",
+      "filesVerified": 1353,
+      "crcPassed": true,
+      "allContentHashesMatched": true,
+      "privateApplicationsIncluded": false,
+      "settingsChanged": false
+    }
+  },
+  "tests": {
+    "unitPassed": 233,
+    "unitSkipped": 1,
+    "integrationPassed": 24,
+    "protocolPreviousAppParameterVerified": true
+  },
+  "nativeAcceptanceFixture": {
+    "usesRealGlassNotes": true,
+    "completeWindowsKnownFolderLayout": true,
+    "firstAttemptFailedDueToIncompleteSyntheticProfileAndTooShortFixture": true,
+    "firstAttemptRetainedLocally": true,
+    "renderThresholdUnchanged": true
+  },
+  "macLinuxCurrentBinariesQualified": false,
+  "githubActionsDispatched": false,
+  "releasePublished": false,
+  "gumroadPublished": false,
+  "privateAppsPublished": false
+}

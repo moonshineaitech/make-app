@@ -2,7 +2,7 @@
 
 [Quick start](GETTING_STARTED.md) · [README](../README.md) · [Architecture narrative](HOW_IT_WORKS.md) · [Release evidence](../qa/release-validation-0.23.json)
 
-This specification describes the implemented Unsloppable.io 0.30 source workflow. [The dedicated receiver](COMPACT_EXPORTS.md) reduces the per-app desktop runtime; the full creator retains every design. Current 0.30 native evidence is Windows-only. The published binaries were built from [`d00c28dadfb9f490488ae973f62c5b5cfc695c25`](https://github.com/moonshineaitech/make-app/tree/d00c28dadfb9f490488ae973f62c5b5cfc695c25). Later documentation or help-text commits on `main` do not change those binary assets.
+This specification describes the implemented Unsloppable.io 0.32 source workflow. The [current local Windows qualification](../qa/local-validation-0.32.json) includes [explicit previous-app identity transfer](APP_UPDATES.md), [bounded archive read-ahead and safe output publication](EXPORT_RELIABILITY.md), [balanced compression](EXPORT_COMPRESSION.md), and the [dedicated receiver](COMPACT_EXPORTS.md). The [0.30.1 five-platform draft](../qa/native-qualification-0.30.1.json) and [0.23 public release](../qa/release-validation-0.23.json) remain separately pinned. Current source or documentation does not change already downloaded executables. New 0.32 native Mac/Linux binaries remain unqualified.
 
 ## Product contract
 

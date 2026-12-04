@@ -32,3 +32,5 @@ Generated user apps and private project evidence do not belong in this public re
 - [Export compression](EXPORT_COMPRESSION.md): automatic balanced compression, saved app options, CLI/MCP profiles and scoped measurements.
 
 - [Export speed and file preservation](EXPORT_RELIABILITY.md): bounded read-ahead, exclusive publication, cancellation and timing fields.
+
+- [Keep saves when updating](APP_UPDATES.md): moved projects, new authoring computers, native previous-app selection and CLI/MCP identity adoption.
