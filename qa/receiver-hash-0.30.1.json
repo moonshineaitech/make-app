@@ -38,12 +38,14 @@
   },
   "scope": "Cross-runtime raw-file integrity contract, not native Mac execution qualification",
   "fullLocalSuite": {
-    "passed": 208,
+    "passed": 209,
     "skipped": 1,
     "failed": 0
   },
   "integrationTests": {
     "passed": 20,
     "failed": 0
-  }
+  },
+  "initialRawFileCorrectionCommit": "880591ea892260e1d370c8c5572eb0051502ee1c",
+  "currentDigestIgnoresEmptyDirectories": true
 }

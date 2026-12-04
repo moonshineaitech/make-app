@@ -6,7 +6,7 @@
  const photoMedia=matchMedia('(min-width:860px) and (min-height:700px)'),forced=matchMedia('(forced-colors:active)');
  let scene,active=false;
  for(const action of ['minimize','maximize','close'])byId('scene-'+action).disabled=!window.makeApp?.window;
- const remember=node=>{if(node&&!original.has(node))original.set(node,node.getAttribute('style'));return node;};
+ const remember=node=>{if(node&&!original.has(node))original.set(node,node.hasAttribute('style')?[...node.style].map(name=>[name,node.style.getPropertyValue(name),node.style.getPropertyPriority(name)]):null);return node;};
  function box(node,r){if(!node||!r)return;remember(node);Object.assign(node.style,{left:r[0]+'px',top:r[1]+'px',width:r[2]+'px',height:r[3]+'px'});node.classList.add('photo-slot');}
  const brandIcon=document.createElement('img');brandIcon.className='scene-brand-icon';brandIcon.src='assets/brand.png';brandIcon.alt='';document.querySelector('#appearance').append(brandIcon);
  const secondaryIcon=brandIcon.cloneNode();secondaryIcon.hidden=true;main.append(secondaryIcon);
@@ -22,7 +22,7 @@
    Object.assign(node.style,{left:(spec.ink[0]+m.actualBoundingBoxLeft*sx)+'px',top:(spec.ink[1]-(baseline-m.actualBoundingBoxAscent)*sy)+'px',width:Math.max(spec.box[2],m.width+20)+'px',height:spec.fontSize+'px',transform:'scale('+sx+','+sy+')',transformOrigin:'0 0'});
   }
  }
- function restore(){for(const [node,style]of original){if(style===null)node.removeAttribute('style');else node.setAttribute('style',style);node.classList.remove('photo-slot','photo-control');}for(const[node,hidden]of originalHidden)node.hidden=hidden;for(const[node,anchor]of moved)anchor.after(node);delete root.dataset.photo;viewport.style.height='';viewport.style.width='';viewport.style.maxWidth='';}
+ function restore(){for(const [node,style]of original){node.removeAttribute('style');if(style)for(const[name,value,priority]of style)node.style.setProperty(name,value,priority);node.classList.remove('photo-slot','photo-control');}for(const[node,hidden]of originalHidden)node.hidden=hidden;for(const[node,anchor]of moved)anchor.after(node);delete root.dataset.photo;viewport.style.height='';viewport.style.width='';viewport.style.maxWidth='';}
  function moveToInformation(node){if(!node)return;if(!moved.has(node)){const anchor=document.createComment('original project information position');node.before(anchor);moved.set(node,anchor);}byId('project-information-content').append(node);}
  function material(node,key){if(!node||!scene.controls[key])return;box(node,scene.controls[key]);node.classList.add('photo-control');node.style.backgroundImage='url("assets/photographic/'+scene.id+'/'+key+'.png")';}
  const staticNodes={

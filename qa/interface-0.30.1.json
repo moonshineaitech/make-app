@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "scope": "Actual local renderers with controlled sample/backend fixtures; native packaging and physical devices remain separate",
+  "checks": [
+    {
+      "name": "design",
+      "checks": 22,
+      "passed": true
+    },
+    {
+      "name": "views",
+      "checks": 54,
+      "passed": true
+    },
+    {
+      "name": "originals",
+      "checks": 240,
+      "passed": true
+    },
+    {
+      "name": "motion",
+      "checks": 20,
+      "passed": true
+    },
+    {
+      "name": "usability",
+      "checks": 20,
+      "passed": true
+    }
+  ],
+  "site320PixelOverflowCorrected": true,
+  "cspPolicyRemainsStrict": true,
+  "originalStyleRestorationUsesCssProperties": true,
+  "osReducedMotionRequiresZeroActiveAnimations": true,
+  "sourceBuildAndProjectExecutionQualifiedByThisReport": false
+}

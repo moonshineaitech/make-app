@@ -52,3 +52,10 @@ test('Mac delivery keeps its internal executable while branding the app and arch
  assert.equal(path.basename(app),'Unsloppable.io.app');assert.equal(archived,'Unsloppable.io.app');assert.equal(await fs.readFile(path.join(app,'Contents/MacOS/Make App'),'utf8'),'native executable');assert.equal(await findMacBundle(directory),app);assert.equal(await fs.readFile(path.join(root,'release','Unsloppable-'+version+'-macOS-arm64.zip'),'utf8'),'Unsloppable.io.app');
  await fs.mkdir(path.join(directory,'Unrelated.app'));await assert.rejects(findMacBundle(directory),/one complete Mac app/);
 });
+
+test('receiver identity survives the actual builder omitting empty directory trees',async t=>{
+ const root=await fixture(t),source=path.join(root,'source/Receiver.app'),destination=path.join(root,'copied/Receiver.app');await fs.mkdir(path.join(source,'Contents/Resources/Empty/Nested'),{recursive:true});const file=path.join(source,'Contents/Resources/runtime');await fs.writeFile(file,'receiver content');
+ await require('builder-util').copyDir(source,destination);await assert.rejects(fs.stat(path.join(destination,'Contents/Resources/Empty')),{code:'ENOENT'});assert.deepEqual(await receiver.digest(source),await receiver.digest(destination));
+ await fs.unlink(path.join(destination,'Contents/Resources/runtime'));await fs.writeFile(path.join(destination,'Contents/Resources/runtime'),'changed content');assert.notEqual((await receiver.digest(source)).sha256,(await receiver.digest(destination)).sha256);
+ if(process.platform!=='win32'){await fs.copyFile(file,path.join(destination,'Contents/Resources/runtime'));await fs.chmod(path.join(destination,'Contents/Resources/runtime'),0o755);assert.notEqual((await receiver.digest(source)).sha256,(await receiver.digest(destination)).sha256,'Executable permission changes remain part of receiver identity');}
+});

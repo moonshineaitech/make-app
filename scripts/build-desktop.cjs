@@ -43,6 +43,11 @@ async function publishReceiver(source,{buildRoot=root,platform=process.platform,
 }
 async function run(args){await new Promise((resolve,reject)=>{const child=spawn(process.execPath,[path.join(root,'node_modules/electron-builder/out/cli/cli.js'),...args],{cwd:root,env:process.env,stdio:'inherit',windowsHide:true});child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(Error('Desktop packaging failed: '+code)));});}
 async function findMacBundle(directory){const apps=(await fs.readdir(directory,{withFileTypes:true})).filter(entry=>entry.isDirectory()&&entry.name.endsWith('.app'));if(apps.length!==1)throw Error('Expected one complete Mac app in the build output.');return path.join(directory,apps[0].name);}
+async function verifyReceiverCopy(resourcesPath,{buildRoot=root,platform=process.platform,arch=process.arch}={}){
+ const folder=path.join(resourcesPath,'receiver');await fs.access(path.join(folder,'manifest.json'));
+ try{return await receiver.resolve({root:buildRoot,resourcesPath,platform,arch,required:true});}
+ catch(error){try{const meta=JSON.parse(await fs.readFile(path.join(folder,'manifest.json'),'utf8'));if(path.basename(meta.artifact)===meta.artifact){const actual=await receiver.digest(path.join(folder,meta.artifact));console.error('Receiver copy integrity: '+JSON.stringify({expectedSha256:meta.sha256,actualSha256:actual.sha256,expectedBytes:meta.bytes,actualBytes:actual.bytes,expectedEntries:meta.entries,actualEntries:actual.entries}));}}catch{}throw error;}
+}
 async function finalizeMac({buildRoot=root,arch=process.arch,zip=true,archive=async(app,file)=>require('node:util').promisify(execFile)('/usr/bin/ditto',['-c','-k','--sequesterRsrc','--keepParent',app,file],{timeout:180000})}={}){
  const directory=path.join(buildRoot,'release',arch==='arm64'?'mac-arm64':'mac'),source=await findMacBundle(directory),app=path.join(directory,'Unsloppable.io.app');
  if(source!==app)await fs.rename(source,app);
@@ -54,7 +59,7 @@ async function build(args=process.argv.slice(2)){
  const source=selected.platform==='darwin'?await findMacBundle(path.join(root,'release/receiver-build',selected.arch==='arm64'?'mac-arm64':'mac')):path.join(root,'release/receiver-build',selected.platform==='win32'?'Unsloppable-Receiver-'+pkg.version+'-Windows.exe':'Unsloppable-Receiver-'+pkg.version+'-Linux-'+selected.arch+'.AppImage');
  await publishReceiver(source,{platform:selected.platform,arch:selected.arch});
  await run(selected.creatorArgs);
- if(selected.platform==='darwin')await finalizeMac({arch:selected.arch,zip:!selected.creatorArgs.includes('--dir')});
+ if(selected.platform==='darwin'){const app=await findMacBundle(path.join(root,'release',selected.arch==='arm64'?'mac-arm64':'mac'));await verifyReceiverCopy(path.join(app,'Contents/Resources'),selected);await finalizeMac({arch:selected.arch,zip:!selected.creatorArgs.includes('--dir')});}
 }
 if(require.main===module)build().catch(error=>{console.error(error.message);process.exitCode=1});
-module.exports={plan,build,publishReceiver,findMacBundle,finalizeMac};
+module.exports={plan,build,publishReceiver,findMacBundle,finalizeMac,verifyReceiverCopy};

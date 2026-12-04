@@ -5,15 +5,19 @@ const VERSION=require('../package.json').version;
 function readyRoot(root,platform=process.platform,arch=process.arch){return path.join(root,'release','receiver-'+VERSION+'-'+platform+'-'+arch);}
 async function digest(file,{signal}={}){
  const stat=await fs.lstat(file);if(stat.isSymbolicLink())throw Error('Receiver runtime root is redirected.');
- const hash=crypto.createHash('sha256');let entries=0,bytes=0;const root=await fs.realpath(file);
+ const hash=crypto.createHash('sha256');let entries=0,visited=0,bytes=0;const root=await fs.realpath(file);
  async function walk(from,relative=''){
-  signal?.throwIfAborted();if(++entries>30000)throw Error('Receiver runtime has too many entries.');const st=await fs.lstat(from);
+  signal?.throwIfAborted();if(++visited>30000)throw Error('Receiver runtime has too many entries.');const st=await fs.lstat(from);
   if(st.isSymbolicLink()){
+   entries++;
    const target=await fs.realpath(from),rel=path.relative(root,target);if(rel==='..'||rel.startsWith('..'+path.sep)||path.isAbsolute(rel))throw Error('Receiver link escapes its bundle.');
    hash.update(JSON.stringify(['link',relative,await fs.readlink(from)])+'\n');return;
   }
-  if(st.isDirectory()){hash.update(JSON.stringify(['directory',relative])+'\n');for(const name of(await fs.readdir(from)).sort())await walk(path.join(from,name),relative?relative+'/'+name:name);return;}
+  // Builder copies omit empty directories. File and link paths retain meaningful
+  // tree structure; empty folders are not runtime identity or executable content.
+  if(st.isDirectory()){for(const name of(await fs.readdir(from)).sort())await walk(path.join(from,name),relative?relative+'/'+name:name);return;}
   if(!st.isFile())throw Error('Invalid receiver runtime entry.');
+  entries++;
   bytes+=st.size;if(bytes>1024**3)throw Error('Receiver runtime is too large.');
   hash.update(JSON.stringify(['file',relative,st.size,process.platform==='win32'?0:st.mode&0o111])+'\n');
   for await(const chunk of sync.createReadStream(from)){signal?.throwIfAborted();hash.update(chunk);}

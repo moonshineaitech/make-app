@@ -12,6 +12,10 @@ Mac packaging now follows the actual internal bundle filename, then delivers Uns
 
 Native diagnostics can select OS families. A targeted run cannot satisfy the five-platform release gate; the full matrix and source/interface checks still qualify the same commit before release.
 
+Receiver tree identity ignores empty directories omitted by the actual packager copy, retaining file-content, executable-permission and symbolic-link checks. The copied Mac receiver is verified before its delivery ZIP is finalized. Local reproduction demonstrated the copy mismatch before this change and a match afterward.
+
+Photographic theme restoration now uses CSS property APIs under the existing strict content policy. All 240 original-view checks and 54 utility-view checks pass without content-policy errors. Reduced-motion acceptance waits for the native media event to settle and still requires zero active animations; the source preference behavior is retained.
+
 ---
 
 # Unsloppable.io 0.30 — a dedicated app receiver

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "fixture": "Actual builder copy of a Mac-style receiver with empty directory trees",
+  "initialDirectoryDigest": {
+    "equal": false,
+    "before": {
+      "sha256": "b840c29e7bd1afd46e2724781a8c4a3e41f39b8ea51e9152146b45f0fd378acf",
+      "bytes": 13,
+      "entries": 6
+    },
+    "after": {
+      "sha256": "40abb4e8cdc7fdea5e496ef9b6a7543287dbb8eac53b7aa1fe64c8d74ef37296",
+      "bytes": 13,
+      "entries": 4
+    },
+    "sourceEmptyFolder": true,
+    "copiedEmptyFolder": false
+  },
+  "copyStableDigest": {
+    "equal": true,
+    "before": {
+      "sha256": "53282d2ec2b1d3ffe272ee4f53090a1875507076b0d0b0d4dd8246842950f861",
+      "bytes": 13,
+      "entries": 1
+    },
+    "after": {
+      "sha256": "53282d2ec2b1d3ffe272ee4f53090a1875507076b0d0b0d4dd8246842950f861",
+      "bytes": 13,
+      "entries": 1
+    },
+    "sourceEmptyFolder": true,
+    "copiedEmptyFolder": false
+  },
+  "meaningfulIdentity": "Relative file paths, bytes, executable permission bits and internal symbolic-link destinations; empty directories excluded",
+  "corruptionAndPermissionChangesStillRejected": true,
+  "copyVerifiedBeforeMacZip": true,
+  "localSuite": {
+    "passed": 209,
+    "skipped": 1,
+    "failed": 0
+  }
+}

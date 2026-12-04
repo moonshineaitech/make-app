@@ -11,3 +11,7 @@ The [0.30 dedicated receiver](COMPACT_EXPORTS.md), native small runner, app iden
 Mac packaging now follows the actual internal bundle filename, then delivers Unsloppable.io.app and a complete branded ZIP while preserving the Make App internal executable for compatibility. The Linux CI-only archive probe uses the hosted runner's required test launch flags. The website navigation uses a shorter download label so the full brand and action fit at 320 pixels without reducing text size.
 
 Native diagnostics can select OS families. A targeted run cannot satisfy the five-platform release gate; the full matrix and source/interface checks still qualify the same commit before release.
+
+Receiver tree identity ignores empty directories omitted by the actual packager copy, retaining file-content, executable-permission and symbolic-link checks. The copied Mac receiver is verified before its delivery ZIP is finalized. Local reproduction demonstrated the copy mismatch before this change and a match afterward.
+
+Photographic theme restoration now uses CSS property APIs under the existing strict content policy. All 240 original-view checks and 54 utility-view checks pass without content-policy errors. Reduced-motion acceptance waits for the native media event to settle and still requires zero active animations; the source preference behavior is retained.
