@@ -4,4 +4,6 @@ Receiver bundle integrity now hashes raw archive files in Electron, matching Nod
 
 A valid ASAR fixture reproduced different Node/Electron digests before the fix and identical digests afterward. Native desktop acceptance now checks this cross-runtime contract before creating any app. This fixture is not itself native Mac qualification; the platform's full build, create/download/open, cold-runtime and simultaneous-launch checks remain required.
 
+The build script now emits exactly one no-publish policy, including when callers supply one already. This prevents duplicate CLI values from initializing the Linux publisher during a local build. Source/interface qualification builds the native runner before its lifetime test. Source-snapshot tests use a host-independent compiled adapter and retain the separate Mac Godot support guard.
+
 The [0.30 dedicated receiver](COMPACT_EXPORTS.md), native small runner, app identity, recipient settings and all creator designs are retained. Previously qualified Windows 0.30 local files and their exact evidence remain unchanged. Publisher signing, physical-device acceptance, complete real-app workflows and manual accessibility remain separate release gates.

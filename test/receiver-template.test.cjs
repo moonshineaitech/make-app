@@ -33,6 +33,7 @@ test('desktop build plans receiver before creator and rejects cross-host or cros
  assert.throws(()=>plan(['--mac'],'win32','x64'));assert.throws(()=>plan(['--arm64'],'linux','x64'));assert.throws(()=>plan(['--universal'],'darwin','arm64'));
  assert.throws(()=>plan(['--x64','--arm64'],'darwin','x64'));assert.throws(()=>plan(['--win','--linux'],'win32','x64'));
  const production=plan(['--win','portable','--config','electron-builder.production.cjs'],'win32','x64');assert.ok(production.receiverArgs.includes('--config.forceCodeSigning=true'));assert.ok(production.receiverArgs.includes('--config.win.signExecutable=true'));
+ for(const request of [['--publish','never'],['--publish','never','--publish','never'],['--publish=always'],['-p','always']]){const p=plan(request,'linux','x64');assert.deepEqual(p.creatorArgs,['--config','electron-builder.config.cjs','--publish','never']);}
 });
 
 test('repeat receiver builds replace recognized output and preserve unknown folders or failed builds',async t=>{

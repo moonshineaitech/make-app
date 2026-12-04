@@ -8,10 +8,13 @@ function plan(args=[],platform=process.platform,arch=process.arch){
  if(chosen!==platform||!['win32','darwin','linux'].includes(platform)||!['x64','arm64'].includes(arch)||platform==='win32'&&arch!=='x64')throw Error('Build on the matching supported OS and CPU.');
  if(arch!==hostArch)throw Error('Native dependencies require a matching build CPU.');
  const receiverArgs=platform==='win32'?['--win','portable']:platform==='darwin'?['--mac','--dir']:['--linux','AppImage'];
+ // Publishing is a separate verified workflow. Duplicate yargs values become an
+ // array, so even two "never" options can accidentally initialize a publisher.
+ const buildArgs=[];for(let i=0;i<args.length;i++){const value=args[i];if(['--publish','-p'].includes(value)){if(args[i+1]&&!args[i+1].startsWith('-'))i++;continue;}if(value.startsWith('--publish=')||value.startsWith('-p='))continue;buildArgs.push(value);}
  const config=args.some(a=>a==='--config'||a.startsWith('--config='))?[]:['--config','electron-builder.config.cjs'];
  const production=args.includes('electron-builder.production.cjs')||args.includes('--config=electron-builder.production.cjs');
  const signing=production?['--config.forceCodeSigning=true','--config.win.signExecutable=true']:[];
- return{platform,arch,receiverArgs:[...receiverArgs,'--'+arch,'--config','electron-builder.receiver.cjs',...signing,'--publish','never'],creatorArgs:[...args,...config,'--publish','never']};
+ return{platform,arch,receiverArgs:[...receiverArgs,'--'+arch,'--config','electron-builder.receiver.cjs',...signing,'--publish','never'],creatorArgs:[...buildArgs,...config,'--publish','never']};
 }
 async function publishReceiver(source,{buildRoot=root,platform=process.platform,arch=process.arch}={}){
  const output=receiver.readyRoot(buildRoot,platform,arch),release=path.resolve(buildRoot,'release');

@@ -26,6 +26,7 @@ jobs:
       - run: npm run public:check
       - run: npm run build:supervisor
       - run: npm run build:launcher
+      - run: npm run build:native-runner
       - run: npm test
       - run: npm run build:site
       - run: npm run test:design
