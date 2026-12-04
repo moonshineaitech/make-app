@@ -37,5 +37,16 @@
   "privateProjectsIncluded": false,
   "gumroadPublished": false,
   "scope": "Actual locally packaged Windows creator; shared renderer and compression evidence in export-compression-0.31.json",
-  "sourceOrPrivateAppsPublished": false
+  "sourceOrPrivateAppsPublished": false,
+  "optionalCodingTools": {
+    "sourceCommit": "520089cce64ab3c5202c87cb368550a2e9b94c56",
+    "bundledNode": true,
+    "matchingBuilder": true,
+    "defaultBuilderInvoked": true,
+    "globalNodeAbsentFromPath": true,
+    "fastCompressedAppCreatedAndOpened": true,
+    "settingsChanged": false,
+    "archiveBytes": 283253692,
+    "archiveSha256": "31d63de49a17d7fbe8753edc0bcc8d789163d2befdb5619a30899c5a35ddd62b"
+  }
 }

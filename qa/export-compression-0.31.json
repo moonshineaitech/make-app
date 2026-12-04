@@ -60,7 +60,31 @@
     "applied": true,
     "sourceFixtureUnavailable": true,
     "relocatedAppOpened": true,
-    "olderBuilderWarningTested": true
+    "olderBuilderWarningTested": true,
+    "completeWindowsBundle": {
+      "bundledNode": true,
+      "matchingBuilder": true,
+      "integrityManifestPassed": true,
+      "defaultBuilderVerified": true,
+      "globalNodeRemovedFromPath": true,
+      "profile": "fast",
+      "relocatedAppOpened": true,
+      "originalFixtureUnavailable": true,
+      "settingsChanged": false,
+      "installersExecuted": false,
+      "archive": {
+        "bytes": 283253692,
+        "sha256": "31d63de49a17d7fbe8753edc0bcc8d789163d2befdb5619a30899c5a35ddd62b",
+        "filesVerified": 1351,
+        "allContentHashesMatched": true,
+        "crcPassed": true
+      }
+    },
+    "actualWindowsProfileCoverage": [
+      "balanced",
+      "fast",
+      "compact"
+    ]
   },
   "realProjects": [
     {

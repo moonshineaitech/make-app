@@ -131,8 +131,8 @@
     },
     {
       "path": "docs/EXPORT_COMPRESSION.md",
-      "bytes": 4022,
-      "sha256": "8151e8219f6113e053fda7c6de79624ce0920650fc715f0c3282f9b5e3b0bf80"
+      "bytes": 4556,
+      "sha256": "4f2d2137d09106b5d1284c7eedf5edcfb317b68208291a0b9907133c29a4fe75"
     },
     {
       "path": "docs/GETTING_STARTED.md",
@@ -1011,8 +1011,8 @@
     },
     {
       "path": "qa/export-compression-0.31.json",
-      "bytes": 3325,
-      "sha256": "09c7ab0af2e43c097f1792aafda127286a8cf9a41fd183ee07388fb30f1fa570"
+      "bytes": 4039,
+      "sha256": "fe9e13151b0d62a152f2bb41fbc02bd6f2f9e44581c76fd9ae158225afd618be"
     },
     {
       "path": "qa/fingerprint-performance-0.8.json",
@@ -1106,8 +1106,8 @@
     },
     {
       "path": "qa/local-validation-0.31.json",
-      "bytes": 1137,
-      "sha256": "090864c2b6d4f545be7b45b397cae79f4b06eb0b803dbb936d89bae59a2ce8ef"
+      "bytes": 1556,
+      "sha256": "f6b86a01182e25a8677014f4ba81a14272a4dd770420500c3642632be0575b52"
     },
     {
       "path": "qa/local-validation-0.8.json",
