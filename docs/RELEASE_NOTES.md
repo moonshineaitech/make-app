@@ -1,3 +1,14 @@
+# Make App 0.25 — local build-review candidate
+
+- **Before creating:** project-file measurements, default-save and temporary free space, settings named in example files and Godot editor guidance appear in Export. Short/large scans explicitly report a lower bound, not a predicted export size.
+- **Read-only inspection:** the desktop review, CLI and MCP expose the same review metadata without running project code or requesting network access. Setting values are not returned.
+- **Earlier failures:** known output-runtime shortfalls are rejected before preparation. Projects needing a source copy check the measured minimum temporary space before downloading tools or copying source. A missing Godot editor is rejected before copying a game project.
+- **Consistent exclusions:** measurement shares the export's history/cache/secret-file and ignored-output filters. Linked folders are skipped during measurement and labeled incomplete; packaging retains its existing supported link handling.
+
+The review was exercised on existing TypeScript/server and Godot projects with unchanged source-file fingerprints. Local Windows binary qualification is recorded separately. This is not a guarantee of final export size, sufficient build space, third-party service availability or correct example settings. External services/accounts remain app requirements. No new GitHub Actions cycle is required for routine development.
+
+---
+
 # Make App 0.24.1 — local window-fit update
 
 - Opens as a centered, comfortable window within the display's usable desktop, leaving room around it and respecting taskbars/docks and display scaling.

@@ -10,6 +10,7 @@ async function inspect({ path: source, target }) {
   const root = await projectPath(source), record = await detect(root, { target }), plan = record.plan;
   return {
     path: root, desktop: platform.host(), webExportAvailable: !!await require('./runtime/web-export.cjs').webRoot(root),
+    preflight: await require('./runtime/build-preflight.cjs').review(record, { temporaryDirectory: os.tmpdir() }),
     name: record.name, type: record.label, kind: record.kind, automatic: !!record.automatic,
     mode: plan?.mode || record.kind, configured: plan?.configured !== false,
     needsInstall: !!record.needsInstall, nodeMajor: record.nodeMajor || null,

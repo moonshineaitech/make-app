@@ -19,6 +19,7 @@ body{padding-bottom:var(--workflow-reserve,86px)}
 .native-caption button:hover{background:var(--subtle)}
 .native-caption button:last-child:hover{background:#c42b1c;color:white}
 .native-caption button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+#export-checks li{overflow-wrap:anywhere}
 .export-settings{width:min(700px,calc(100vw - 28px));max-height:calc(100dvh - 28px);padding:28px;border:1px solid var(--glass-border);border-radius:24px;background:var(--solid);color:var(--ink);font:16px/1.6 Geist,'Segoe UI',sans-serif;overflow:auto;box-shadow:var(--shadow)}
 .export-settings::backdrop{background:#03192e99;backdrop-filter:blur(8px)}
 .export-settings-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}

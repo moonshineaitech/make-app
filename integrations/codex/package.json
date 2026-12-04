@@ -1,6 +1,6 @@
 {
   "name": "appdock-codex-plugin",
-  "version": "0.24.1",
+  "version": "0.25.0",
   "description": "Local project inspection and AppDock desktop handoff for Codex",
   "private": true,
   "license": "MIT",

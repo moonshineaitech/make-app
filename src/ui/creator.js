@@ -75,6 +75,7 @@ async function inspect() {
     $('facts').hidden = false; $('fact-kind').textContent = result.label || result.mode;
     $('requirements').textContent = result.standalone?.supported===false?result.standalone.reason:result.requirements?.length?'Uses '+result.requirements.join(' and ')+'. Prepared and bundled when you create the app.':'';
     $('credentials').textContent = result.requiredEnvironment?.length ? 'Required project settings: ' + result.requiredEnvironment.join(', ') : '';
+    if(result.preflight?.summary)$('requirements').textContent+=($('requirements').textContent?' ':'')+result.preflight.summary;
     if(!api.preview&&!result.selection&&result.configured!==false)try{localStorage.setItem('make-app-last-project',$('source').value);}catch{}
     if(!api.preview&&!result.selection&&result.configured!==false){remembered=[{path:$('source').value,name:result.name||$('source').value},...remembered.filter(p=>p.path!==$('source').value)].slice(0,12);try{localStorage.setItem('make-app-project-folders',JSON.stringify(remembered));}catch{}drawProjects();}
     phase('ready'); render();
