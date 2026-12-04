@@ -11,9 +11,19 @@ For development, use Node.js 24 and the checked-in npm lockfiles. The root packa
 ```sh
 git clone https://github.com/moonshineaitech/make-app.git
 cd make-app
-npm ci
+npm run setup
 npm ci --prefix integrations/codex
 ```
+
+`setup` installs the locked dependencies without hooks, prepares a reviewed build-tool compatibility adaptation, then runs native install hooks. This ordering matters on Linux, where the terminal module builds from source. Electron downloads its checked binary on first use. Do not substitute an unprepared `npm ci` for the root setup command. The plugin has a separate lockfile and continues to use `npm ci --prefix integrations/codex`.
+
+### Build dependency security
+
+The 0.24 build locks `cross-spawn` to 7.1.2, the builder's modern `minimatch` consumers to 11.0.10, and `tar` to 8.1.2. These resolve the advisories caught by the release audit. The full audit remains enabled, including development dependencies.
+
+The pinned builder still expects tar 7. Its file-based archive operations also work with tar 8, but node-gyp 12.4.0's streamed header installer requires an adaptation. `scripts/prepare-build-tools.cjs` verifies exact versions and the complete normalized installer SHA-256 before changing that one call to tar 8's async-input API. It preserves the checksum transform, header filter, warning handler and rollback behavior. An unknown installer fails setup for review; rerunning preparation is safe. Remove this adaptation when a reviewed upstream node-gyp update provides native tar 8 support.
+
+Regression tests exercise real builder extraction and node-gyp header downloads against a local server, including checksum mismatch and traversal rejection. These checks supplement the five native target builds; passing an advisory audit alone does not establish production readiness.
 
 ## Build and verify on the current host
 

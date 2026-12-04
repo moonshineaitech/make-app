@@ -41,13 +41,13 @@
     },
     {
       "path": ".github/workflows/cross-platform.yml",
-      "bytes": 2321,
-      "sha256": "0191e6f0e634f99f4b1fc144294ebd59ad67faebef6754d6501ecd4004557d44"
+      "bytes": 2328,
+      "sha256": "e673b5cce93a5986d1779f251bb0fe7cdc0aed51bbd865857756701a9f2edc69"
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 1247,
-      "sha256": "fcbd4bb1533b497f32ced69e9ac44988c212bc75ef11d93c479a1dfebca3c2e8"
+      "bytes": 1254,
+      "sha256": "ae89ef92fecdde84c98abfa5b7bc41dc57b4d9b415a8ffb81b798f39468f1416"
     },
     {
       "path": ".gitignore",
@@ -116,8 +116,8 @@
     },
     {
       "path": "docs/DEVELOPMENT.md",
-      "bytes": 6379,
-      "sha256": "39eee450608ff8edea8ff98743f7e3bd89f079511d4a16d43830634c02fdf299"
+      "bytes": 7982,
+      "sha256": "e4932a809596d2881a551d61837d0f599b154971ffaa9623095aaae4c1e28811"
     },
     {
       "path": "docs/DISTRIBUTION.md",
@@ -141,8 +141,8 @@
     },
     {
       "path": "docs/IMPROVEMENT_PROGRESS.md",
-      "bytes": 3802,
-      "sha256": "422070196b9fc1402940cffd6c869a02e7fadc495100dcb50df141dd88be61e6"
+      "bytes": 4178,
+      "sha256": "9af8bf8a77c075c36b3c2994162b64b38bb9ce732b5f9ad1844884e72929660e"
     },
     {
       "path": "docs/INTERFACE.md",
@@ -166,8 +166,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 30890,
-      "sha256": "f26f16b99a8844d6c6eb484bcd5e4a90a1ad6a2cfefa513723c2c302738aa014"
+      "bytes": 31109,
+      "sha256": "057554210bd13b9105d898b5be4cdef26ef1ba685fc9e964283a63286720ecd4"
     },
     {
       "path": "docs/RELEASING.md",
@@ -806,13 +806,13 @@
     },
     {
       "path": "package-lock.json",
-      "bytes": 119130,
-      "sha256": "19368b4f20cefde592fdce8fb3d1129b37b57c8094f832d73d0a212b226db5cc"
+      "bytes": 114669,
+      "sha256": "d18e190c0a8e6b2c448085d55cc5daa10cba4e28f61b369c1f9704b0facbb89a"
     },
     {
       "path": "package.json",
-      "bytes": 4842,
-      "sha256": "c8d8c42ebd8e9b8b5ea3c8efc9c2f131297f80589a5422ebff53403082eacc7e"
+      "bytes": 5005,
+      "sha256": "5a446732c0860ea5b6866a11cf2aaed815e51f165a3f60f734219f65609b0275"
     },
     {
       "path": "qa/README.md",
@@ -935,9 +935,19 @@
       "sha256": "8e71946a20c26f1960c0d466cf0164884f025cf785705f80048d3e2138bebcd0"
     },
     {
+      "path": "scripts/install-dependencies.cjs",
+      "bytes": 1115,
+      "sha256": "9c4c7cb18b64aed508d393a7cc91e9f3075f385b5d889a9f91cea0993953f20d"
+    },
+    {
       "path": "scripts/package-public-release.cjs",
       "bytes": 6883,
       "sha256": "c5a78daaf192228523bc84b3820b9a811a5bb46115e8165e39d4344340bd467b"
+    },
+    {
+      "path": "scripts/prepare-build-tools.cjs",
+      "bytes": 3227,
+      "sha256": "8219e567972d972c6be4dac9320e839ff2fad7d61d952a1550fd80bebd8b5e4b"
     },
     {
       "path": "scripts/prepare-terminal.cjs",
@@ -2993,6 +3003,11 @@
       "path": "test/automatic.test.cjs",
       "bytes": 3843,
       "sha256": "8a5f7d2551e1206aff2b10dc7ad5de8c8fc1ee37fe029d044a53e759b2163fb8"
+    },
+    {
+      "path": "test/build-tools.test.cjs",
+      "bytes": 5230,
+      "sha256": "ed5bd32c6d6f65bb57eec65941d4a181ff7397eb88b321bbe970a0e7dca220d7"
     },
     {
       "path": "test/bundle-archive.test.cjs",

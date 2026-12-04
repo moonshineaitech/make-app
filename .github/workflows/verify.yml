@@ -22,7 +22,7 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             integrations/codex/package-lock.json
-      - run: npm ci
+      - run: npm run setup
       - run: npm run public:check
       - run: npm run build:supervisor
       - run: npm run build:launcher

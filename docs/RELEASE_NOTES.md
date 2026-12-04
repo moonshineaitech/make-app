@@ -7,6 +7,7 @@ Public downloads remain the independently qualified 0.23 preview until a new rel
 - **Copy redacted report:** bounded diagnostics remove known environment secrets and local paths; users still review before sharing.
 - **Small-file packing:** bounded buffered reads preserve the archive format and integrity/change checks. A scoped 4,000-module fixture was about 11% faster at the median on one Windows host; output bytes were identical.
 - **Earlier compatibility guidance:** unsupported Mac Godot source is refused before export starts. Completed native builds keep their supported path.
+- **Build dependency security:** patched archive, matching and process-spawn dependencies; guarded compatibility preparation preserves native header download checksums. The full dependency audit remains a release gate.
 
 The approved twenty Aero designs and Classic remain intact. The new chooser passed 42 layouts; final native and real-project results retain their exact Windows/binary scope. See the [implementation ledger](IMPROVEMENT_PROGRESS.md) and [validation record](VALIDATION.md). Signing, other-target qualification, independent users/security review and manual accessibility remain open.
 
