@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14775,
-      "sha256": "de36e3199061644d048bf0e89141998496e457fa14379da22e025b788801059e"
+      "bytes": 15123,
+      "sha256": "53248be758943699062e832df9c15a2a5e923d8ca14f2a0c2ea9f18b5426cef7"
     },
     {
       "path": "SECURITY.md",
@@ -985,6 +985,11 @@
       "sha256": "3c7f7f62038abc40bcc9b6254d83203141c4cdbcbe19244723f0124be1faf4f6"
     },
     {
+      "path": "qa/local-validation-0.28.json",
+      "bytes": 1041,
+      "sha256": "4f15fb9680be7bbc5172e126469aa56bc6089db627d4c9dd86af3582d468a62b"
+    },
+    {
       "path": "qa/local-validation-0.8.json",
       "bytes": 1105,
       "sha256": "d1047fd504ecb1c0898b18b9612c1dfff70e874c4fb6bec9cd99eb8e9118579a"
@@ -1146,8 +1151,8 @@
     },
     {
       "path": "scripts/unit-tests.cjs",
-      "bytes": 567,
-      "sha256": "4c5d5326d1378e0191a13c14505dab4e8749584f7f3e78a58d652a82c3b8a66c"
+      "bytes": 590,
+      "sha256": "94e76a2468262d51fbf9110ab0459a605b0480068338b649ce3e0448d9d2b35e"
     },
     {
       "path": "scripts/validate-release-tag.cjs",
