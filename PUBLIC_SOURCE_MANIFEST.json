@@ -191,8 +191,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 45365,
-      "sha256": "ddf1d7c8874f537dde08d58d0e3102b41bd90862415c2d90c9a4b14790a515e9"
+      "bytes": 45642,
+      "sha256": "1ebf9a708384342d90db252a377980219f4e0b34e6eeab96dd03f1ed67481b70"
     },
     {
       "path": "docs/RELEASE_NOTES_0.28.1.md",
@@ -226,8 +226,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES_0.31.md",
-      "bytes": 2603,
-      "sha256": "581c0fbd2df1ff3e5ec0984e0f5f44bfe054379fa4191411cd313ebfa8eab8f0"
+      "bytes": 2880,
+      "sha256": "d9aa98409aafa993f5659ac4ff7d7bdf8f0dc817789298121c32f7935fb98915"
     },
     {
       "path": "docs/RELEASING.md",
@@ -1011,8 +1011,8 @@
     },
     {
       "path": "qa/export-compression-0.31.json",
-      "bytes": 4039,
-      "sha256": "fe9e13151b0d62a152f2bb41fbc02bd6f2f9e44581c76fd9ae158225afd618be"
+      "bytes": 4230,
+      "sha256": "0c35e7fa3f4088e553de3412ed2d9c36d03e372bf12b49e66faf39a79c5a384d"
     },
     {
       "path": "qa/fingerprint-performance-0.8.json",

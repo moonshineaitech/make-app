@@ -96,7 +96,13 @@
       "recipientSettings": true,
       "localStorage": true,
       "observedOpenMs": 15000,
-      "scope": "Page, settings, local storage and continued opening; provider/scientific workflows not exercised"
+      "scope": "Page, settings, local storage and continued opening; provider/scientific workflows not exercised",
+      "normalUiLaunch": {
+        "directTestHooksAbsent": true,
+        "isolatedProfile": true,
+        "visibleAndResponsiveAfterMs": 31097,
+        "testRequestedShutdown": true
+      }
     },
     {
       "type": "Godot source game",

@@ -12,6 +12,8 @@ This is a locally qualified unsigned Windows preview. The [0.30.1 five-platform 
 
 The final Windows creator matched all 419 packaged source/artwork files and passed compact selection through the real UI, creation, rebuild, identity/data retention, download/open and window controls. All 21 designs passed the three profile choices, persisted preference, option contrast, narrow layouts and browser-error checks. Fresh private TypeScript and Godot exports passed their scoped startup checks with source fingerprints unchanged. The TypeScript export matched the verified balanced recompression byte-for-byte and retained data written by its older export in the same receiving profile. The real CLI also produced a compact Notes app that opened after relocation with its source fixture unavailable. [Exact scopes and measurements](../qa/export-compression-0.31.json).
 
+A separate normal launch, without the direct-test hooks, kept the private TypeScript app window visible and responsive for 31 seconds. The owned test process was intentionally stopped afterward. This is bounded lifetime evidence, not complete application workflow validation.
+
 ---
 
 # Unsloppable.io 0.30.1 — consistent receiver integrity
