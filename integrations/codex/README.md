@@ -2,7 +2,9 @@
 
 Use the complete plugin archive for your OS and architecture from GitHub Releases. Extract it to a stable folder, run **Install Codex Plugin** (`.cmd` on Windows, `.command` on macOS, `.sh` on Linux), then open a new chat. Node and the converter are included; Codex must already be installed.
 
-Ask **Make a desktop app for this project**, or **Export this static web build as an installable web app**. The four tools are `inspect_project`, `list_projects`, `make_executable` and `open_project`. Packaging can run dependency/build scripts in a temporary snapshot. Desktop output includes the project and does not need its original folder; web output needs HTTPS hosting for installation on phones/browsers.
+Ask **Make a desktop app for this project**, **Improve this project's design, functionality and useful capabilities, verify the changes, then make its app**, or **Export this static web build as an installable web app**. The six tools are `inspect_project`, `list_projects`, `make_executable`, `open_project`, `begin_project_improvement` and `check_project_improvement`. The improvement workflow uses the current coding agent to implement actual application-source changes and records a source checkpoint plus agent-reported evidence before guarded packaging. [How project improvement works](../../docs/PROJECT_IMPROVEMENT.md).
+
+Packaging can run dependency/build scripts in a temporary snapshot. Desktop output includes the project and does not need its original folder; web output needs HTTPS hosting for installation on phones/browsers.
 
 Desktop results include `downloadFile`, a private local EXE, complete Mac app ZIP or Linux executable ready for the user to upload manually. Packaging does not publish a project or open the finished application automatically. See the [current installation guide](../../docs/CODEX.md), [technical contract](../../docs/TECHNICAL_SPECIFICATIONS.md#coding-tool-contract) and [troubleshooting](../../docs/GETTING_STARTED.md#troubleshooting).
 

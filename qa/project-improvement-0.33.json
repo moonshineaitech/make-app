@@ -1,0 +1,41 @@
+{
+  "version": "0.33.0",
+  "scope": "Project-source improvement workflow and a shipped Glass Notes starter",
+  "passed": true,
+  "sourceChangesImplementedBy": "Connected coding agent",
+  "hiddenModelService": false,
+  "evidenceIndependentlyCertified": false,
+  "unitTests": {"passed": 242, "skipped": 1, "failed": 0},
+  "integrationTests": {"passed": 26, "failed": 0, "adapters": 8},
+  "skillValidationPassed": true,
+  "workflow": {
+    "liveMcpBeginCheckExportPassed": true,
+    "changedApplicationFiles": 3,
+    "unchangedOrReportOnlyRejected": true,
+    "incompleteScansRejected": true,
+    "changesAfterCheckRejected": true,
+    "sourceOrAgentChecksAreNotQualityCertification": true
+  },
+  "glassNotes": {
+    "desktopAnd390pxInspected": true,
+    "legacyNoteMigrationPassed": true,
+    "legacyOriginalValuePreserved": true,
+    "createRenameEditSearchPassed": true,
+    "realTextFileImportPassed": true,
+    "reloadAndSelectionPersistencePassed": true,
+    "exactTextDownloadPassed": true,
+    "deleteUndoPassed": true,
+    "automatedAccessibilityViolations": 0,
+    "recipientStandaloneLaunchPassed": true,
+    "recipientNativeTextSavePassed": true,
+    "recipientReopenWithSavedTextPassed": true,
+    "recipientRequiresOriginalProject": false,
+    "recipientRequiresConverterInstalled": false
+  },
+  "qualifiedConverterVersion": "0.32.1",
+  "newConverterBuilt": false,
+  "newMacLinuxQualification": false,
+  "manualScreenReaderAndAllProjectsQualification": false,
+  "githubActionsDispatched": false,
+  "storeOrPrivateProjectPublication": false
+}

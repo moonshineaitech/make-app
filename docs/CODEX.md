@@ -4,6 +4,8 @@ The independent local plugin turns a selected project into a desktop app or expo
 
 ## Download the complete bundle
 
+The **0.33 source integration** adds `$improve-project`: ask Codex to improve the existing application's design, main workflows and useful capabilities, verify the changes, then optionally make its standalone app. It edits the actual project source through your coding agent. [Workflow, checks and limits](PROJECT_IMPROVEMENT.md). The versioned downloads below are older packaging bundles and do not include this workflow; use the complete 0.33 Windows coding-tools delivery or build the current source integration. The 0.33 Windows delivery bundles the qualified 0.32.1 converter.
+
 | Computer | 0.23 coding-tool bundle |
 | --- | --- |
 | Windows x64 | [Download ZIP](https://github.com/moonshineaitech/make-app/releases/download/v0.23.0/Make-App-Codex-Plugin-Windows-x64.zip) |
@@ -38,6 +40,8 @@ The plugin includes a `run-project` skill. Ask naturally or explicitly invoke `$
 
 | Tool | Purpose |
 | --- | --- |
+| `begin_project_improvement` | Read project context and retain a bounded source baseline for the current server session; the coding agent implements changes |
+| `check_project_improvement` | Compare changed source and record actual agent-reported checks before optional guarded packaging |
 | `inspect_project` | Read detected language, targets and setup requirements without running project code or returning environment values |
 | `list_projects` | Discover saved local Codex projects; arbitrary folders are supported too |
 | `make_executable` | Create a desktop app by default; set `format: "web"` to export a static build |

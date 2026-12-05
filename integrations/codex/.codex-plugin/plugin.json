@@ -1,21 +1,24 @@
 {
   "name": "make-app",
-  "version": "0.32.1",
+  "version": "0.33.0",
   "description": "Create desktop apps and installable web exports from local projects.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "requires_local_executor": true,
   "interface": {
     "displayName": "Unsloppable.io",
-    "shortDescription": "Create a desktop or installable web app",
-    "longDescription": "Create standalone desktop apps for Windows, macOS or Linux from a local project. Download the finished app file to share or manually upload it to your own store. Desktop exports include their project and supported runtime; web exports need HTTPS hosting. Independent local preview.",
+    "shortDescription": "Improve projects and create standalone apps",
+    "longDescription": "Improve an existing project with your connected coding agent, check its source changes and workflows, then create a standalone app. The agent implements improvements in the project itself. Desktop packaging supports Windows, macOS and Linux with host-specific builders. Independent local preview.",
     "developerName": "GoldRock AI",
     "category": "Developer Tools",
     "defaultPrompt": [
+      "Improve this project’s design, main workflows and useful capabilities, verify the changes, then make its standalone app.",
       "Make a desktop app for this project.",
       "Export this static build as an installable web app."
     ],
     "capabilities": [
+      "Guide source improvements with the connected agent",
+      "Compare source changes and record project checks",
       "Inspect local projects",
       "Create native desktop apps",
       "Export installable web apps"

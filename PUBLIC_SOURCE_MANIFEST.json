@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceVersion": "0.32.1",
+  "sourceVersion": "0.33.0",
   "generatedForReview": true,
   "contentBasis": "Committed Git blob bytes (LF for text), excluding this manifest",
   "files": [
@@ -81,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19524,
-      "sha256": "5addb1a0eefc1be7cb88e9116a71a8b36449aa911e027f9bf703387c98ee3181"
+      "bytes": 19996,
+      "sha256": "96b96998f18fb0299baab9c9be4e6e556b90f2808fe2d0cdd548bb84e5877968"
     },
     {
       "path": "SECURITY.md",
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/CODEX.md",
-      "bytes": 5234,
-      "sha256": "c111235455e88b6ece7aae5d76b1ceb48b1e96c55c1c3e8e40fd757963c04c3a"
+      "bytes": 6108,
+      "sha256": "73321713f27ff2251e2e8c0ff5f2f333a6d0f44b384d82be41ad75d0d1a0af1e"
     },
     {
       "path": "docs/COMPACT_EXPORTS.md",
@@ -151,8 +151,8 @@
     },
     {
       "path": "docs/HARNESSES.md",
-      "bytes": 9037,
-      "sha256": "f1165e7f2cba76ebc1420df52a3158104ddb4f778de750bd2fa2199a65833d02"
+      "bytes": 9576,
+      "sha256": "5190c7da59bb78d565de9c4860c20a046ce7e17121aa664d1f5c294ca26e9424"
     },
     {
       "path": "docs/HOW_IT_WORKS.md",
@@ -178,6 +178,11 @@
       "path": "docs/OPENAI_SUBMISSION.md",
       "bytes": 1856,
       "sha256": "22c34a1763302b757613e0adaa32a72c3b8f33fe526918af0fcdb6fe97fcd3c1"
+    },
+    {
+      "path": "docs/PROJECT_IMPROVEMENT.md",
+      "bytes": 4876,
+      "sha256": "8b5b448c6d98e31017351aedc05cd2caf124fccb8a12fa773e2b6722829e884d"
     },
     {
       "path": "docs/QUALITY_GATES.md",
@@ -381,18 +386,18 @@
     },
     {
       "path": "examples/creator-kit/glass-notes/app.js",
-      "bytes": 652,
-      "sha256": "e11ca1a2c2b75d2cf0576aa400f03a15f44cbc7b6f0b42f4b415ecc05e58f1d6"
+      "bytes": 5923,
+      "sha256": "5a87da62be6f4b5b9b01b0b12ff8778397f3a936873649a1a932dcdf3e56e6ad"
     },
     {
       "path": "examples/creator-kit/glass-notes/index.html",
-      "bytes": 837,
-      "sha256": "8514fb2cbfa8eea6292a13046f5ba99d237bcbdcbef8924f7cc8d06d11ae18b4"
+      "bytes": 2018,
+      "sha256": "8bea6539151a9a128c43b65176c693a27b34b79c37d0be03e4f5fdfbd6837839"
     },
     {
       "path": "examples/creator-kit/glass-notes/style.css",
-      "bytes": 1925,
-      "sha256": "a76b9f682e2be8128335737f945e49d3194f47d9692e10662c5a0c58a8c6ad01"
+      "bytes": 5221,
+      "sha256": "3b1b35851ad315f095c97963a2af98d63d5f7530ae07da9fa667d88fc049d186"
     },
     {
       "path": "examples/creator-kit/orbital-garden/main.gd",
@@ -541,8 +546,8 @@
     },
     {
       "path": "integrations/codex/.codex-plugin/plugin.json",
-      "bytes": 1456,
-      "sha256": "c29ba79f8ba2067d0f39d0aa077d8d87dc1720dede67c3a7c4c39c99103e1768"
+      "bytes": 1725,
+      "sha256": "ad7736beae4f4603dcf6e03619779e7e31700a4bc326e22cef5315fd5ef3ef44"
     },
     {
       "path": "integrations/codex/.mcp.json",
@@ -551,8 +556,8 @@
     },
     {
       "path": "integrations/codex/README.md",
-      "bytes": 1715,
-      "sha256": "b1c8309c479946f656033a3cb489a4b3be3b28fb686e9d9d34070bb19518f69a"
+      "bytes": 2143,
+      "sha256": "b17666a0c1fabae8acb434b427fc3c55f6088b30630c9dea73b4ae3bcd98eeb0"
     },
     {
       "path": "integrations/codex/assets/icon.png",
@@ -567,17 +572,17 @@
     {
       "path": "integrations/codex/package-lock.json",
       "bytes": 6780,
-      "sha256": "fe69be589f42e7da5925bf80110511ce1c85198b02371c816da4b35041a983e5"
+      "sha256": "edde8f0aa35c5ed668279e3d1af7507e1e8f816389a8884883e66613c7c70e78"
     },
     {
       "path": "integrations/codex/package.json",
       "bytes": 486,
-      "sha256": "1e8cbbacf7da974c68d9c7626da7a5f710bb4fa79725e02d59caf50ecfe2a10d"
+      "sha256": "3b328d6e0b45434d9676df118c27a0c6723922ea4e24bc60df08101533c968dd"
     },
     {
       "path": "integrations/codex/plugin.json",
-      "bytes": 1835,
-      "sha256": "26a6a07c1104ebd1f354ca5e7887588747489aff96a0b865667296caaf5bced9"
+      "bytes": 2116,
+      "sha256": "398d8094266e95ac08000118060e1fe236d9b61afe2cf1cf79d0fb92485fe015"
     },
     {
       "path": "integrations/codex/scripts/harnesses.cjs",
@@ -591,23 +596,28 @@
     },
     {
       "path": "integrations/codex/scripts/make-app.cjs",
-      "bytes": 5166,
-      "sha256": "b2c1082104999dee9d3c5029a73294f5f156c3261ae72ee475682208128e0a04"
+      "bytes": 5355,
+      "sha256": "4550193470a22e3ccb7570896fd8411e4599e8389e6d00a106384861dc8f3cab"
     },
     {
       "path": "integrations/codex/server/index.cjs",
-      "bytes": 4169,
-      "sha256": "b07c9485d81c1a79fa6c7aa680325d881f260799c7419e486996f891b7dd5366"
+      "bytes": 6937,
+      "sha256": "f5febcec4f96c6465e5d37bd6f049a4cca317662e6bbbc6b39b301c4f256ab73"
     },
     {
       "path": "integrations/codex/server/service.cjs",
-      "bytes": 6839,
-      "sha256": "d3a3f2e3e49c01f33e43150974a3b96cf977130edb591095206ae37b396a6201"
+      "bytes": 7730,
+      "sha256": "944b28792a8663cff3df1ddd5c6ce08012fb928c36a4df50b5f2b37a2ce5aa3c"
+    },
+    {
+      "path": "integrations/codex/skills/improve-project/SKILL.md",
+      "bytes": 3744,
+      "sha256": "3382d993baa7630eb3845d0a9a0ae9befe13a3019137b175ebe607be7a776b02"
     },
     {
       "path": "integrations/codex/skills/run-project/SKILL.md",
-      "bytes": 2976,
-      "sha256": "ce18baec06399ebb91c3ba7889e2c8e5128fe40d8a382cc2cd9201b805f5ac8f"
+      "bytes": 3334,
+      "sha256": "10339ff08518b76981d967d45d02d8b06ddc1342f10492ef24d91fe2f7fe11e7"
     },
     {
       "path": "integrations/codex/skills/run-project/agents/openai.yaml",
@@ -626,8 +636,13 @@
     },
     {
       "path": "integrations/codex/test/harnesses.test.cjs",
-      "bytes": 9829,
-      "sha256": "a0e71554af5908d19d42540fce1b75bcc367028b8ee2b1d1d4582d1538a48c6c"
+      "bytes": 9977,
+      "sha256": "f3a63cd8f0e76a99660615f71c06acdc15bea7fe55c2a56d119a55399bc40f17"
+    },
+    {
+      "path": "integrations/codex/test/improvement.test.cjs",
+      "bytes": 3046,
+      "sha256": "a050b627f80819a2c7896b70208db17288429810762b9aabb4e9ff813ff6b3e2"
     },
     {
       "path": "integrations/codex/test/install.test.cjs",
@@ -636,8 +651,8 @@
     },
     {
       "path": "integrations/codex/test/protocol.cjs",
-      "bytes": 4535,
-      "sha256": "deff88be9909d78657a3c28e1825a0d39b38b7632e07323387c1c3750ddaef7b"
+      "bytes": 4591,
+      "sha256": "38ce0619338148e051745709fa1964b9b58eaa01010c7a3e1e7230df5225a314"
     },
     {
       "path": "integrations/marketplace/.agents/plugins/marketplace.json",
@@ -1012,12 +1027,12 @@
     {
       "path": "package-lock.json",
       "bytes": 114669,
-      "sha256": "a9d91b3bfd6e6a6907d3623b7155a2a78c4273b9dc43edf3db1b738235eafac8"
+      "sha256": "63988ec1f727bf3bdebe88bff42ce01b805255c9f370c03f6b22642fd280c208"
     },
     {
       "path": "package.json",
       "bytes": 5061,
-      "sha256": "8a43017aabdacbe2640e02ad2a77ab8a1fc31a0af17988fa006666072f4ed771"
+      "sha256": "270928e8f770523eea796e255faea2f0147471ba3c0bfbe2256771cdc038f62c"
     },
     {
       "path": "qa/README.md",
@@ -1180,6 +1195,11 @@
       "sha256": "814ff728dd9c1107ea2a0f3fc14a1ee4fffadcf795589f1e338cb9eb7514fd05"
     },
     {
+      "path": "qa/project-improvement-0.33.json",
+      "bytes": 1553,
+      "sha256": "2da58efdc29331fb8dc7679c982870d77b68f75280e64430c401273d7c659e84"
+    },
+    {
       "path": "qa/real-native-lifetime-0.27.json",
       "bytes": 715,
       "sha256": "b6aa9c791a8145336247d93291f3e217e23a66ade76a7132df924229416671fb"
@@ -1276,8 +1296,8 @@
     },
     {
       "path": "scripts/assemble-plugin.cjs",
-      "bytes": 4772,
-      "sha256": "f4c1503a6a76a2ff6863ab757e6757cf96d950ae6e3ad7ef4a3ab325bcfe3d74"
+      "bytes": 4794,
+      "sha256": "b436b127eb2b7cb1c38acc39f4a2c5780e250c767e7d1b8aa1d817123ea31b66"
     },
     {
       "path": "scripts/build-brand-icons.cjs",
@@ -1798,6 +1818,11 @@
       "path": "src/project-filter.cjs",
       "bytes": 2492,
       "sha256": "908fbd5078edf144d1d39c5c7b9b85a12a320f582ef8033ebbd6fba71b2d7fdd"
+    },
+    {
+      "path": "src/project-improvement.cjs",
+      "bytes": 13158,
+      "sha256": "1a606ce1089d8f59c346836dea184f86f175978ba1fb87ed6396e1e665aca616"
     },
     {
       "path": "src/project-smoke.cjs",
@@ -3698,6 +3723,11 @@
       "path": "test/profile-data.test.cjs",
       "bytes": 2566,
       "sha256": "be70af228739220e12439a163bb5b75d32daab702f8dccabd27c91260c78ccfc"
+    },
+    {
+      "path": "test/project-improvement.test.cjs",
+      "bytes": 7175,
+      "sha256": "adf892e53c7fb2425c503275182b7df44f7f6461375a4d75ae2e4cd972c67363"
     },
     {
       "path": "test/projects.test.cjs",

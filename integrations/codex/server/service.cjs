@@ -5,6 +5,8 @@ const { spawn } = require('node:child_process');
 const { detect } = require('./runtime/core.cjs');
 const { projectPath } = require('./runtime/integration.cjs');
 const platform = require('./runtime/platform.cjs');
+const improvements = require('./runtime/project-improvement.cjs');
+const improvementTracker = improvements.createTracker();
 
 async function inspect({ path: source, target }) {
   const root = await projectPath(source), record = await detect(root, { target }), plan = record.plan;
@@ -42,10 +44,11 @@ async function defaultOutput(root, format) {
   throw new Error('Choose an output path; too many apps with this name already exist.');
 }
 
-async function make({ path: source, output, target, format = 'desktop', compression, previousApp }) {
+async function make({ path: source, output, target, format = 'desktop', compression, previousApp, improvementCheckpoint }) {
   const compressionProfile=require('./runtime/compression.cjs').select(compression).profile;
   if (!['desktop', 'web'].includes(format)) throw new Error('Choose desktop or web output.');
   const root = await projectPath(source);
+  const improvement = improvementCheckpoint ? await improvementTracker.assertReady(improvementCheckpoint, root) : null;
   let previous;
   if(previousApp!==undefined){
     if(format!=='desktop')throw new Error('Previous-app saves apply to desktop exports.');
@@ -55,7 +58,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
   }
   output ||= await defaultOutput(root, format);
   if (!path.isAbsolute(output)) throw new Error('Choose an absolute output path.');
-  if (format === 'web') return { ...await require('./runtime/web-export.cjs').exportWeb(root, output, { name: path.basename(root) }), executionStarted: false };
+  if (format === 'web') { const result = await require('./runtime/web-export.cjs').exportWeb(root, output, { name: path.basename(root) }); if(improvement)await improvementTracker.assertReady(improvementCheckpoint,root);return {...result,...(improvement?{improvement}:{}),executionStarted:false}; }
   const info = platform.host();
   if (path.extname(output).toLowerCase() !== info.extension) throw new Error('Choose a ' + info.extension + ' output path for ' + info.name + '.');
   const executable = await builder();
@@ -75,6 +78,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
       child.once('exit', code => { clearTimeout(timer); code === 0 ? resolve() : reject(new Error('Executable creation failed. Check that the project and output path are available.')); });
     });
     const value=JSON.parse(await fs.readFile(resultFile, 'utf8'));
+    if(improvement){try{await improvementTracker.assertReady(improvementCheckpoint,root);}catch(error){throw Object.assign(new Error(error.message+' The created file is preserved at '+(value.executable||output)+'.'),{code:'IMPROVEMENT_SOURCE_CHANGED',createdFile:value.executable||output});}value.improvement=improvement;}
     if(previous&&(value.previousIdentityApplied!==true||value.appId!==previous.id))throw Object.assign(new Error('The connected builder did not confirm the selected previous app identity. The created file is preserved at '+(value.executable||output)+'. Use the matching Unsloppable.io bundle before distributing this as an update.'),{code:'IDENTITY_NOT_APPLIED',createdFile:value.executable||output});
     value.compressionRequested=compressionProfile;
     value.compressionApplied=value.compressionProfile===compressionProfile;
@@ -97,4 +101,8 @@ async function open({ path: source }) {
 }
 
 async function projects() { return { projects: await require('./runtime/managed.cjs').codexProjects(), executionStarted: false }; }
-module.exports = { inspect, make, open, projects, defaultOutput, builder };
+module.exports = { inspect, make, open, projects, defaultOutput, builder,
+  improvementContext: improvements.context,
+  beginImprovement: args => improvementTracker.begin(args),
+  checkImprovement: args => improvementTracker.check(args)
+};

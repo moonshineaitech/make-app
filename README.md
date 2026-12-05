@@ -12,7 +12,9 @@ Already made a small app or game with Codex or another coding tool? Unsloppable.
 
 **Unsloppable.io** is the packaging tool. **Your exported app** is the separate file you create. The optional **Creator Kit** is a prepared Windows examples-and-guides bundle; it does not unlock paid software features. Unsloppable.io does not write a new game from a text prompt or host an online store.
 
-**Current source: 0.32.1.** Updating a moved project is now explicit: choose its earlier exported app in **Export → Keep saves when updating**, then create the new version. Ordinary rebuilds stay automatic. [Windows and real-project qualification](qa/app-updates-0.32.json) covers retained notes/data, all twenty Aero designs plus Classic, and the complete CLI/MCP bundle. This is a local unsigned Windows preview; other current OS binaries remain separate. [Update workflow](docs/APP_UPDATES.md).
+**Current source and coding integration: 0.33.0.** Ask your connected coding agent to improve the actual project's design, workflows and useful capabilities before making its app. The new `improve-project` skill and MCP workflow inspect editable source, track real changes and record behavior/visual checks before an optional guarded export. The agent implements the changes in your project. [How project improvement works](docs/PROJECT_IMPROVEMENT.md).
+
+**Current qualified Windows converter: 0.32.1.** Updating a moved project is explicit: choose its earlier exported app in **Export → Keep saves when updating**, then create the new version. Ordinary rebuilds stay automatic. [Windows and real-project qualification](qa/app-updates-0.32.json) covers retained notes/data, all twenty Aero designs plus Classic, and the complete CLI/MCP bundle. This is a local unsigned Windows preview; other current OS binaries remain separate. [Update workflow](docs/APP_UPDATES.md).
 
 <details>
 <summary>Earlier development versions and qualification</summary>
