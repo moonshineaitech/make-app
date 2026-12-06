@@ -144,6 +144,8 @@
     "smol-toml": "1.9.1"
   },
   "overrides": {
+    "@electron/asar": "4.3.4",
+    "glob": "14.0.6",
     "cross-spawn": "7.1.2",
     "tar": "$tar",
     "app-builder-lib": {

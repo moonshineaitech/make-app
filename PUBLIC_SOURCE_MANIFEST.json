@@ -55,6 +55,11 @@
       "sha256": "2fb774ad7baf47344a95d14cf922b7c1a72a193cc99ca9ca62cdd15fa67321af"
     },
     {
+      "path": ".npmrc",
+      "bytes": 167,
+      "sha256": "36b7c0938fc29cc31942cea6f9a1be7ea0a0a6774fd8b62c21bb213aa187ccae"
+    },
+    {
       "path": "ADAPTERS.md",
       "bytes": 1470,
       "sha256": "0703f118882045457fa4aa338c7b3da0ec5e69423a69cc2b7560a058e1093779"
@@ -103,6 +108,11 @@
       "path": "docs/APP_UPDATES.md",
       "bytes": 4785,
       "sha256": "d3d5c66eecd286555e78fd302e2eef78a62f539104b3d9b902f08b43cda8ccef"
+    },
+    {
+      "path": "docs/BUILD_DEPENDENCIES.md",
+      "bytes": 1212,
+      "sha256": "806b09ee961faa2806fc46e15ef9d46c4b197ad94f72916249aa4910a921992a"
     },
     {
       "path": "docs/CODEX.md",
@@ -1026,13 +1036,13 @@
     },
     {
       "path": "package-lock.json",
-      "bytes": 114669,
-      "sha256": "63988ec1f727bf3bdebe88bff42ce01b805255c9f370c03f6b22642fd280c208"
+      "bytes": 114130,
+      "sha256": "c89cedd90899a7ade4d8899f6f3e5cba5f36022857d5cf43c4afbc19cfef8b2c"
     },
     {
       "path": "package.json",
-      "bytes": 5061,
-      "sha256": "270928e8f770523eea796e255faea2f0147471ba3c0bfbe2256771cdc038f62c"
+      "bytes": 5114,
+      "sha256": "a4db552ed5409a88357027ee1c32ac87cc821ebdd8b794e02cd5e6f847295887"
     },
     {
       "path": "qa/README.md",
@@ -3701,8 +3711,8 @@
     },
     {
       "path": "test/output-safety.test.cjs",
-      "bytes": 3906,
-      "sha256": "a3efb5ecf4eed6b9be4e81f121601982391d4a08367c5a56d5857176dfaf8b6b"
+      "bytes": 3925,
+      "sha256": "51696743ba294df5b9111b703e7955b80b481ca35ae8eae392ed0eb7db44645f"
     },
     {
       "path": "test/pack-io.test.cjs",
