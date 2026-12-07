@@ -17,6 +17,11 @@ test('first compiler diagnostic survives verbose trailing output, and prompts fi
  const result=create({message:'Compilation failed',log:logs.snapshot()},{});assert.equal(result.code,'typescript');assert.match(result.evidence[0],/first root cause/);assert.ok(logs.snapshot().length<=24000);
  const huge=create({message:'failed',log:'"\\'.repeat(12000),record:{plan:{build:Array.from({length:3},()=>({command:['runner','"\\'.repeat(2000)]}))}}},{});assert.ok(huge.agentPrompt.length<=32768,huge.agentPrompt.length);
 });
+test('foreign OS author paths are private, while relative bundle aliases remain useful project context',()=>{
+ const result=create({source:'C:\\Private Source\\App',record:{root:'project',source:'project/main.cjs'},message:'Cannot find module x',log:'C:/Private Source/App/src/main.cjs:4'},{});
+ assert.ok(!JSON.stringify(result).includes('Private Source'));assert.match(result.steps.join(' '),/original editable project/);assert.ok(!result.steps.join(' ').includes('[local path]'));
+ const posix=create({source:'/private-author/project',message:'SyntaxError: broken',log:'/private-author/project/src/main.py:2'},{});assert.ok(!JSON.stringify(posix).includes('private-author'));
+});
 test('actual local parser failure produces a file-specific repair handoff',async t=>{
  const fs=require('node:fs/promises'),os=require('node:os'),path=require('node:path'),{spawnSync}=require('node:child_process');const root=await fs.mkdtemp(path.join(os.tmpdir(),'repair-parser-'));t.after(()=>fs.rm(root,{recursive:true,force:true}));const file=path.join(root,'broken.cjs');await fs.writeFile(file,'const value = ;\n');const result=spawnSync(process.execPath,['--check',file],{encoding:'utf8',windowsHide:true});assert.notEqual(result.status,0);const repair=create({message:'Local syntax check failed',log:result.stderr,source:root,operation:'build'},{});assert.equal(repair.code,'syntax');assert.match(repair.agentPrompt,/broken.cjs/);assert.ok(!repair.agentPrompt.includes(root));assert.equal(await fs.readFile(file,'utf8'),'const value = ;\n');
 });

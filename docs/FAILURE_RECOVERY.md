@@ -16,7 +16,7 @@ New standalone desktop-runtime exports show the same repair handoff when initial
 
 ## In a coding tool
 
-Successful packaging returns `verificationStatus: "not-run"` and `readyToShare: false`. It has created a file; it has not established that the app works.
+Successful desktop packaging returns `verificationStatus: "not-run"` and `readyToShare: false`. It has created a file; it has not established that the app works.
 
 | Tool | What it does |
 | --- | --- |
