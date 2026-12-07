@@ -62,3 +62,10 @@ Use the complete platform bundle. A source checkout is for development and lacks
 ## Publishing status
 
 Local marketplace installation and public OpenAI Directory distribution are separate. The source includes portable and compatibility manifests, an icon, privacy/security documentation and [submission preparation](OPENAI_SUBMISSION.md). A public Directory listing still requires the applicable publisher and local-execution review. See [OpenAI plugin packaging](https://developers.openai.com/plugins/build/plugins).
+
+
+## Build and local-launch recovery
+
+`diagnose_project_failure({path, message, log?, operation?, target?})` reads project metadata and supplied output, without running commands or calling an AI. It returns a redacted report, observed signature, confidence, suggested steps, detected commands for review and an agent repair prompt. Unknown causes remain unknown.
+
+`check_executable({path})` runs the explicitly selected standalone export in a temporary receiving profile. It checks initial startup, stops that test instance and cleans up. The app may contact its services. The same operation is available as `make-app check /absolute/path/to/App`. Failed checks return recovery; successful packaging alone reports `verificationStatus: "not-run"` and `readyToShare: false`. Startup success does not establish full functionality. See [failure recovery](FAILURE_RECOVERY.md).

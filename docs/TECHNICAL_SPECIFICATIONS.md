@@ -190,3 +190,10 @@ The 0.23 release has five successful native target jobs and source/interface ver
 ## Recipient runtime settings
 
 Version 0.29 exports can carry validated setting names from requiredEnv and bounded example files. A trusted native settings document provides masked input, encrypted or session-only storage, explicit reset recovery and restart. Values are not added to export metadata. This applies to runtime environment variables, not browser build-time substitution or API-account provisioning. [Full behavior and limits](RECIPIENT_SETTINGS.md).
+
+
+## Build and local-launch recovery
+
+`diagnose_project_failure({path, message, log?, operation?, target?})` reads project metadata and supplied output, without running commands or calling an AI. It returns a redacted report, observed signature, confidence, suggested steps, detected commands for review and an agent repair prompt. Unknown causes remain unknown.
+
+`check_executable({path})` runs the explicitly selected standalone export in a temporary receiving profile. It checks initial startup, stops that test instance and cleans up. The app may contact its services. The same operation is available as `make-app check /absolute/path/to/App`. Failed checks return recovery; successful packaging alone reports `verificationStatus: "not-run"` and `readyToShare: false`. Startup success does not establish full functionality. See [failure recovery](FAILURE_RECOVERY.md).

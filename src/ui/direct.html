@@ -6,6 +6,7 @@
 <title>Opening app</title>
 <link rel="stylesheet" href="standalone.css">
 <link rel="stylesheet" href="studio-themes.css">
+<link rel="stylesheet" href="repair-panel.css">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="motion.css">
 <script src="motion.js" defer></script>
@@ -19,8 +20,8 @@
 <progress id="progress" aria-label="Opening app" aria-describedby="detail"></progress>
 <p id="detail" aria-live="off"></p>
 <details><summary>Show progress</summary><pre id="log"></pre></details>
-<div class="actions"><button id="retry" hidden>Try again</button><button id="settings" hidden>App settings</button><button id="close">Cancel</button></div>
+<section id="repair" class="repair-panel" hidden></section><div class="actions"><button id="retry" hidden>Try again</button><button id="settings" hidden>App settings</button><button id="close">Cancel</button></div>
 </main>
-<script src="direct.js"></script><script src="studio-themes.js"></script><script src="appearance.js"></script>
+<script src="repair-panel.js"></script><script src="direct.js"></script><script src="studio-themes.js"></script><script src="appearance.js"></script>
 </body>
 </html>

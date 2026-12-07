@@ -1,0 +1,37 @@
+{
+  "version": "0.35.0",
+  "passed": true,
+  "scope": "Local source, privacy, protocol and shared-interface checks. Native build/run failure and standalone UI qualification are tied to the final cross-platform workflow.",
+  "unitTests": {
+    "passed": 251,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 30,
+    "failed": 0
+  },
+  "interface": {
+    "designs": 21,
+    "repairPanelResponsive": true,
+    "accessibilityViolations": 0,
+    "finalActionStylingRechecked": [
+      "midnight_tide",
+      "pearl_current",
+      "classic"
+    ]
+  },
+  "repairChecks": [
+    "real local parser error",
+    "compiler source/line context",
+    "first error retained after verbose logs",
+    "unknown-cause fallback",
+    "secret and path redaction",
+    "original source not executed by diagnosis",
+    "structured failed-builder result",
+    "old-builder capability refusal",
+    "CLI and MCP check support"
+  ],
+  "externalModelCalls": false,
+  "sourceEditsPerformedByDiagnosticTool": false
+}

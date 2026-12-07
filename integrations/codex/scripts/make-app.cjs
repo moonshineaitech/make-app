@@ -5,6 +5,7 @@ const help = `Unsloppable.io — local apps from any coding tool
   make-app inspect [project] [--target NAME]
   make-app improvement-context [project] [--goal TEXT]
   make-app make [project] [--format desktop|web] [--output PATH] [--target NAME] [--zip] [--compression balanced|fast|compact] [--previous-app PATH]
+  make-app check /absolute/path/to/ExportedApp
   make-app open [project]
   make-app projects
   make-app mcp
@@ -68,6 +69,7 @@ async function main(argv = process.argv.slice(2)) {
     return require('./harnesses.cjs').update(selected.id, { project: path.resolve(selected.project), operation: action, dryRun: !!options['dry-run'] });
   }
   const service = require('../server/service.cjs');
+  if (action === 'check') return service.checkExport({path:path.resolve(source||'.')});
   if (action === 'projects') return service.projects();
   if (action === 'improvement-context') return service.improvementContext({path:path.resolve(source||'.'),goal:options.goal});
   if (!['inspect', 'make', 'open'].includes(action)) throw new Error('Unknown command: ' + action + '. Use --help.');
@@ -77,6 +79,6 @@ async function main(argv = process.argv.slice(2)) {
 if (require.main === module) main().then(value => {
   if (value?.help) process.stdout.write(value.help);
   else if (value?.configuration) process.stdout.write(value.configuration);
-  else if (value !== undefined) console.log(JSON.stringify(value, null, 2));
-}).catch(error => { console.error(JSON.stringify({ error: error.message })); process.exitCode = 1; });
+  else if (value !== undefined){console.log(JSON.stringify(value, null, 2));if(value?.ok===false||['failed','timed-out','unsupported'].includes(value?.status))process.exitCode=1;}
+}).catch(error => { console.error(JSON.stringify({ error:error.recovery?.title||error.message,...(error.recovery?{recovery:error.recovery}:{}) })); process.exitCode = 1; });
 module.exports = { main, argumentsFor };

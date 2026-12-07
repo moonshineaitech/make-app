@@ -16,6 +16,7 @@ function safeFailure(error,values=[]){
  const safe=new Error(redact(error?.message||String(error),values));
  if(typeof error?.name==='string')safe.name=redact(error.name,values);
  if(typeof error?.code==='string'||typeof error?.code==='number')safe.code=redactDetails(error.code,values);
+ if(typeof error?.diagnosticOutput==='string')safe.diagnosticOutput=redact(error.diagnosticOutput.slice(-24000),values);
  if(error?.appdockFailure)safe.appdockFailure=redactDetails(error.appdockFailure,values);
  return safe;
 }

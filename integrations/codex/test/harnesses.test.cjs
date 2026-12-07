@@ -29,7 +29,7 @@ for (const id of Object.keys(adapters)) test(id + ' connects the real MCP server
   const client = new Client({ name: 'harness-' + id, version: '1.0.0' });
   try {
     await client.connect(new StdioClientTransport({ command, args }));
-    assert.deepEqual((await client.listTools()).tools.map(tool=>tool.name).sort(), ['begin_project_improvement','check_project_improvement','inspect_project','list_projects','make_executable','open_project']);
+    assert.deepEqual((await client.listTools()).tools.map(tool=>tool.name).sort(), ['begin_project_improvement','check_executable','check_project_improvement','diagnose_project_failure','inspect_project','list_projects','make_executable','open_project']);
     assert.equal((await client.listPrompts()).prompts[0].name, 'make-app');
     const prompt = await client.getPrompt({ name: 'make-app', arguments: { path: root } });
     assert.ok(prompt.messages[0].content.text.includes('native desktop app'));

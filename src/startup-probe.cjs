@@ -18,6 +18,6 @@ async function finish(ctx,record,state,{app,closeApp,error}={}){
   else throw Error('This app type does not support automatic startup checks.');passed=true;
  }catch(e){error=e;detail=e.message;}
  try{closeApp?.(record.id);await state?.engine?.stop();}catch(e){passed=false;error=e;detail='The app could not be stopped after checking.';}
- const report={schemaVersion:1,token:ctx.token,passed,mode,stopped:true,detail:String(detail||'').slice(0,4000),error:error?String(error.message||error).slice(0,4000):undefined};const temporary=path.join(ctx.root,'result.next.json');await fs.writeFile(temporary,JSON.stringify(report),{mode:0o600});await fs.rename(temporary,path.join(ctx.root,'result.json'));app.exit(passed?0:1);
+ const report={schemaVersion:1,token:ctx.token,passed,mode,stopped:true,detail:String(detail||'').slice(0,4000),error:error?String(error.message||error).slice(0,4000):undefined,output:require('./diagnostics.cjs').redact(String(state?.logs||''),[...require('./diagnostics.cjs').secrets(process.env),...(state?.engine?.secretValues||[])]).slice(-16000)};const temporary=path.join(ctx.root,'result.next.json');await fs.writeFile(temporary,JSON.stringify(report),{mode:0o600});await fs.rename(temporary,path.join(ctx.root,'result.json'));app.exit(passed?0:1);
 }
 module.exports={context,finish};
