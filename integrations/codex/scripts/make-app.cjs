@@ -4,7 +4,7 @@ const help = `Unsloppable.io — local apps from any coding tool
 
   make-app inspect [project] [--target NAME]
   make-app improvement-context [project] [--goal TEXT]
-  make-app make [project] [--format desktop|web] [--output PATH] [--target NAME] [--compression balanced|fast|compact] [--previous-app PATH]
+  make-app make [project] [--format desktop|web] [--output PATH] [--target NAME] [--zip] [--compression balanced|fast|compact] [--previous-app PATH]
   make-app open [project]
   make-app projects
   make-app mcp
@@ -30,6 +30,7 @@ function argumentsFor(argv) {
     const value = argv[i];
     if (!value.startsWith('--')) { positional.push(value); continue; }
     const at = value.indexOf('='), name = value.slice(2, at < 0 ? undefined : at);
+    if(name==='zip'){const content=at<0?'true':value.slice(at+1);if(!['true','false'].includes(content))throw Error('Use --zip, --zip=true or --zip=false.');options.zip=content==='true';continue;}
     if (['dry-run', 'help'].includes(name)) { options[name] = true; continue; }
     if (!['target', 'output', 'format', 'project','compression','previous-app','goal'].includes(name)) throw new Error('Unknown option: --' + name);
     const content = at < 0 ? argv[++i] : value.slice(at + 1);
@@ -71,7 +72,7 @@ async function main(argv = process.argv.slice(2)) {
   if (action === 'improvement-context') return service.improvementContext({path:path.resolve(source||'.'),goal:options.goal});
   if (!['inspect', 'make', 'open'].includes(action)) throw new Error('Unknown command: ' + action + '. Use --help.');
   return service[action]({ path: path.resolve(source || '.'), ...(options.output ? { output: path.resolve(options.output) } : {}),
-    target: options.target, format: options.format, compression:options.compression,previousApp:options['previous-app'] });
+    target: options.target, format: options.format, zip:options.zip, compression:options.compression,previousApp:options['previous-app'] });
 }
 if (require.main === module) main().then(value => {
   if (value?.help) process.stdout.write(value.help);

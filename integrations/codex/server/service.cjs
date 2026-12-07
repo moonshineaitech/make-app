@@ -44,7 +44,8 @@ async function defaultOutput(root, format) {
   throw new Error('Choose an output path; too many apps with this name already exist.');
 }
 
-async function make({ path: source, output, target, format = 'desktop', compression, previousApp, improvementCheckpoint }) {
+async function make({ path: source, output, target, format = 'desktop', compression, zip=false, previousApp, improvementCheckpoint }) {
+  if(typeof zip!=='boolean')throw Error('The ZIP option must be on or off.');if(zip&&format==='web')throw Error('The ZIP option currently applies to desktop apps.');
   const compressionProfile=require('./runtime/compression.cjs').select(compression).profile;
   if (!['desktop', 'web'].includes(format)) throw new Error('Choose desktop or web output.');
   const root = await projectPath(source);
@@ -68,7 +69,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
   try {
     await new Promise((resolve, reject) => {
       const invocation = platform.builderCommand(executable, ['--make-executable', root, '--downloadable', '--output=' + output,
-        '--result-file=' + resultFile, '--compression=' + compressionProfile, ...(previousApp ? ['--previous-app='+previousApp] : []), ...(target ? ['--target=' + target] : [])]);
+        ...(zip?['--zip']:[]), '--result-file=' + resultFile, '--compression=' + compressionProfile, ...(previousApp ? ['--previous-app='+previousApp] : []), ...(target ? ['--target=' + target] : [])]);
       const child = spawn(invocation.command, invocation.args, {
         env: { ...process.env, ...(process.platform === 'linux' ? { APPIMAGE_EXTRACT_AND_RUN: '1' } : {}) },
         shell: false, windowsHide: true, stdio: 'ignore'
@@ -80,6 +81,7 @@ async function make({ path: source, output, target, format = 'desktop', compress
     const value=JSON.parse(await fs.readFile(resultFile, 'utf8'));
     if(improvement){try{await improvementTracker.assertReady(improvementCheckpoint,root);}catch(error){throw Object.assign(new Error(error.message+' The created file is preserved at '+(value.executable||output)+'.'),{code:'IMPROVEMENT_SOURCE_CHANGED',createdFile:value.executable||output});}value.improvement=improvement;}
     if(previous&&(value.previousIdentityApplied!==true||value.appId!==previous.id))throw Object.assign(new Error('The connected builder did not confirm the selected previous app identity. The created file is preserved at '+(value.executable||output)+'. Use the matching Unsloppable.io bundle before distributing this as an update.'),{code:'IDENTITY_NOT_APPLIED',createdFile:value.executable||output});
+    if(zip&&value.zipCreated!==true)throw Object.assign(new Error(value.archiveWarning||'The connected builder did not create the requested ZIP. The app is preserved at '+(value.executable||output)+'. Update the complete Unsloppable.io bundle and retry.'),{code:'ZIP_NOT_CREATED',createdFile:value.executable||output});
     value.compressionRequested=compressionProfile;
     value.compressionApplied=value.compressionProfile===compressionProfile;
     if(!value.compressionApplied)value.warnings=[...(Array.isArray(value.warnings)?value.warnings:[]),'The connected builder did not report applying '+compressionProfile+' compression. The created file is preserved; update the complete Unsloppable.io bundle to use this option.'];

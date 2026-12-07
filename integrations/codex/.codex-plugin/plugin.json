@@ -1,6 +1,6 @@
 {
   "name": "make-app",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "description": "Create desktop apps and installable web exports from local projects.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
@@ -12,7 +12,7 @@
     "developerName": "GoldRock AI",
     "category": "Developer Tools",
     "defaultPrompt": [
-      "Improve this project’s design, main workflows and useful capabilities, verify the changes, then make its standalone app.",
+      "Improve this project\u2019s design, main workflows and useful capabilities, verify the changes, then make its standalone app.",
       "Make a desktop app for this project.",
       "Export this static build as an installable web app."
     ],

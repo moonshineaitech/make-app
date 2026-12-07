@@ -1,3 +1,18 @@
+# Unsloppable.io 0.34.0 — optional sharing ZIPs
+
+- Enable **Export → Create a ZIP for sharing** to keep your standalone desktop app and save a ZIP next to it. The setting persists and is shared by all twenty Aero designs and Classic.
+- Download and Recent apps remember the export's ZIP choice. Open app continues to launch the native executable. Recipients extract the ZIP before opening the app.
+- Windows and Linux archives stream without buffering the app in memory; ZIP64 is used automatically for large archives. Existing compressed app payloads are stored without redundant recompression. Linux executable permissions are retained. Mac bundles continue to use native `ditto`, preserving their complete structure and links.
+- Cancelled or failed ZIP creation preserves the finished native app and reports a retry action. Exclusive publication preserves existing filenames. Cached downloads distinguish ZIPs from native files and verify their hashes.
+- CLI: `make-app make /path/to/project --zip`. MCP: `make_executable({path, zip: true})`. An older builder that cannot confirm ZIP creation produces a clear update error and preserves its app.
+- Native desktop acceptance now selects ZIP through the actual creator, extracts a harness-created ZIP using the OS archiver, deletes the source/native original, then launches the extracted app. Windows x64, both Mac CPUs and both Linux CPUs use the same checks.
+
+The recent 0.33 red native run was superseded by a successful five-target run after fixing canonical-path test fixtures and updating the vulnerable build dependency tree. Source/plugin verification and draft-release creation are separate workflows; the release workflow requires a successful native run from the exact same commit. Historical failed runs remain visible on GitHub.
+
+[ZIP behavior and platform details](ZIP_EXPORTS.md)
+
+---
+
 # Unsloppable.io 0.32.1 — keep saves when projects move
 
 - Export → Keep saves when updating accepts an earlier standalone app and shows which identity the next build will keep. No project configuration is needed. Ordinary same-project rebuilds continue to reuse their saved identity automatically.

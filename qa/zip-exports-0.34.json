@@ -1,0 +1,32 @@
+{
+  "version": "0.34.0",
+  "date": "2026-12-06",
+  "passed": true,
+  "scope": "Local source, ZIP safety and shared interface checks; native OS ZIP extraction is qualified separately by the cross-platform workflow.",
+  "unitTests": {
+    "passed": 244,
+    "skipped": 1,
+    "failed": 0
+  },
+  "integrationTests": {
+    "passed": 28,
+    "failed": 0
+  },
+  "sharedInterface": {
+    "designs": 21,
+    "zipTogglePersisted": true,
+    "accessibilityViolations": 0
+  },
+  "zipChecks": [
+    "complete payload and CRC",
+    "executable permission metadata",
+    "native versus ZIP cache separation",
+    "unchanged download reuse",
+    "existing destination preservation",
+    "partial ZIP cleanup after cancellation",
+    "native app retained after ZIP failure",
+    "MCP and CLI forwarding",
+    "older builder refusal"
+  ],
+  "nativeMatrix": "https://github.com/moonshineaitech/make-app/actions/workflows/cross-platform.yml"
+}

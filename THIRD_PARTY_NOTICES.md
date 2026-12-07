@@ -8,6 +8,11 @@ The Windows process supervisor and native Windows/Linux launchers link the Rust 
 
 Downloaded project runtimes, compilers, package managers and project dependencies are separate components with their own licenses. They are downloaded from their publishers during approved setup and are not all bundled in the AppDock executable. A runtime dependency SBOM is included in qa/sbom.cdx.json. This inventory does not establish the licensing or safety of projects opened with AppDock.
 
+## ZIP sharing
+
+- yazl 3.3.1 and buffer-crc32 1.0.0 - MIT. Their original licenses are included with the bundled production dependencies. yazl streams ZIP files and uses ZIP64 for large files.
+- macOS application bundles are archived by the operating system's ditto tool to preserve their bundle structure, links and metadata.
+
 ## Interface fonts and icons
 
 - Geist Sans and Geist Mono 1.9.2, Vercel and basement.studio — SIL Open Font License 1.1. Fonts are bundled locally. The license is included in src/ui/assets/licenses/geist.txt.

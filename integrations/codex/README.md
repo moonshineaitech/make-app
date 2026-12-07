@@ -6,6 +6,8 @@ Ask **Make a desktop app for this project**, **Improve this project's design, fu
 
 Packaging can run dependency/build scripts in a temporary snapshot. Desktop output includes the project and does not need its original folder; web output needs HTTPS hosting for installation on phones/browsers.
 
+For a ZIP you can upload, ask **Make a standalone app and ZIP it for sharing**, use `make-app make /path/to/project --zip`, or pass `zip: true` to `make_executable`. The native app is kept and the sharing archive is returned as `downloadFile`. An older builder must be updated before it can apply this option.
+
 Desktop results include `downloadFile`, a private local EXE, complete Mac app ZIP or Linux executable ready for the user to upload manually. Packaging does not publish a project or open the finished application automatically. See the [current installation guide](../../docs/CODEX.md), [technical contract](../../docs/TECHNICAL_SPECIFICATIONS.md#coding-tool-contract) and [troubleshooting](../../docs/GETTING_STARTED.md#troubleshooting).
 
 Run the matching **Uninstall Codex Plugin** script before replacing or deleting the extracted folder. Only this plugin is removed. The installer uses supported Codex CLI commands instead of replacing configuration files or changing execution policy.
