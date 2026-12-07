@@ -1096,8 +1096,8 @@
     },
     {
       "path": "qa/failure-recovery-0.35.json",
-      "bytes": 1360,
-      "sha256": "a0775cd51242671be68da17d0b42caa5ba4140196b2af8bd9b9e59da0705a865"
+      "bytes": 1422,
+      "sha256": "d7b201c55d36c50c4331fd0b3aa9e659122aa73ce3486d3285b0bb0fa17a0f28"
     },
     {
       "path": "qa/fingerprint-performance-0.8.json",
@@ -1580,6 +1580,11 @@
       "sha256": "b3025baeec5ba2dd7b95d2260e610309fb1a26c8a51b471e12ffd22681c6b4ab"
     },
     {
+      "path": "src/asset-response.cjs",
+      "bytes": 1114,
+      "sha256": "30edae85a80e4be4d540d05081f4c37d5129d8fbe1d826ede526a73f0ad6e973"
+    },
+    {
       "path": "src/automatic.cjs",
       "bytes": 10885,
       "sha256": "28801764b50cc69659345dbf848d33c5f0bf3c9137f97a6299f6367586d64a5f"
@@ -1801,8 +1806,8 @@
     },
     {
       "path": "src/main.cjs",
-      "bytes": 79146,
-      "sha256": "b9fbd518862deee0b9c5430e417d126af09542f0062e7666f494ef9f347899c0"
+      "bytes": 79529,
+      "sha256": "66694eeddf26c10119a1afb21397c5ccd46f36ffdc8a3e5e99785c70f6f22553"
     },
     {
       "path": "src/managed.cjs",
@@ -2011,8 +2016,8 @@
     },
     {
       "path": "src/startup-probe.cjs",
-      "bytes": 8163,
-      "sha256": "9c529046635ffadd81297580e00f574112c8f0c79fae8397b786c17ff437c90b"
+      "bytes": 8599,
+      "sha256": "25ef08968f93dcfbb4718608f00be578193b16ee6e438d2ceb67155410759908"
     },
     {
       "path": "src/terminal-native.cjs",
@@ -3665,6 +3670,11 @@
       "sha256": "cfc6f2ddcb63c44228d94b990924275e76e2c692ac9ca364138441241992f6a6"
     },
     {
+      "path": "test/asset-response.test.cjs",
+      "bytes": 995,
+      "sha256": "4e02dea659ccd3ca9a536cf59f2437992f16ed75de074b0996713bf18143510f"
+    },
+    {
       "path": "test/automatic.test.cjs",
       "bytes": 3843,
       "sha256": "8a5f7d2551e1206aff2b10dc7ad5de8c8fc1ee37fe029d044a53e759b2163fb8"
@@ -3851,8 +3861,8 @@
     },
     {
       "path": "test/renderer-recovery.test.cjs",
-      "bytes": 3062,
-      "sha256": "c41c826fdc04318dbcaf1234703501a68abf9c3f4fd57b427189979638cd47c1"
+      "bytes": 3172,
+      "sha256": "400ea3b9be7af11c4eb2eda35a71af22bf997493d01d7d984d609aae0c3f02c7"
     },
     {
       "path": "test/repair-guidance.test.cjs",

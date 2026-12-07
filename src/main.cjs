@@ -143,8 +143,8 @@ async function serve(record,s){
       const target=await core.resolveAsset(record.root,pathname,true);
       // Sensitive project metadata is not part of the web app.
       if(path.relative(record.root,target).split(path.sep).some(part=>part.startsWith('.')||part==='node_modules')||/^(package(-lock)?\.json|appdock\.json)$/i.test(path.basename(target)))return new Response('Not available',{status:403});
-      return net.fetch(pathToFileURL(target).href);
-    }catch{return new Response('File not available',{status:404});}
+      return require('./asset-response.cjs').response(target,await net.fetch(pathToFileURL(target).href));
+    }catch(error){let entry=false;try{const pathname=decodeURIComponent(new URL(request.url).pathname);entry=pathname==='/'||pathname==='/'+record.entry;}catch{}if(startupProbeContext&&entry){const state=running.get(record.id);state?.startupFailures?.push('The app entry page could not load: '+String(error.message||error).slice(0,1000));}return new Response('File not available',{status:404});}
   });registered.add(record.id);
 }
 async function launch(id){

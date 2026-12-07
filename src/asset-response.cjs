@@ -1,0 +1,5 @@
+// Custom-scheme responses need deterministic MIME types on every receiving OS.
+const path=require('node:path');
+const types={'.html':'text/html; charset=utf-8','.htm':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.cjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json','.wasm':'application/wasm','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.avif':'image/avif','.ico':'image/x-icon','.woff':'font/woff','.woff2':'font/woff2','.ttf':'font/ttf','.otf':'font/otf','.mp3':'audio/mpeg','.wav':'audio/wav','.ogg':'audio/ogg','.mp4':'video/mp4','.webm':'video/webm','.pdf':'application/pdf'};
+function response(file,fetched){const headers=new Headers(fetched.headers),type=types[path.extname(file).toLowerCase()];if(type)headers.set('Content-Type',type);return new Response(fetched.body,{status:fetched.status,statusText:fetched.statusText,headers});}
+module.exports={response};
