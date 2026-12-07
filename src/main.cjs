@@ -161,7 +161,7 @@ async function launch(id){
     const s=session.fromPartition('persist:app-'+record.id);lockSession(s,true);
     if(record.kind==='static')await serve(record,s);
     const win=new BrowserWindow({...desktopWindowOptions({width:1100,height:790}),title:record.name,icon:icon(),backgroundColor:'#171a20',show:false,autoHideMenuBar:false,webPreferences:{session:s,sandbox:true,nodeIntegration:false,contextIsolation:true,...(record.kind==='static'?{preload:path.join(__dirname,'app-preload.cjs')}:record.kind==='tool'||record.kind==='project'?{preload:path.join(__dirname,'tool-preload.cjs')}:{})}});
-    state={win};running.set(id,state);
+    state={win};running.set(id,state);if(startupProbeContext)require('./startup-probe.cjs').monitor(win,state);
     win.on('close',e=>{if(state.tray){e.preventDefault();win.hide();}});
     state.menu=require('./app-menus.cjs').project({Menu,win,name:record.name,settings:recipientStore(record)&&require('./recipient-environment.cjs').names(record).length?()=>editRecipientSettings(record).catch(error=>dialog.showErrorBox('App settings',error.message)):null,reload:()=>win.reload(),revoke:async()=>{revokeNative(record);await save();changed();},quit:()=>standalone?.directLaunch?app.quit():closeApp(record.id)});
     win.on('closed',()=>closeApp(id));

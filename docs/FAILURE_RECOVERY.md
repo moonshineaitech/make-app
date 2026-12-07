@@ -55,6 +55,8 @@ The first failing diagnostic is retained alongside recent output so verbose trai
 
 Reports redact known credential values, common secret assignments, bearer tokens, private keys, signed URL values and known author locations. Project files and environment maps are not attached. Filenames, hostnames, stack excerpts and custom sensitive values can still appear in output; review the report before copying it into a chat. No log text is executed. The repair prompt explicitly treats it as untrusted data.
 
+Check launch watches initial renderer errors, failed main-page loads and common framework error overlays, and requires visible text or a visible application surface such as a canvas. An empty app root does not pass. Optional console messages alone do not fail the check.
+
 Check launch executes the app, which can contact its own services. It checks initial startup in a temporary profile and stops that test instance. It does not prove full functionality, gameplay, long-term stability, production credentials or every OS distribution. A successful compiler/build step, successful export, successful startup and successful user workflow are separate results.
 
-Native acceptance exercises malformed-manifest build failures, missing-module local launch failures, the creator's repair prompt, the standalone failure window's copy action, redaction and temporary-profile cleanup on Windows x64, both Mac CPUs and both Linux CPUs. Platform qualification is tied to the native workflow's exact source commit.
+Native acceptance exercises malformed-manifest build failures, missing-module local launch failures, the creator's repair prompt, the standalone failure window's copy action, redaction, renderer startup failure controls, text-free canvas controls and temporary-profile cleanup on Windows x64, both Mac CPUs and both Linux CPUs. Platform qualification is tied to the native workflow's exact source commit.

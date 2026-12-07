@@ -4,6 +4,7 @@
 - Compiler and runtime signatures distinguish TypeScript, Rust, Godot, .NET/Unity, Python, Node, Go, Java, Swift and native linking/library failures, plus missing assets, toolchains, services, settings and database schemas. Suggestions are not claims that a root cause or fix has been proven.
 - The first failing diagnostic and nearby source location survive verbose trailing output. Repair reports redact known credentials, private keys, signed URL values and author paths; review before sharing remains required. No project files or environment maps are attached, and no external model is called.
 - `diagnose_project_failure` prepares a report without executing the project. `check_executable` and `make-app check APP` verify initial startup in a temporary receiving profile and return a repair handoff on failure. Older builders receive a bounded capability check before app execution.
+- Local checks detect uncaught renderer exceptions, failed main-page loads, framework error overlays and empty app roots. Text-free canvas games remain valid startup controls. Ordinary console errors do not automatically mean the app crashed.
 - Packaging success and local verification are reported separately. New native acceptance covers real malformed-manifest and missing-module failures, copied repair prompts in the creator and standalone failure window, cleanup, and preserved exports across all five OS/CPU targets.
 
 [Recovery behavior, privacy and verification scope](FAILURE_RECOVERY.md)
