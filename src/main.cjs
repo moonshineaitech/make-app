@@ -136,13 +136,14 @@ async function syncVersion(record,{strict=true}={}){
 }
 async function serve(record,s){
   if(registered.has(record.id))return;
+  const assetRoot=await fs.realpath(record.root);
   s.protocol.handle('appdock',async request=>{
     try {const url=new URL(request.url);if(url.host!==record.id)return new Response('Unknown app',{status:403});
       if(request.method!=='GET'&&request.method!=='HEAD')return new Response('Method not allowed',{status:405});
       const pathname=url.pathname==='/'?'/'+encodeURIComponent(record.entry):url.pathname;
-      const target=await core.resolveAsset(record.root,pathname,true);
+      const target=await core.resolveAsset(assetRoot,pathname,true);
       // Sensitive project metadata is not part of the web app.
-      if(path.relative(record.root,target).split(path.sep).some(part=>part.startsWith('.')||part==='node_modules')||/^(package(-lock)?\.json|appdock\.json)$/i.test(path.basename(target)))return new Response('Not available',{status:403});
+      if(path.relative(assetRoot,target).split(path.sep).some(part=>part.startsWith('.')||part==='node_modules')||/^(package(-lock)?\.json|appdock\.json)$/i.test(path.basename(target)))return new Response('Not available',{status:403});
       return require('./asset-response.cjs').response(target,await net.fetch(pathToFileURL(target).href));
     }catch(error){let entry=false;try{const pathname=decodeURIComponent(new URL(request.url).pathname);entry=pathname==='/'||pathname==='/'+record.entry;}catch{}if(startupProbeContext&&entry){const state=running.get(record.id);state?.startupFailures?.push('The app entry page could not load: '+String(error.message||error).slice(0,1000));}return new Response('File not available',{status:404});}
   });registered.add(record.id);

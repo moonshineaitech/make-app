@@ -1096,8 +1096,8 @@
     },
     {
       "path": "qa/failure-recovery-0.35.json",
-      "bytes": 1422,
-      "sha256": "d7b201c55d36c50c4331fd0b3aa9e659122aa73ce3486d3285b0bb0fa17a0f28"
+      "bytes": 1498,
+      "sha256": "2382e07c6f0dcf98a9d81880274b81d43d41dadf5dff5f12e682908d29ba7f4a"
     },
     {
       "path": "qa/fingerprint-performance-0.8.json",
@@ -1806,8 +1806,8 @@
     },
     {
       "path": "src/main.cjs",
-      "bytes": 79529,
-      "sha256": "66694eeddf26c10119a1afb21397c5ccd46f36ffdc8a3e5e99785c70f6f22553"
+      "bytes": 79575,
+      "sha256": "ec5c17053336b9ba514864901bca00dffc21d31c192cd767fe90a5d70cb2fb35"
     },
     {
       "path": "src/managed.cjs",
@@ -1956,8 +1956,8 @@
     },
     {
       "path": "src/repair-guidance.cjs",
-      "bytes": 16975,
-      "sha256": "29ea138ad6971b06ea5a402f900f207c0357cab2d9098d89d6a334925a6a8644"
+      "bytes": 17013,
+      "sha256": "f42a0b3d59bf5cc94d5d9dd5177fc4c5ef1d315aeb1dd0f27569573ba42cefcd"
     },
     {
       "path": "src/repair-smoke.cjs",
@@ -2016,8 +2016,8 @@
     },
     {
       "path": "src/startup-probe.cjs",
-      "bytes": 8599,
-      "sha256": "25ef08968f93dcfbb4718608f00be578193b16ee6e438d2ceb67155410759908"
+      "bytes": 8696,
+      "sha256": "39efb2a9615ee56e4fb674fb06c0a9e82004f99494068c05d9519d4fd079ceb3"
     },
     {
       "path": "src/terminal-native.cjs",
@@ -3866,8 +3866,8 @@
     },
     {
       "path": "test/repair-guidance.test.cjs",
-      "bytes": 6254,
-      "sha256": "4d29309ecb88353ae9f84dea5281752b5a8bcb503420317d583af0e10ff4edc6"
+      "bytes": 6555,
+      "sha256": "9b14e261f6beca79a0cf024e844ec31ceecb91aad54107f89728e026bb8616f2"
     },
     {
       "path": "test/runtime.test.cjs",

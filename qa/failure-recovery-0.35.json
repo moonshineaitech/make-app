@@ -3,7 +3,7 @@
   "passed": true,
   "scope": "Local source, privacy, protocol and shared-interface checks. Native build/run failure and standalone UI qualification are tied to the final cross-platform workflow.",
   "unitTests": {
-    "passed": 259,
+    "passed": 260,
     "skipped": 1,
     "failed": 0
   },
@@ -35,6 +35,7 @@
     "closed-runtime diagnostic output retained",
     "Chromium exception notifications and revoked exceptions",
     "deterministic static document and module content types",
+    "aliased receiving folders resolve to the same canonical project root",
     "uncaught renderer exceptions and error overlays",
     "empty app root rejected",
     "text-free canvas startup control"

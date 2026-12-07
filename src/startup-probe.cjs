@@ -13,7 +13,7 @@ function monitor(win,state){
  win.webContents.on('console-message',(event,level,message)=>{const text=event.message??message??'',severity=event.level??level;if(severity==='error'||severity===2||severity===3){add('startupConsole',text);if(!state.startupDebugger&&/\bUncaught\b|\bUnhandled\b/i.test(text))add('startupFailures',text);}});
  win.webContents.on('render-process-gone',(_event,details)=>add('startupFailures','Renderer process stopped: '+details.reason));
  win.webContents.on('did-fail-load',(_event,code,description,_url,mainFrame)=>{if(mainFrame!==false&&code!==-3)add('startupFailures','Page load failed ('+code+'): '+description);});
- win.webContents.on('did-navigate',(_event,_url,status)=>{if(status>=400)add('startupFailures','The app entry page returned HTTP '+status+'.');});
+ win.webContents.on('did-navigate',(_event,url,status)=>{if(status>=400)add('startupFailures',String(url).startsWith('appdock:')?'The bundled app entry page could not load (HTTP '+status+').':'The app entry page returned HTTP '+status+'.');});
  win.webContents.on('preload-error',(_event,_file,error)=>add('startupFailures','The app preload failed: '+error.message));
  // Enable before navigation, but do not await here: Electron may defer the
  // command's reply until the target has navigated.
