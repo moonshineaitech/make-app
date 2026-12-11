@@ -42,7 +42,7 @@
     "axe-core": "^4.14.1",
     "electron": "45.5.0",
     "electron-builder": "26.18.0",
-    "tar": "8.1.2"
+    "tar": "8.1.5"
   },
   "build": {
     "appId": "ai.goldrock.makeapp",
